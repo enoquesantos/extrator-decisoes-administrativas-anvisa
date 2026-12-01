@@ -1,0 +1,87 @@
+DECISÃO N° 4180042
+Processo nº 25353.151052/2025-31
+AIS nº 0272609251 - PAFME
+Autuada: DR.REDDYS FARMACEUTICA DO BRASIL LTDA
+ 
+A empresa DR.REDDYS FARMACEUTICA DO BRASIL LTDA foi autuada em 26/02/2025 pela(s)
+irregularidade(s) transcrita(s) abaixo, infringindo o Capitulo XXXI, Seção I, Item 1, e Seção III. A(s)
+conduta(s) foi(ram) tipiﬁcada(s) no art. 10, XXXIV, da Lei nº 6.437, de 1977.
+[...]
+Em 02/01/2025: O importador não indicou no AWB que a carga importada sob LPCO I2400853301,
+conhecimento de carga: NIN44000876, que tem presença de carga datada em 02/01/2025, tratava-se de
+produto controlado da Portaria 344/1998, acarretando no armazenamento inadequado da carga, em área não
+segregada destinada aos produtos controlados Portaria 344/98 no recinto CONCESSIONÁRIA DO AEROPORTO
+INTERNACIONAL DE GUARULHOS S.A., CNPJ 15.578.569/0001-06. A infração foi constatada em inspeção física
+realizada em 25/02/2025 (SEI nº 3446839 e SEI nº 3454511). Ao ser questionado pelo armazenamento
+inadequado, o importador solicitou a remoção da carga para a área segregada em 25/02/2025, conforme
+demonstrou o extrato do CMS.
+[...]
+Notiﬁcada da autuação em 06/03/2025 (3514316), a Autuada apresentou sua defesa em
+21/03/2025 (Recibo Eletrônico de Protocolo 3496455; 3496453), alegando, em suma, que não houve
+infração, pois o conhecimento de carga NIN 4400 0876 (doc.01) fez constar expressamente que se tratava
+de produto controlado cujo armazenamento deve ser segregado conforme Procedimento 01 da RDC
+81/2008. Relata que indicou de forma clara nos documentos de importação que se tratava de produto
+sujeito a armazenamento segregado, em cofre, e que o desconhecimento não pode ser alegado pelo ﬁel
+depositário (GRU Airport) responsável pelo armazenamento e manuseio da carga até o momento do
+desembaraço aduaneiro.
+Ressalta que o agente de carga emitiu a AWB e ela foi retiﬁcada pela Dr. Reddy’s em
+30/12/2024 (doc. 03) e a carga foi recepcionada pelo ﬁel depositário em 02/01/2025 com as informações
+necessárias ao correto e adequado armazenamento pelo ﬁel depositário em 02/01/2025. Entende que
+deve ser isentada da responsabilidade, pois o depositário deve se responsabilizar se civil e criminalmente
+pela guarda da coisa. Por ﬁm, pede o afastamento do auto de infração em referência sem a aplicação de
+qualquer penalidade.
+A área autuante, seguindo o preceito do art. 22, §2º, da Lei nº 6.437, de 1977, manifestou-
+se em 10/04/2025 pela manutenção do AIS, argumentando que, em 02/01/2025, o importador não
+informou ao recinto alfandegado que a carga era produto controlado da Portaria 344/1998, resultando
+em armazenamento em área inadequada. Diz que a irregularidade foi constatada em inspeção em
+25/02/2025, quando a carga foi posteriormente transferida para área correta. 
+Aﬁrma que "o importador DR.REDDYS FARMACEUTICA DO BRASIL LTDA não prestou as
+informações de que a carga do conhecimento de carga NIN44000876 tratava-se de produto controlado da
+Portaria 344/1998 no CCT, nem procedeu a informação previamente à chegada da carga ao recinto por
+meio do "Formulário Pré Alerta Linha Saúde". (g.n.) Explica que, com a implantação do sistema CCT
+Importação, tais dados deveriam ter sido informados nesse sistema (ou via pré-alerta), o que não
+ocorreu. 
+Por ﬁm, classiﬁcou o risco sanitário da infração como médio, porque, embora o importador
+não tenha informado que a carga era produto controlado, levando ao armazenamento inicial em local
+inadequado, a inspeção conﬁrmou que a carga permaneceu íntegra e, após exigência sanitária, foi
+corretamente realocada, sem ocorrência de extravio (Parecer de Manifestação da Área Autuante
+3536212).
+16/11/2026, 15:30 SEI/ANVISA - 4180042 - Decisão
+https://sei.anvisa.gov.br/sei/controlador.php?acao=procedimento_trabalhar&acao_origem=protocolo_pesquisa_rapida&id_protocolo=3798457&inf… 1/2
+Inicialmente, analisando os autos, observo, salvo melhor juízo, que até o presente
+momento não ocorreu a prescrição em âmbito administrativo, conforme disciplina da Lei nº 9.873, de
+1999.
+Desnecessário, porém, adentrar na análise de mérito da infração, em virtude da veriﬁcação
+de nulidade do Auto de Infração Sanitária em questão. 
+Houve violação aos princípios da ampla defesa e do contraditório, tendo em vista que
+houve erro na descrição da infração no Auto de Infração Sanitária, pois consta como conduta infracional a
+ausência de informação no AWB, mas a instrução processual conﬁrma que a informação consta no AWB
+(3496453). Assim, noto um descompasso entre o fato descrito e a realidade comprovada. 
+A justiﬁcativa posterior da área autuante — de que o correto seria o preenchimento no
+sistema CCT — conﬁgura, na prática, uma alteração do fundamento fático da infração. Com isso, entendo
+que está caracterizado o vício de motivação, pois o autuado se defende de um fato (omissão no AWB),
+enquanto a área autuante sustenta outro (omissão no CCT). O erro ao indicar AWB em vez de CCT
+compromete a validade do auto por violar a exigência legal de descrição precisa da infração prevista no
+art. 13, III, da Lei nº 6.437/1977.
+Diante do exposto, com fundamento no art. 53 da Lei nº 9.784, de 1999, declaro nulo o
+Auto de Infração Sanitária em epígrafe e determino o arquivamento do presente Processo Administrativo
+Sanitário. 
+Publique-se no Diário Oﬁcial da União e dê-se ciência à Autuada. 
+A presente decisão também segue assinada pela Coordenadora de Atuação Administrativa
+e Julgamento das Infrações Sanitárias, ou pela sua substituta, que ratiﬁca o arquivamento do processo. 
+KASSANDRA DE FREITAS RODRIGUES
+Autoridade Julgadora - Portaria n° 516, de 9 de julho de 2020
+Coordenação de Atuação Administrativa e Julgamento das Infrações Sanitárias
+CAJIS/DIRE4/ANVISA
+Documento assinado eletronicamente por Kassandra de Freitas Rodrigues, Especialista em
+Regulação e Vigilância Sanitária, em 02/04/2026, às 14:34, conforme horário oﬁcial de Brasília, com
+fundamento no § 3º do art. 4º do Decreto nº 10.543, de 13 de novembro de 2020
+http://www.planalto.gov.br/ccivil_03/_ato2019-2022/2020/decreto/D10543.htm.
+Documento assinado eletronicamente por Patricia Cristina Antunes Sebastiao, Coordenador(a) de
+Atuação Administrativa e Julgamento das Infrações Sanitárias, em 15/04/2026, às 10:07, conforme
+horário oﬁcial de Brasília, com fundamento no § 3º do art. 4º do Decreto nº 10.543, de 13 de
+novembro de 2020 http://www.planalto.gov.br/ccivil_03/_ato2019-2022/2020/decreto/D10543.htm.
+A autenticidade deste documento pode ser conferida no site https://sei.anvisa.gov.br/autenticidade,
+informando o código veriﬁcador 4180042 e o código CRC DB6F7799.
+16/11/2026, 15:30 SEI/ANVISA - 4180042 - Decisão
+https://sei.anvisa.gov.br/sei/controlador.php?acao=procedimento_trabalhar&acao_origem=protocolo_pesquisa_rapida&id_protocolo=3798457&inf… 2/2

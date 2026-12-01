@@ -174,7 +174,6 @@ def baixar_pdf(session: requests.Session, url_pdf: str, destino_pdf: Path, item_
                 return False
 
         return True
-
     except Exception as e:
         registrar_falha(item_id, url_pdf, f"Falha no download do PDF: {str(e)}")
         return False

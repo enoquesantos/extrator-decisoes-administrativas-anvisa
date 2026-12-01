@@ -16,7 +16,7 @@ LOG_DIR.mkdir(parents=True, exist_ok=True)
 # URLs e Parâmetros
 BASE_URL = "https://bibliotecadigital.anvisa.gov.br"
 START_URL = f"{BASE_URL}/jspui/handle/anvisa/12265"
-SLEEP_TIME = 3  # Pausa obrigatória de 3 segundos por item
+SLEEP_TIME = 3  # Pausa obrigatória de 10 segundos por item
 REQUEST_TIMEOUT = 30
 
 HEADERS = {

@@ -1,0 +1,111 @@
+​
+DECISÃO N° 007/2025/GGTAB
+ 
+PROCESSO ADMINISTRATIVO SANITÁRIO: 25069.093943/2020-66
+AUTUADO: FACEBOOK SERVIÇOS ONLINE DO BRASIL LTDA
+CNPJ: 13.347.016/0001-17
+Nº Local do A.I.S.: 013/2020 - GGTAB
+ 
+EXPEDIENTE nº 0430259/20-1 - GGTAB
+ 
+ 
+FACEBOOK SERVIÇOS ONLINE DO BRASIL LTDA
+, foi autuada em 13/02/2020,
+por "
+expor à venda dispositivo eletrônico para fumar (DEF), da marca JUUL, na rede social
+INSTAGRAM, mais especiﬁcamente no site www.instagram.com/juulnatalbrasil, acessado em
+11/02/2020, além de seus acessórios e essências/juice cuja comercialização, importação e
+propaganda são proibidas no Brasil
+”.
+Foram infringidos os seguintes dispositivos legais: 
+RDC nº 213/2018, Art. 8º,
+inciso II, e RDC 46/09, artigo 1º, caput e parágrafo único
+, vigente à época.
+A autuada tomou ciência do auto de infração, por meio do Ofício AIS nº 044/2020-
+CCTAB/GGTAB/DIRE3/ANVISA, recebido em 26/02/2020, conforme se depreende aviso de
+recebimento dos correios, juntado à fl. 60 dos autos.
+Foram apresentadas petições de defesa ao auto de infração supracitado, sob os
+números de expedientes: 723841/20-0 e 0791929/20-8, de 10/03/2020 e 16/03/2020,
+respectivamente, fls. 11 – 56.
+Em cumprimento ao art. 22, §2º, da Lei nº 6.437/1977, a área autuante elaborou o
+Relatório de Manifestação nº: 085/2020-CCTAB/GGTAB/DIRE3/ANVISA, de 02/07/2021, que se
+manifestou pela manutenção do Auto de Infração Sanitária.
+O risco da infração foi classificado como 
+MUITO ALTO
+, de acordo com a matriz de
+risco elaborada por esta gerência responsável.
+Dentre outras alegações, a autuada
+ alega que 
+“o instagram é um serviço gratuito
+digital que permite aos seus usuários compartilhar fotograﬁas e imagens...o serviço do
+Instagram, disponível no endereço em 
+http://www.instagram.com
+ e no aplicativo instagram para
+dispositivos móveis, é fornecido pela empresa norte-americana Facebook, Inc (o Operador do
+serviço Instagram), conforme mencionado nos Termos de Uso do Instagram, disponíveis em
+https://help.instagram.com/58106615581870
+.
+Feitos tais esclarecimentos, informamos que, por meio da imprescindível URL da
+conta reclamada, indicada no próprio Ofício, qual seja: <www.instagram.com/juulnatalbrasil>
+, o
+Facebook Brasil entrou em contato com o Operador de serviço do Instagram – único com
+capacidade e gerência sob o serviço – que após a devida investigação, constatou que a conta
+violou os termos de uso do Instagram, motivo pelo qual foi indisponibilizada no serviço
+”.
+Foi consultado o endereço eletrônico, objeto dos autos, e este não se encontra
+Decisão Nº 007/2025 (3417679)         SEI 25069.093943/2020-66 / pg. 1
+mais disponível, conforme acesso em 15/06/2020.
+Adicionalmente a autuada também alega que “
+cumpre esclarecer que o teor
+presente no artigo 19, Marco Civil da Internet (Lei 12.965/2014). Isto porque notadamente do
+que dispõe o referido artigo os provedores de internet, dentre eles o serviço de Instagram, só
+podem ser compelidos a providenciar a providenciar a remoção de contas e/ou conteúdos
+existentes em seus websites, mediante ordem judicial especíﬁca, que individualize o material
+reportado como ilegal
+. 
+De modo que após o Facebook Brasil tomar ciência dos fatos narrados
+imediatamente contatou o Operador de serviços Instagram para que fossem tomadas as
+providencias
+”.
+Cabe destacar que a autuada, demonstrou interesse em retirar o conteúdo
+disponibilizado por terceiros em sua plataforma e o realizou, demonstrando respeito à legislação
+de vigente.
+Depreende-se dessa classiﬁcação que os serviços FACEBOOK e INSTAGRAM
+atuam tipicamente como “provedores de hospedagem” quando fornecem gratuitamente
+plataformas prontas para publicação de conteúdo pelos respectivos usuários, pessoas físicas ou
+jurídicas.
+Consequentemente, quanto a essas atividades, aplicam-se lhes os fundamentos e
+as conclusões do caso concreto sob análise, aparentemente se pretende imputar ao provedor
+de hospedagem de internet uma omissão culposa pela publicidade irregular ao argumento de
+que possuía o dever de evitar a prática de infração sanitária por parte do contratante de seus
+serviços.
+Aquele que somente aluga equipamento para armazenamento de informações da
+contratante a ﬁm de disponibilizá-las a terceiros por meio da rede mundial de computadores não
+tem obrigação de controlar o conteúdo de tais dados, nem teria condições materiais para fazê-
+lo. Idêntico raciocínio se aplicaria ao locador de um imóvel que venha a ser usado para
+instalação de uma farmácia: não teria ele o dever nem a possibilidade real de ﬁscalizar o
+comércio de medicamentos desenvolvido em seu imóvel com intuito de ali evitar a prática de
+uma infração sanitária.
+Importante registrar que o Tribunal Regional Federal da 4ª Região, em caso
+análogo ao ora tratado, decidiu pela ausência de responsabilidade do provedor de hospedagem
+pela publicidade irregular de medicamentos cometida por terceiro, como se vê da ementa
+abaixo reproduzida:
+Consoante assinalado no julgado transcrito, a responsabilidade de um provedor de
+serviços de internet por uma infração sanitária deve levar em conta seu dever e possibilidade de
+agir para evitar o resultado lesivo, pois, do contrário, regredir-se-ia 
+ad intinitum
+ na cadeia
+causal, imputando-se a autoria até mesmo aos provedores de acesso e aos provedores de
+infraestrutura.
+Nesse contexto, conquanto se entenda que os provedores de conteúdo da
+internet, à semelhança dos veículos de comunicação tradicionais, tenham a obrigação de
+impedir a veiculação de propagandas que ﬁram normas sanitárias objetivas, deve-se
+reconhecer que tal dever especíﬁco de vigilância não incide sobre de hospedagem que se
+limitem a prestar serviços o armazenamento de dados em servidores próprios de acesso
+remoto, permitindo o acesso de terceiros a esses dados.
+Portanto, assim como na situação outrora analisada, no caso em apreço se
+entende que o FACEBOOK e o INSTAGRAM, quando apenas hospedam gratuitamente perﬁs
+de pessoas físicas ou jurídicas, via de regra não contribuem, de forma comissiva ou omissiva,
+para a prática das infrações sanitárias cometidas por seus usuários. A fortiori, não podem ser
+por elas responsabilizados.
+Decisão Nº 007/2025 (3417679)         SEI 25069.093943/2020-66 / pg. 2

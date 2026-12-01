@@ -1,0 +1,81 @@
+DECISÃO N° 3916423
+Processo nº 25750.217205/2024-56
+AIS nº 0539780244 - CVPAF-RN
+Autuado: LIOLIAS ATHANASIOS
+ 
+O Sr. LIOLIAS ATHANASIOS foi autuado em 25/04/2024, pela irregularidade transcrita a seguir, infringindo os arts. 26 e 30 da Resolução RDC nº
+72, de 2009. A conduta foi tipiﬁcada no art. 10, XXIII, da Lei nº 6.437, de 1977.
+[...]
+Em 05 de abril de 2024 a agência marítima JSF LOGISTICA PORTUARIA LTDA, solicitou certiﬁcado de Livre Pratica, no porto de Natal, para a embarcação Triton
+Wind I, IMO: 9621003, Bandeira Libéria, no DUV n° 015457/2024 IMO: 9621003, Bandeira Libéria, no DUV n° 015457/2024, e anexou os seguintes documentos:
+Declaração Marítima de Saúde, Cópia de GRU paga, cópia do livro médico de bordo, lista de vacinados para Covid-19, lista de tripulação e Certiﬁcado Sanitário de
+Bordo emitido no Porto de Luanda, Angola, emitido em 15/02/2024. Foi emitida o certiﬁcado de Livre Prática em 05/04/2024 pelo Porto Sem Papel, todavia,
+posteriormente foi veriﬁcado que o porto de Luanda, em Angola, não faz parte da lista de portos autorizados pela OMS.
+[...]
+Notiﬁcado da autuação em 06/05/2024 (SEI nº 3039890), o autuado não apresentou defesa, deixando transcorrer in albis o prazo do artigo 22
+da Lei nº 6437, de 1977 (SEI nº 4170910).
+Registro que houve erro material na data de assinatura do AIS pelo recebedor, pois preencheu 06/04/2024, mas foi efetivamente notiﬁcado
+em 06/05/2024. Tal constatação é comprovada pelo e-mail CVPAF-AL de 06/05/2024, onde é aﬁrmado: "(...) enviar arquivo com as orientações sobre a
+defesa do auto de infração entregue e assinado na data de hoje pelo comandante da embarcação." (g.n.) (SEI nº 3167339)
+A área autuante, seguindo o preceito do art. 22, §2º, da Lei nº 6.437, de 1977, manifestou-se em 10/09/2024 pela manutenção do AIS,
+argumentando que o capitão do navio TRITON WIND I foi autuado por usar um certiﬁcado sanitário inválido (emitido por porto não autorizado pela OMS) -
+SEI nº 3167241, para obter o Certiﬁcado de Livre Prática, o que permitiu a operação irregular da embarcação no Brasil (SEI nº 3167283).
+Aﬁrma que a falha comprometeu a ﬁscalização sanitária e violou a Resolução RDC nº 72, de 2009. Por ﬁm, classiﬁcou o risco sanitário da
+infração como alto,  tendo em vista suas consequências para a saúde pública, tendo em vista que a ausência de certiﬁcado sanitário válido impediu a
+comprovação das condições de saúde da embarcação (Parecer de Manifestação da Área Autuante 3159036).
+Inicialmente, analisando os autos, observo, salvo melhor juízo, que até o presente momento não ocorreu a prescrição em âmbito
+administrativo, conforme disciplina da Lei nº 9.873, de 1999.
+Ademais, quanto à autuação, entendo que foram observados os princípios administrativos, inclusive os da ampla defesa e do contraditório,
+bem como os requisitos de validade do art. 13 da Lei nº 6.437, de 1977.
+17/07/2026, 12:39 SEI/ANVISA - 3916423 - Decisão
+https://sei.anvisa.gov.br/sei/controlador.php?acao=procedimento_trabalhar&acao_origem=protocolo_pesquisa_rapida&id_protocolo=3251222&infra_sistema=100000100&infra_unidade_atual=110000160&infra_hash… 1/3
+No mérito, corroboro o entendimento da área autuante no sentido da manutenção do AIS, considerando o Certiﬁcado de embarcação Angola
+(3167241), o Certiﬁcado de Livre Pratica Triton Wind I (3167283) e o E-mail CVPAF-AL (3167339), que comprovam a autoria e materialidade da infração
+sanitária. 
+O art. 26 da Resolução RDC nº 72, de 2009, estabelece que "Devem estar de posse do Certiﬁcado de Controle Sanitário de Bordo (CCSB) ou
+Certiﬁcado de Isenção de Controle Sanitário de Bordo (CICSB) válido a embarcação de bandeira estrangeira, em trânsito nacional ou internacional, e a
+embarcação de bandeira brasileira, em trânsito internacional."
+Outrossim, o art. 30 da citada Resolução indica o endereço eletrônico da OMS onde se encontra disponível e atualizada a lista de portos
+autorizados a emitir certiﬁcados sanitários de bordo, devendo a mesma ser consultada para veriﬁcação da validade do porto emissor do certiﬁcado.
+Houve falha no cumprimento das exigências sanitárias internacionais, pois o navio obteve o Certiﬁcado de Livre Prática com suporte em
+certiﬁcado sanitário inválido, o que viciou o processo de autorização de atracação e operação no país.
+O comandante tinha o dever de assegurar que a embarcação possuísse Certiﬁcado Sanitário de Embarcação válido, emitido por porto
+autorizado pela OMS; apresentar documentação regular à autoridade sanitária; e solicitar o Certiﬁcado de Livre Prática com base em documentos válidos,
+conforme exigido para navegação internacional.
+Ao descumprir essas obrigações, permitiu a operação da embarcação sem garantia das condições sanitárias exigidas.
+Isso posto, passo à dosimetria da pena.
+Para tanto, determina a Lei nº 6.437, de 1977, que para a penalidade de multa se considere o risco sanitário da conduta infracional, os
+antecedentes da autuada quanto a anteriores condenações por infrações sanitárias e a sua capacidade econômica, nos termos dos arts. 6º, II e III, e 2º, §3º,
+respectivamente. Ademais, o art. 6º, I, dispõe que igualmente se levem em conta eventuais circunstâncias atenuantes e agravantes, conforme previsto nos
+arts. 7º e 8º da mesma Lei.
+No caso em análise, o Autuado é pessoa física (SEI nº 2948650), primário no que se refere a anteriores condenações por infrações sanitárias
+(SEI nº 3170441) e praticou conduta cujo risco sanitário foi classiﬁcado como alto pela área autuante (Parecer de Manifestação da Área Autuante 3159036).
+Observados os pressupostos dos arts. 7º e 8º da Lei nº 6.437, de 1977, inexistem nos autos circunstâncias outras que possam ser
+consideradas como atenuantes ou agravantes, motivo pelo qual a infração será classiﬁcada como leve no que se refere ao valor da multa, de acordo com a
+regra do art. 4º, I, c/c art. 2º, § 1º, I, da Lei nº 6.437, de 1977.
+Assim, considerado o risco sanitário da infração cometida e que se trata de pessoa física, a aplicação do valor mínimo não se prestaria à
+ﬁnalidade de desestimular novas práticas irregulares, pois pouco reﬂetiria como penalidade ﬁnanceira. Em outros dizeres, é preciso que haja algum impacto
+ﬁnanceiro suﬁciente para desestimular novas condutas, mas o valor aplicado também não pode se exceder a ponto de impactar mais que o mínimo
+necessário para esse desestímulo.
+Diante do exposto, julgo procedente a autuação e, com fundamento nos pareceres que me antecedem, a teor do que permite o art. 50, § 1º,
+da Lei nº 9.784, de 1999, mantenho o Auto de Infração Sanitária em epígrafe e aplico ao Autuado a penalidade de multa no valor de R$ 5.000,00 (cinco
+mil reais).
+Publique-se no Diário Oﬁcial da União e dê-se ciência ao Autuado.
+17/07/2026, 12:39 SEI/ANVISA - 3916423 - Decisão
+https://sei.anvisa.gov.br/sei/controlador.php?acao=procedimento_trabalhar&acao_origem=protocolo_pesquisa_rapida&id_protocolo=3251222&infra_sistema=100000100&infra_unidade_atual=110000160&infra_hash… 2/3
+ 
+TAIRINE FONSECA MELO DOS SANTOS
+Estagiária de Direito
+CAJIS/DIRE4/ANVISA
+ 
+KASSANDRA DE FREITAS RODRIGUES
+Autoridade Julgadora - Portaria n° 516, de 9 de julho de 2020
+Coordenação de Atuação Administrativa e Julgamento das Infrações Sanitárias
+CAJIS/DIRE4/ANVISA
+Documento assinado eletronicamente por Kassandra de Freitas Rodrigues, Especialista em Regulação e Vigilância Sanitária, em 28/03/2026, às 10:05,
+conforme horário oﬁcial de Brasília, com fundamento no § 3º do art. 4º do Decreto nº 10.543, de 13 de novembro de 2020
+http://www.planalto.gov.br/ccivil_03/_ato2019-2022/2020/decreto/D10543.htm.
+A autenticidade deste documento pode ser conferida no site https://sei.anvisa.gov.br/autenticidade, informando o código veriﬁcador 3916423 e o código
+CRC CE794942.
+17/07/2026, 12:39 SEI/ANVISA - 3916423 - Decisão
+https://sei.anvisa.gov.br/sei/controlador.php?acao=procedimento_trabalhar&acao_origem=protocolo_pesquisa_rapida&id_protocolo=3251222&infra_sistema=100000100&infra_unidade_atual=110000160&infra_hash… 3/3

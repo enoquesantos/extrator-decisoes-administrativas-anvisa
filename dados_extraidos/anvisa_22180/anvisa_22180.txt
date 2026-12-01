@@ -1,0 +1,73 @@
+DECISÃO N° 4181919
+Processo nº 25351.082308/2023-19
+AIS nº : 0131360236 - PAFPS  
+Autuada:  CARESTREAM DENTAL BRASIL LTDA.
+ 
+ 
+A empresa CARESTREAM DENTAL BRASIL LTDA. foi autuada em 08/02/2023 pela(s) irregularidade(s) transcrita(s) abaixo, conduta que
+infringe a legislação sanitária, estando tipiﬁcada na Lei nº 6.437/77, conforme descrito no Auto de Infração Sanitária em epígrafe. 
+[...]
+Conforme constatado em inspeção e considerando a resposta à consulta técnica realizada através do processo 25351.933604/2021-18, os ítens importados não
+estavam regularizados como parte do modelo CS 8100 3D registrado sob número 81522400001. Tal modelo não era dotado de módulo cefalométrico, que
+conferiria nova funcionalidade ao equipamento estando, assim, sujeito à regularização pela Anvisa.
+[...]
+Notiﬁcada da autuação em 07/07/2023 (SEI 2471599), a Autuada apresentou sua defesa em 20/07/2023 (SEI 2492054 e SEI
+2492037), alegando, em suma, que o registro de n.º 81522400001 se refere a uma gama de aparelhos de Raios-X odontológicos panorâmicos pertencentes a
+uma mesma família de produtos, que incluem, entre outros, os modelos CS 8100 3D e CS 8100 SC 3D. Entende que, ainda que o modelo referido pelo Auto
+de Infração (CS 8100 3D), de fato, não possua o módulo cefalométrico, o registro de n.º 81522400001 contempla o modelo CS 8100SC 3D, que contém
+referido módulo cefalométrico.
+Ressalta que o denominado “módulo cefalométrico” é mencionado no Relatório Técnico utilizado para ﬁns de registro, referido pela RDC n.º
+185/2001. Por ﬁm, requer o arquivamento do PAS em questão.
+A área autuante, seguindo o preceito do art. 22, §2º, da Lei nº 6.437, de 1977, manifestou-se em 28/07/2023 pela manutenção do AIS (SEI
+2503962), argumentando que as alegações da empresa não trazem informações novas em relação àquelas utilizadas pela servidora responsável para
+indeferir o processo, interditar a carga e lavrar o auto de infração. A área técnica GQUIP, que detém as informações relativas à regularização dos produtos,
+foi categórica ao aﬁrmar que "o modelo CS 8100 3D não é dotado de módulo cefalométrico" segundo as instruções de uso (expediente 1313281/21-4), e
+que o entendimento era pela necessidade de atualizar o registro do dispositivo para o módulo ora importado. O fato do módulo estar regularizado para um
+modelo não signiﬁca que ele esteja regular para os demais modelos, mesmo que seja o mesmo processo de regularização.
+Por ﬁm, classiﬁcou o risco sanitário da infração como médio tendo em vista suas consequências para a saúde pública (SEI 2503962).
+Inicialmente, analisando os autos, observo, salvo melhor juízo, que até o presente momento não ocorreu a prescrição em âmbito
+administrativo, conforme disciplina da Lei nº 9.873, de 1999.
+20/09/2026, 19:01 SEI/ANVISA - 4181919 - Decisão
+https://sei.anvisa.gov.br/sei/controlador.php?acao=procedimento_trabalhar&acao_origem=protocolo_pesquisa_rapida&id_protocolo=2696985&infra_sistema=100000100&infra_unidade_atual=110000160&infra_hash… 1/3
+Ademais, quanto à autuação, entendo que foram observados os princípios administrativos, inclusive os da ampla defesa e
+do contraditório, bem como os requisitos de validade do art. 13 da Lei nº 6.437, de 1977.
+No mérito, corroboro o entendimento da área autuante no sentido da manutenção do AIS, considerando os documentos contidos na
+instrução processual (SEI 2443132), que comprovam a autoria e materialidade da infração sanitária. Ao cometê-la, a Autuada descumpriu os dispositivos
+apontados no AIS, e por isso foi autuada.
+Cumpre salientar a existência de um arcabouço jurídico com regras claras sobre a necessidade dos produtos ou bens sob vigilância sanitária
+estarem regularizados junto à Anvisa antes de iniciar o processo de importação, visando à manutenção de sua natureza, integridade, identidade e qualidade
+(item 1.1 do Capítulo II da Resolução RDC nº 81, de 2008).
+A importação de produtos sujeitos à vigilância sanitária não regularizados junto à Anvisa pode ensejar em risco e danos à saúde de seus
+consumidores. Portanto, a necessidade de registro, além de ser exigência legal, é medida imprescindível de controle sanitário e segurança à saúde. 
+Isso posto, passo à dosimetria da pena.
+Para tanto, determina a Lei nº 6.437, de 1977, que para a penalidade de multa se considere o risco sanitário da conduta infracional, os
+antecedentes da autuada quanto a anteriores condenações por infrações sanitárias e a sua capacidade econômica, nos termos dos arts. 6º, II e III, e 2º, §3º,
+respectivamente. Ademais, o art. 6º, I, dispõe que igualmente se levem em conta eventuais circunstâncias atenuantes e agravantes, conforme previsto nos
+arts. 7º e 8º da mesma Lei.  
+No caso em análise, a empresa está classiﬁcada como Grande Porte Grupo I (SEI 2554261), é primária no que se refere a anteriores
+condenações por infrações sanitárias (SEI 2554256) e praticou conduta cujo risco sanitário foi classiﬁcado como médio pela área autuante (SEI2503962).
+Observados os pressupostos dos arts. 7º e 8º da Lei nº 6.437, de 1977, inexistem nos autos circunstâncias outras que possam ser
+consideradas como atenuantes ou agravantes, motivo pelo qual a infração será classiﬁcada como leve no que se refere ao valor da multa, de acordo com a
+regra do art. 4º, I, c/c art. 2º, § 1º, I, da Lei nº 6.437, de 1977. 
+Assim, considerado o porte econômico da empresa e o risco sanitário da infração cometida, a aplicação do valor mínimo não se prestaria à
+ﬁnalidade de desestimular novas práticas irregulares, pois pouco reﬂetiria como penalidade ﬁnanceira. Em outros dizeres, é preciso que haja algum impacto
+ﬁnanceiro suﬁciente para desestimular novas condutas, mas o valor aplicado também não pode se exceder a ponto de impactar mais que o mínimo
+necessário para esse desestímulo.
+Diante do exposto, julgo procedente a autuação e, com fundamento nos pareceres que me antecedem, a teor do que permite o art. 50, § 1º,
+da Lei nº 9.784, de 1999, mantenho o Auto de Infração Sanitária em epígrafe e aplico à Autuada a penalidade de multa no valor de R$ 40.000,00
+(quarenta mil reais).
+Publique-se no Diário Oﬁcial da União e dê-se ciência à Autuada.   
+ 
+ANA CAMILA TEIXEIRA DE CAMPOS
+Autoridade Julgadora - Portaria n° 516, de 9 de julho de 2020
+Coordenação de Atuação Administrativa e Julgamento das Infrações Sanitárias
+CAJIS/DIRE4/ANVISA
+20/09/2026, 19:01 SEI/ANVISA - 4181919 - Decisão
+https://sei.anvisa.gov.br/sei/controlador.php?acao=procedimento_trabalhar&acao_origem=protocolo_pesquisa_rapida&id_protocolo=2696985&infra_sistema=100000100&infra_unidade_atual=110000160&infra_hash… 2/3
+Documento assinado eletronicamente por Ana Camila Teixeira de Campos, Especialista em Regulação e Vigilância Sanitária, em 03/04/2026, às 11:15,
+conforme horário oﬁcial de Brasília, com fundamento no § 3º do art. 4º do Decreto nº 10.543, de 13 de novembro de 2020
+http://www.planalto.gov.br/ccivil_03/_ato2019-2022/2020/decreto/D10543.htm.
+A autenticidade deste documento pode ser conferida no site https://sei.anvisa.gov.br/autenticidade, informando o código veriﬁcador 4181919 e o código
+CRC 445D3BE4.
+20/09/2026, 19:01 SEI/ANVISA - 4181919 - Decisão
+https://sei.anvisa.gov.br/sei/controlador.php?acao=procedimento_trabalhar&acao_origem=protocolo_pesquisa_rapida&id_protocolo=2696985&infra_sistema=100000100&infra_unidade_atual=110000160&infra_hash… 3/3

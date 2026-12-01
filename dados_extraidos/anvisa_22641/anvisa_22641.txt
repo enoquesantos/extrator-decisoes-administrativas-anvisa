@@ -1,0 +1,207 @@
+​
+DECISÃO 03/2026/SEI/GGTAB/DIRE3/ANVISA
+ 
+PROCESSO ADMINISTRATIVO SANITÁRIO: 25069.104591/2024-13
+Nº LOCAL AIS: 005/2024 - GGTAB
+EXPEDIENTE nº 0318463/24-3 - GGTAB
+AUTUADO: RAPPI BRASIL INTERMEDIACAO DE NEGOCIOS LTDA
+CNPJ: 26.900.161/0001-25
+ 
+ 
+ 
+RAPPI BRASIL INTERMEDIACAO DE NEGOCIOS LTDA CNPJ:
+26.900.161/0001-25
+, foi autuada em 14/03/2024, conforme auto de infração por:" 
+exposição à
+venda na internet de produtos fumígenos derivados do tabaco, por meio do aplicativo de
+entregas Rappi, nos endereços: https://www.rappi.com.br/search?
+store_type=all&query=cigarro&search type=TYPED acessados em 22/11/2019".
+A denúncia, documento SEI n
+º: 
+2984858
+, descreve que as imagens enviadas pelo
+denunciante foram acessadas conforme texto retirado da denúncia,"
+Como se depreende das
+imagens, nas proximidades da denunciante, em duas datas diferentes (11 de novembro e
+22 de novembro de 2019
+)
+" grifo nosso.
+Da análise dos autos, veriﬁca-se que, quando da consulta realizada por esta
+Agência à plataforma de e-commerce Rappi, não foram identiﬁcados os produtos nas lojas
+objeto da denúncia, conforme consignado no trecho a seguir:
+“Em consulta realizada no site da Rappi, na data de 06/10/2023, a busca
+pelas palavras ‘cigarro’ e ‘tabaco’ não encontrou, nas lojas, os produtos.”
+(RELATÓRIO DE INVESTIGAÇÃO nº 55/2023, ﬂ. 03, documento SEI nº
+2984943).
+Diante desse contexto, constata-se a inexistência de prova de materialidade
+produzida pelo órgão ﬁscalizador. Ressalte-se, ainda, que as imagens encaminhadas pelo
+denunciante não se prestam à comprovação da materialidade, uma vez que esta deve ser
+produzida por órgão fiscalizador legalmente competente.
+Desta feita, a denúncia não foi conﬁrmada no curso da investigação, inexistindo
+elementos probatórios suﬁcientes para a caracterização da infração sanitária, não obstante a
+conclusão constante do referido relatório sugerir a autuação da empresa Rappi, incompatível
+considerando a ausência de materialidade devidamente comprovada para o caso concreto.
+De acordo com o AIS, a autuada infringiu os seguintes dispositivos legais
+: 
+incisos I
+e III, art. 3º-A da Lei 9294/96; inciso II, art. 8º da RDC 213/2018
+,
+ 
+vigentes à época
+A citação do auto de infração foi realizada por meio do Ofício nº
+104/2024/SEI/CCTAB/GGTAB/DIRE3/ANVISA (documento SEI n
+º
+ 
+2986092
+) em 03/06/2024
+,
+conforme se depreende do Aviso de Recebimento juntado ao documento SEI nº: 
+2996207
+.
+Foi apresentada defesa ao auto de infração supracitado, conforme evidenciado no
+documento SEI 
+nº 
+3022342
+.
+Em cumprimento ao art. 22, §2º, da Lei nº 6.437/1977, a área autuante elaborou o
+.
+ 
+Decisão Nº 03/2026 - Primeira Instância (4003453)         SEI 25069.104591/2024-13 / pg. 1
+Parecer de Manifestação da área autuante e o aditamento, documento SEI nº 
+3934479
+ que se
+manifestou pela manutenção do auto de infração.
+O risco da infração foi classificado como 
+MUITO ALTO
+, de acordo com a matriz de
+risco elaborada pela coordenação responsável pelos processos administrativos sanitários.
+Antes de passar à análise do mérito, veriﬁco que foram observados os princípios
+do contraditório e da ampla defesa, bem como os requisitos de validade do art. 13 da Lei nº
+6.437/77, não havendo qualquer vício capaz de tornar nulo o presente processo. Ademais, salvo
+melhor juízo, não observo nos autos a ocorrência de prescrição em qualquer das modalidades
+previstas na Lei nº 9.873/1999.
+É importante ressaltar que o "marketplace" no âmbito do comércio eletrônico, a
+atividade empresarial de intermediação reveste-se de peculiaridades e características próprias.
+Nesse diapasão, socorremo-nos dos apontamentos de Tarcísio Teixeira[
+1
+]:
+ 
+Conforme se veriﬁca acima, os sites de intermediação funcionam como uma
+plataforma digital de mediação para a comercialização de produtos por terceiros, numa
+verdadeira atividade de parceria com a empresa vendedora do produto, por meio de todo o seu
+aparato posto à disposição do vendedor, inclusive a credibilidade e confiança de seu nome.
+Diferentemente do que ocorre com os provedores de hospedagem, os serviços
+prestados pelas empresas de intermediação não se restringem simplesmente a "hospedar"
+páginas de vendedores de produtos. No caso, há a efetiva participação da empresa de
+intermediação na comercialização dos produtos ofertados em seu site, por meio da
+disponibilização de um espaço onde os vendedores anunciam seus produtos, cujo escopo é
+facilitar e aproximar as partes contratantes, intermediando ainda a negociação e venda por meio
+de mecanismos próprios.
+Dessa feita, conclui-se que a participação direta do site intermediador nas
+operações comerciais ali efetuadas demonstra a relação de causalidade da conduta, o que
+conﬁgura uma relação de nexo causal entre o intermediador e o resultado, deixando clara a
+responsabilidade do mesmo pelo cometimento das infrações sanitárias que porventura venham
+ser realizadas em site.
+Acrescido a isso, sobre a imputação de autoria de uma infração sanitária, dispõe a
+Lei nº 6.437/77:
+"Já a quinta categoria, a dos intermediários (facilitadores), consiste em sites cuja
+ 
+atividade é permitir a intermediação entre vendedores (fabricantes, produtores,
+ 
+importadores e principalmente varejistas) e compradores, ligando-os. Trata-se de uma
+ 
+atividade tipicamente comercial-empresarial, a de 'circular bens ou serviços' (de acordo
+ 
+com a parte final do art. 
+966,
+ 
+caput
+, do Código Civil).
+ 
+Nestes sites os vendedores/prestadores cadastram-se e anunciam seus produtos e
+ 
+serviços a serem adquiridos pelos clientes, sendo que a negociação pode se dar na
+ 
+própria plataforma do intermediário ou não. Na categoria dos facilitadores, 
+a
+ 
+remuneração é uma comissão sobre o valor anunciado para o produto ou serviço
+(não o valor efetivamente negociado); pode ser também por anúncios realizados ou por
+ 
+quantidade de 
+click's
+ no anúncio do vendedor. (...)
+ 
+Diferentemente dos sites buscadores, os sites intermediários interferem
+ 
+diretamente na negociação entre comprador e vendedor
+.
+ 
+Podem ser tidos como sites de intermediação comercial, pois realizam
+ 
+efetivamente a mediação entre comprador e vendedor ligando-os por meio de
+ 
+veiculação em suas páginas eletrônicas de anúncios de vendedores de produtos
+ou prestadores de serviços." (grifo nosso)
+ 
+"
+Art
+ . 3º - O resultado da 
+infração sanitária é imputável a quem lhe deu
+ 
+Decisão Nº 03/2026 - Primeira Instância (4003453)         SEI 25069.104591/2024-13 / pg. 2
+ 
+Vale dizer que, para a imputação de autoria de uma infração sanitária é necessária
+a existência de um nexo causal entre a conduta do autuado e o resultado produzido. Rogério
+Greco salienta que “se não houver esse vínculo que liga o resultado à conduta levada à efeito
+pelo agente, não se pode falar em relação de causalidade e, assim, tal resultado não poderá ser
+atribuído ao agente, haja vista não ter sido ele seu causador"
+[2]
+.
+Nesse sentido, as empresas que realizam atividade comercial através de sites de
+intermediação tornam-se responsáveis pela legalidade, sob o ponto de vista sanitário, dos
+produtos cujos anúncios são ali publicados e comercializados, e, por isso, devem guardar
+respeito à legislação sanitária, sendo, no mínimo, negligentes quando não atuam proativamente
+para inibir condutas que se caracterizem como infração sanitária.
+Diante do exposto, em que se pese que empresas de marketplace tenham
+participação na autoria da infração, no caso concreto a materialidade não foi devidamente
+configurada.
+Diante da 
+ausência de comprovação da materialidade da infração no presente
+auto 
+e considerando que o arquivamento de Processos Administrativo Sanitários deve ser
+realizado pela autoridade julgadora que atua na Agência Nacional de Vigilância Sanitária –
+Anvisa, 
+determino o arquivamento do presente processo
+, com fulcro no Princípio da
+Autotutela, que estabelece:
+“A Administração deve anular seus próprios atos, quando eivados de vício de legalidade,
+e pode revogá-los por motivo de conveniência ou oportunidade, respeitados os direitos
+adquiridos”;
+Também é encontrado na Súmula 473 do Supremo Tribunal Federal:
+“A Administração pode anular seus próprios atos quando eivados de vícios que os
+tornam ilegais, porque deles não se originam direitos; ou revogá-los por motivo de
+conveniência ou oportunidade, respeitados os direitos adquiridos e ressalvada, em todos
+os casos, a apreciação judicial”.
+ 
+Publique-se no Diário Oficial da União e dê-se ciência à empresa Autuada.
+ 
+REFERÊNCIA BIBLIOGRÁFICA
+1. TEIXEIRA, Tarcísio. Comércio Eletrônico: conforme o Marco Civil da Internet e a
+regulamentação do e-commerce no Brasil. São Paulo: Saraiva, 2015, p.25.
+2. GRECO, Rogério. Curso de Direito Penal. 5ª Ed. Rio de Janeiro: Impetus, 2005. P. 238
+ 
+ 
+ 
+ 
+ 
+causa ou para ela concorreu
+.
+§ 1º - Considera-se causa a ação ou omissão sem a qual a infração não teria ocorrido.
+§ 2º - Exclui a imputação de infração a causa decorrente de força maior ou proveniente
+ 
+de eventos naturais ou circunstâncias imprevisíveis, que vier a determinar avaria,
+ 
+deterioração ou alteração de produtos ou bens do interesse da saúde pública."
+ 
+Decisão Nº 03/2026 - Primeira Instância (4003453)         SEI 25069.104591/2024-13 / pg. 3

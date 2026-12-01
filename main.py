@@ -116,38 +116,48 @@ def executar_pipeline(limite: int | None = None):
     modo_str = f"MODO TESTE (Limite: {limite} novos itens)" if limite else "COLETA COMPLETA"
     print(f"=== Iniciando Extração ANVISA [{modo_str}] ===")
 
-    while url_atual:
+    # precisamos implementar a paginação do DSpace (offset) até cobrir todas as decisões. 
+    # a página vai paginando de 20 em 20 itens, via querystring na url: ?offset=20
+    # temos que usar o offset para navegar por todas as páginas até atingirmos o limite de 8850 registros.
+
+    offset = 0
+    while offset < 8850:
+        url_atual = f"{START_URL}?offset={offset}" if offset > 0 else START_URL
         print(f"\n---> Navegando na Página de Listagem {pagina}: {url_atual}")
-        try:
-            itens_pagina, proxima_url = extrair_itens_listagem(session, url_atual)
-        except Exception as e:
-            registrar_falha(f"PAGINA_{pagina}", url_atual, f"Erro crítico ao carregar listagem: {str(e)}")
-            break
 
-        if not itens_pagina:
-            print("Nenhum item encontrado nesta página. Encerrando paginação.")
-            break
+        while url_atual:
+            print(f"\n---> Navegando na Página de Listagem {pagina}: {url_atual}")
+            try:
+                itens_pagina, proxima_url = extrair_itens_listagem(session, url_atual)
+            except Exception as e:
+                registrar_falha(f"PAGINA_{pagina}", url_atual, f"Erro crítico ao carregar listagem: {str(e)}")
+                break
 
-        for item in itens_pagina:
-            foi_processado = processar_item(session, item, csv_consolidado)
-            total_verificados += 1
+            if not itens_pagina:
+                print("Nenhum item encontrado nesta página. Encerrando paginação.")
+                break
 
-            if foi_processado:
-                novos_processados += 1
+            for item in itens_pagina:
+                foi_processado = processar_item(session, item, csv_consolidado)
+                total_verificados += 1
 
-            if limite and novos_processados >= limite:
-                print(f"\n[LIMITE ATINGIDO] {novos_processados} novos itens processados com sucesso.")
-                print(f"Confira os arquivos gerados em: {OUTPUT_DIR}")
-                return
+                if foi_processado:
+                    novos_processados += 1
 
-            time.sleep(SLEEP_TIME)
+                if limite and novos_processados >= limite:
+                    print(f"\n[LIMITE ATINGIDO] {novos_processados} novos itens processados com sucesso.")
+                    print(f"Confira os arquivos gerados em: {OUTPUT_DIR}")
+                    return
 
-        url_atual = proxima_url
-        pagina += 1
+                time.sleep(SLEEP_TIME)
 
-    print(f"\n=== Processamento Concluído! Verificados: {total_verificados} | Novos: {novos_processados} ===")
-    print(f"Arquivos salvos em: {OUTPUT_DIR}")
+            url_atual = proxima_url
+            pagina += 1
 
+        print(f"\n=== Processamento Concluído! Verificados: {total_verificados} | Novos: {novos_processados} ===")
+        print(f"Arquivos salvos em: {OUTPUT_DIR}")
+        offset += 20
+        time.sleep(SLEEP_TIME)
 
 if __name__ == "__main__":
     parser = argparse.ArgumentParser(description="Scraper e extrator de decisões da ANVISA.")

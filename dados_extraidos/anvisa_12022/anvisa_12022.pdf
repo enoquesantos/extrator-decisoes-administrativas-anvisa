@@ -1,0 +1,2281 @@
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+<!DOCTYPE html>
+<html>
+    <html lang="pt-BR">
+    <head>
+        <title>Biblioteca Digital Anvisa: Entrar</title>
+        <meta http-equiv="Content-Type" content="text/html; charset=UTF-8" />
+        <meta name="Generator" content="DSpace 6.3" />
+        <meta name="viewport" content="width=device-width, initial-scale=1.0">
+        <link rel="shortcut icon" href="/jspui/favicon.ico" type="image/x-icon"/>
+
+
+        <link rel="stylesheet" href="/jspui/static/css/dsgov.min.css" type="text/css"        <link rel="stylesheet" href="/jspui/static/css/jquery-ui-1.10.3.custom/redmond/jquery-ui-1.10jjq.3.custom.css" type="text/css" />
+        <link rel="stylesheet" href="/jspui/static/css/bootstrap/bootstrap.min.css" type="text/css" />
+        <link rel="stylesheet" href="/jspui/static/css/bootstrap/bootstrap-theme.min.css" type="text/css" />
+        <link rel="stylesheet" href="/jspui/static/css/bootstrap/dspace-theme.css" type="text/css" />
+        <link rel="stylesheet" href="/jspui/static/css/style.css" type="text/css" />
+	    <link rel="stylesheet" href="/jspui/static/css/contrast.css" type="text/css" />
+        
+        <!-- Font Rawline-->
+        
+        <link rel="stylesheet" href="/jspui/static/css/rawline.css" type="text/css" />
+     
+        <!-- Font Raleway-->
+        <link rel="stylesheet" href="https://fonts.googleapis.com/css?family=Raleway:300,400,500,600,700,800,900&amp;
+        display=swap" />
+        
+        <!-- Fontawesome-->
+        <link rel="stylesheet" href="/jspui/static/css/all.min.css" type="text/css" />
+     
+
+
+        <link rel="search" type="application/opensearchdescription+xml" href="/jspui/open-search/description.xml" title="DSpace"/>
+
+        <script type='text/javascript' src="/jspui/static/js/jquery/jquery-3.6.4.js"></script>
+        <script type='text/javascript' src="/jspui/static/js/jquery/jquery-migrate-3.4.0.min.js"></script>
+        <script type='text/javascript' src='/jspui/static/js/bootstrap/bootstrap-3.4.1.min.js'></script>
+	      <!--<script type='text/javascript' src="/jspui/static/js/jquery/jquery-2.2.4.js"></script>
+        <script type='text/javascript' src='/jspui/static/js/bootstrap/bootstrap.min.js'></script>-->
+        <script type="text/javascript" src="/jspui/static/js/dsgov.min.js"> </script>
+        <script type='text/javascript' src='/jspui/static/js/holder.js'></script>
+        <script type="text/javascript" src="/jspui/utils.js"></script>
+        <script type="text/javascript" src="/jspui/static/js/choice-support.js"> </script>
+        <script type="text/javascript" src="/jspui/static/js/contrast.class.js"> </script>
+        <script type="text/javascript" src="/jspui/static/js/controleFonte.js"></script>
+        <!-- <script type="text/javascript" src="/jspui/static/js/abriFecha.js"> </script> -->
+         -
+         
+
+
+    
+    
+
+
+
+    
+
+
+<!-- HTML5 shim and Respond.js IE8 support of HTML5 elements and media queries -->
+<!--[if lt IE 9]>
+  <script src="/jspui/static/js/html5shiv.js"></script>
+  <script src="/jspui/static/js/respond.min.js"></script>
+<![endif]-->
+
+	
+    </head>
+
+    
+    
+    <body class="undernavigation">
+
+        
+      	<!-- script para chamar o compartilhar do twitter -->
+      	<!-- <script async src="https://platform.twitter.com/widgets.js" charset="utf-8"></script> -->
+      	<script src="/jspui/static/js/widgets.js"></script>
+
+
+        <!-- script para chamar o compartilhar do facebook -->
+      	<div id="fb-root"></div>
+      	<script async defer crossorigin="anonymous" src="https://connect.facebook.net/pt_BR/sdk.js#xfbml=1&version=v7.0" nonce="JtTjViMy">
+      	</script>
+
+      <div id="top" class="template-base">
+    <nav id="skip-links">
+      <div class="skip-links" aria-label="Acesso rápido"><a accesskey="1" href="#content">Ir para o Conteúdo<strong class="accesskey">1</strong></a><a accesskey="2" href="#main-navigation">Ir para para Navegação<strong
+            class="accesskey">2</strong></a><a accesskey="3" href="#main-searchbox">Ir para para Busca<strong class="accesskey">3</strong></a>
+      </div>
+    </nav>
+    <header class="br-header" id="header">
+      <div class="container-lg">
+        <div class="header-top">
+          <div class="header-logo"><img src="/jspui/image/govbr-logo-large.png" alt="logo" />
+            <div class="header-sign">Ministério da Saúde</div>
+          </div>
+          <div class="header-actions">
+            <div class="header-links dropdown">
+              <button class="br-button circle small" type="button" data-toggle="dropdown" aria-label="Abrir Acesso Rápido"><i class="fas fa-ellipsis-v" aria-hidden="true"></i>
+              </button>
+              <div class="br-list">
+                <div class="header">
+                  <div class="title">Acesso Rápido</div>
+                </div>
+                 <a class="br-item" href="https://www.gov.br/pt-br/orgaos-do-governo">Órgãos do Governo</a><a class="br-item" href="http://www.acessoainformacao.gov.br/">Acesso à Informação</a><a class="br-item"
+                  href="http://www4.planalto.gov.br/legislacao">Legislação</a><a class="br-item" href="https://www.gov.br/governodigital/pt-br/acessibilidade-digital">Acessibilidade</a>
+              </div>
+            </div>
+            <div class="header-functions dropdown">
+              <div class="br-list">
+                <div class="ml-1 align-items-center" style="display:flex;">
+                  <a class="ml-2 br-item font-weight-bold" href="#aumentarFonte" id="increase-font" title="Botão para aumentar o tamanho das letras">A +</a>
+
+                  <a class="ml-2 br-item font-weight-bold"  href="#diminuirFonte" id="decrease-font" title="Botão para diminuir o tamanho das letras">A -</a>
+
+                  <button
+                    class="ml-2 br-item"
+                    href="#altocontraste"
+                    id="altocontraste"
+                    title="Botão para alto contraste"
+                    accesskey="3"
+                    onclick="window.toggleContrast()"
+                    onkeydown="window.toggleContrast()"
+                    class="br-button circle small"
+                    type="button">
+                    <i class="fas fa-adjust" aria-hidden="true"></i>
+                  </button>
+                </div>
+
+              </div>
+            </div>
+            <div class="header-search-trigger">
+              <button class="br-button circle" type="button" aria-label="Abrir Busca" data-toggle="search" data-target=".header-search"><i class="fas fa-search" aria-hidden="true"></i>
+              </button>
+            </div>
+
+          </div>
+
+        </div>
+
+
+        <div class="header-bottom">
+
+          <div class="header-menu">
+            <div class="header-info">
+              <div class="header-title">Biblioteca Digital da Anvisa</div>
+            </div>
+          </div>
+
+          
+          <div class="header-search ">
+
+             <form method="get" action="/jspui/simple-search">
+	    <input type="hidden" name="_token" value="c2945dc5f1dd8ae0b5f9bf49daa84f29">
+              <div class="br-input has-icon">
+
+                  <label for="main-searchbox">Campo para pesquisar no reporitório</label>
+                  <input class="has-icon" id="main-searchbox" type="search"  placeholder="Buscar na Biblioteca Digital" name="query" id="tequery" size="25"/>
+                  <button class="br-button circle small" type="submit" aria-label="Pesquisar"><i class="fas fa-search" aria-hidden="true"></i>
+                  </button>
+
+              </div>
+              <button class="br-button circle search-close" type="button" aria-label="Fechar Busca" data-dismiss="search"><i class="fas fa-times" aria-hidden="true"></i>
+              </button>
+
+          </form>
+        </div>
+
+        </div>
+      </div>
+    </header>
+
+
+<div class="navbar navbar-inverse">
+    
+            <div id="main-navigation" class="container">
+                
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+       <div class="navbar-header">
+         <button type="button" class="navbar-toggle" data-toggle="collapse" data-target=".navbar-collapse">Menu
+           <span class="icon-bar"></span>
+           <span class="icon-bar"></span>
+           <span class="icon-bar"></span>
+         </button>
+
+       </div>
+       <nav class="collapse navbar-collapse bs-navbar-collapse" role="navigation">
+         <ul class="nav navbar-nav">
+           <li class=""><a href="/jspui/">
+           <span class="glyphicon glyphicon-home"></span> Página inicial</a></li>
+
+           <li class="dropdown">
+             <a href="#" class="dropdown-toggle" data-toggle="dropdown"> <span class="glyphicon glyphicon-collapse-down"></span>
+Navegar <b class="caret"></b></a>
+             <ul class="dropdown-menu">
+               <li><a href="/jspui/community-list">Comunidades e coleções</a></li>
+				<li class="divider"></li>
+        <li class="dropdown-header">Navegar nos Itens por:</li>
+				
+
+				
+				      			<li><a href="/jspui/browse?type=dateissued">Ano de publicação</a></li>
+					
+				      			<li><a href="/jspui/browse?type=author">Todos os autores</a></li>
+					
+				      			<li><a href="/jspui/browse?type=title">Título</a></li>
+					
+				      			<li><a href="/jspui/browse?type=subject">Assunto</a></li>
+					
+
+				
+
+            </ul>
+          </li>
+          <li class="">
+
+            <a href="/jspui/sobre.jsp">
+            <span class="glyphicon glyphicon-info-sign"></span> Sobre</a>
+          </li>
+           <li class="">
+
+            <a href="/jspui/ajuda.jsp">
+            <span class="glyphicon glyphicon-hand-right"></span> Ajuda</a>
+          </li>
+
+          
+       </ul>
+
+ 
+
+       <div class="nav navbar-nav navbar-right">
+		<ul class="nav navbar-nav navbar-right">
+         <li class="dropdown">
+         
+             <a href="#" class="dropdown-toggle" data-toggle="dropdown"><span class="glyphicon glyphicon-user"></span> Entrar em: <b class="caret"></b></a>
+	
+             <ul class="dropdown-menu">
+               <li><a href="/jspui/mydspace">Meu espaço</a></li>
+               <li><a href="/jspui/subscribe">Receber atualizações<br/> por e-mail</a></li>
+               <li><a href="/jspui/profile">Editar perfil</a></li>
+
+		
+             </ul>
+           </li>
+          </ul>
+
+
+  </div>
+    </nav>
+
+            </div>
+
+</div>
+
+<main id="content" role="main">
+
+<br/>
+                
+
+
+
+        
+<div class="container">
+
+
+
+
+
+
+
+    
+
+
+
+
+
+	<div class="panel panel-primary">
+        <div class="panel-heading">Entrar no repositório
+        <span class="pull-right"><script type="text/javascript">
+<!-- Javascript starts here
+document.write('<a href="#" onClick="var popupwin = window.open(\'/jspui/help/index.html#login\',\'dspacepopup\',\'height=600,width=550,resizable,scrollbars\');popupwin.focus();return false;"><span class="glyphicon glyphicon-question-sign"></span><\/a>');
+// -->
+</script><noscript><a href="/jspui/help/index.html#login" target="dspacepopup"><span class="glyphicon glyphicon-question-sign"></span></a></noscript></span>
+        </div>
+	    
+
+  
+
+	<div class="panel-body">
+     <form name="loginform" class="form-horizontal" id="loginform" method="post" action="/jspui/password-login">  
+      <p><strong><a href="/jspui/register">Usuário novo? Clique aqui para se registrar</a></strong></p>
+	  <p>Digite seu endereço de e-mail e senha nos espaços abaixo</p>
+		<div class="form-group">
+            <label class="col-md-offset-3 col-md-2 control-label" for="tlogin_email">Endereço de e-mail:</label>
+            <div class="col-md-3">
+            	<input class="form-control" type="text" name="login_email" id="tlogin_email" tabindex="1" />
+            </div>
+        </div>
+        <div class="form-group">
+            <label class="col-md-offset-3 col-md-2 control-label" for="tlogin_password">Senha:</label>
+            <div class="col-md-3">
+            	<input class="form-control" type="password" name="login_password" id="tlogin_password" tabindex="2" />
+            </div>
+        </div>
+        <div class="row">
+        <div class="col-md-6">
+        	<input type="submit" class="btn btn-success pull-right" name="login_submit" value="Entrar" tabindex="3" />
+        </div>
+        </div>
+  		<p><a href="/jspui/forgot">Esqueceu sua senha?</a></p>
+      </form>
+      <script type="text/javascript">
+		document.loginform.login_email.focus();
+	  </script>
+	</div>
+    </div>
+
+
+
+
+
+
+
+
+
+
+
+
+            
+
+</div>
+</main>
+
+
+    <footer id="portal-footer" class="portal-footer" >
+      <div class="footer-wrapper">
+        <div class="govbr-logo"></div>
+        <ul class="list-navigation">
+          <li class="plain dropdown-submenu"><a href="https://www.gov.br/anvisa/pt-br/assuntos" class="plain">Assuntos</a>
+            <ul class="submenu">
+              <li>
+                <a href="https://www.gov.br/anvisa/pt-br/assuntos/noticias-anvisa" class="state-published">Notícias</a>
+              </li>
+              <li class="dropdown-submenu">
+                <a href="https://www.gov.br/anvisa/pt-br/assuntos/agrotoxicos" class="state-published hasDropDown">
+                  Agrotóxicos
+                </a>
+                <ul class="submenu navTree navTreeLevel1" style="display: block;">
+                  <li>
+                    <a href="https://www.gov.br/anvisa/pt-br/assuntos/agrotoxicos/disque-intoxicacao" class="state-published">
+                      Disque intoxicação
+                    </a>
+                  </li>
+                  <li>
+                    <a href="https://www.gov.br/anvisa/pt-br/setorregulado/regularizacao/agrotoxicos/monografias" class="state-published">
+                      Monografias de agrotóxicos
+                    </a>
+                  </li>
+                  <li>
+                    <a href="https://www.gov.br/anvisa/pt-br/assuntos/agrotoxicos/programa-de-analise-de-residuos-em-alimentos" class="state-published">
+                      Programa de Análise de Resíduos de Agrotóxicos em Alimentos - Para
+                    </a>
+                  </li>
+                  <li>
+                    <a href="https://www.gov.br/anvisa/pt-br/acessoainformacao/perguntasfrequentes/agrotoxicos/reavaliacao-de-agrotoxicos" class="state-published">
+                      Reavaliação de Agrotóxicos
+                    </a>
+                  </li>
+                  <li>
+                    <a href="https://www.gov.br/anvisa/pt-br/assuntos/regulamentacao/legislacao/bibliotecas-tematicas/arquivos/agrotoxicos.pdf" class="state-published">
+                      Legislação vigente
+                    </a>
+                  </li>
+                  <li>
+                    <a href="https://www.gov.br/anvisa/pt-br/centraisdeconteudo/publicacoes/agrotoxicos" class="state-published">
+                      Publicações
+                    </a>
+                  </li>
+                  <li>
+                    <a href="https://www.gov.br/anvisa/pt-br/acessoainformacao/perguntasfrequentes/agrotoxicos" class="state-published">
+                      Perguntas frequentes
+                    </a>
+                  </li>
+                </ul>
+              </li>
+              <li class="dropdown-submenu">
+                <a href="https://www.gov.br/anvisa/pt-br/assuntos/alimentos" class="state-published hasDropDown">
+                  Alimentos
+                </a>
+                <ul class="submenu navTree navTreeLevel1" style="display: block;">
+                  <li>
+                    <a href="https://www.gov.br/anvisa/pt-br/assuntos/alimentos/rotulagem" class="state-published">
+                      Rotulagem de alimentos
+                    </a>
+                  </li>
+                  <li>
+                    <a href="https://www.gov.br/anvisa/pt-br/assuntos/alimentos/fenilalanina" class="state-published">
+                      Fenilalanina em alimentos
+                    </a>
+                  </li>
+                  <li>
+                    <a href="https://www.gov.br/anvisa/pt-br/centraisdeconteudo/publicacoes/alimentos" class="state-published">
+                      Publicações
+                    </a>
+                  </li>
+                  <li>
+                    <a href="https://www.gov.br/anvisa/pt-br/assuntos/regulamentacao/legislacao/bibliotecas-tematicas/arquivos/biblioteca-de-alimentos" class="state-published">
+                      Legislação vigente
+                    </a>
+                  </li>
+                  <li>
+                    <a href="https://www.gov.br/anvisa/pt-br/acessoainformacao/perguntasfrequentes/alimentos" class="state-published">
+                      Perguntas frequentes
+                    </a>
+                  </li>
+                  <li>
+                    <a href="https://www.gov.br/anvisa/pt-br/assuntos/alimentos/participacao-em-foruns-internacionais" class="state-published">
+                      Participação em Fóruns Internacionais
+                    </a>
+                  </li>
+                  <li>
+                    <a href="https://www.gov.br/anvisa/pt-br/assuntos/alimentos/suplementos-alimentares" class="state-published">
+                      Suplementos alimentares
+                    </a>
+                  </li>
+                  <li>
+                    <a href="https://www.gov.br/anvisa/pt-br/assuntos/alimentos/informes" class="state-published">
+                      Informes
+                    </a>
+                  </li>
+                  <li>
+                    <a href="https://www.gov.br/anvisa/pt-br/assuntos/alimentos/regularizacao-de-materias-primas-ingredientes-e-embalagens" class="state-published">
+                      Regularização de matérias-primas, ingredientes e embalagens
+                    </a>
+                  </li>
+                  <li>
+                    <a href="https://www.gov.br/anvisa/pt-br/assuntos/alimentos/paineis-de-consulta-de-alimentos" class="state-published">
+                      Painéis de consulta de alimentos
+                    </a>
+                  </li>
+                  <li>
+                    <a href="https://www.gov.br/anvisa/pt-br/assuntos/alimentos/cursos-e-webinares" class="state-published">
+                      Cursos e webinares
+                    </a>
+                  </li>
+                </ul>
+              </li>
+              <li class="dropdown-submenu">
+                <a href="https://www.gov.br/anvisa/pt-br/assuntos/cosmeticos" class="state-published hasDropDown">
+                  Cosméticos
+                </a>
+                <ul class="submenu navTree navTreeLevel1" style="display: block;">
+                  <li>
+                    <a href="https://www.gov.br/anvisa/pt-br/acessoainformacao/perguntasfrequentes/cosmeticos/conceitos-e-definicoes" class="state-published">
+                      Conceitos e definições
+                    </a>
+                  </li>
+                  <li>
+                    <a href="https://www.gov.br/anvisa/pt-br/acessoainformacao/perguntasfrequentes/cosmeticos/alisantes" class="state-published">
+                      Orientações sobre alisantes
+                    </a>
+                  </li>
+                  <li>
+                    <a href="https://www.gov.br/anvisa/pt-br/assuntos/cosmeticos/cosmeticos-infantis-1" class="state-published">
+                      Cosméticos Infantis
+                    </a>
+                  </li>
+                  <li>
+                    <a href="https://www.gov.br/anvisa/pt-br/acessoainformacao/perguntasfrequentes/cosmeticos/nomenclatura-de-ingredientes" class="state-published">
+                      Nomenclatura de ingredientes
+                    </a>
+                  </li>
+                  <li>
+                    <a href="https://www.gov.br/anvisa/pt-br/assuntos/fiscalizacao-e-monitoramento/cosmetovigilancia" class="state-published">
+                      Cosmetovigilância
+                    </a>
+                  </li>
+                  <li>
+                    <a href="https://www.gov.br/anvisa/pt-br/centraisdeconteudo/publicacoes/cosmeticos" class="state-published">
+                      Publicações
+                    </a>
+                  </li>
+                  <li>
+                    <a href="https://www.gov.br/anvisa/pt-br/assuntos/regulamentacao/legislacao/bibliotecas-tematicas/arquivos/cosmeticos" class="state-published">
+                      Legislação vigente
+                    </a>
+                  </li>
+                </ul>
+              </li>
+              <li class="dropdown-submenu">
+                <a href="https://www.gov.br/anvisa/pt-br/assuntos/educacaoepesquisa" class="state-published hasDropDown">
+                  Educação e pesquisa
+                </a>
+                <ul class="submenu navTree navTreeLevel1" style="display: block;">
+                  <li>
+                    <a href="https://www.gov.br/anvisa/pt-br/assuntos/educacaoepesquisa/webinar" class="state-published">
+                      Webinares
+                    </a>
+                  </li>
+                  <li>
+                    <a href="https://www.gov.br/anvisa/pt-br/assuntos/educacaoepesquisa/formacao-e-desenvolvimento" class="state-published">
+                      Formação e desenvolvimento
+                    </a>
+                  </li>
+                  <li>
+                    <a href="https://www.gov.br/anvisa/pt-br/assuntos/educacaoepesquisa/educanvisa" class="state-published">
+                      Projeto Educanvisa
+                    </a>
+                  </li>
+                  <li>
+                    <a href="https://www.gov.br/anvisa/pt-br/assuntos/educacaoepesquisa/lab-i-visa" class="state-published">
+                      Lab-i-visa
+                    </a>
+                  </li>
+                  <li>
+                    <a href="https://www.gov.br/anvisa/pt-br/assuntos/educacaoepesquisa/biblioteca" class="state-published">
+                      Biblioteca da Anvisa
+                    </a>
+                  </li>
+                  <li>
+                    <a href="https://www.gov.br/anvisa/pt-br/assuntos/educacaoepesquisa/idiomas" class="state-published">
+                      Programa de idiomas
+                    </a>
+                  </li>
+                  <li>
+                    <a href="https://www.gov.br/anvisa/pt-br/assuntos/educacaoepesquisa/capacita-visa" class="state-published">
+                      Capacita-visa
+                    </a>
+                  </li>
+                  <li>
+                    <a href="https://www.gov.br/anvisa/pt-br/assuntos/educacaoepesquisa/proadi" class="state-published">
+                      Proadi
+                    </a>
+                  </li>
+                  <li>
+                    <a href="https://www.gov.br/anvisa/pt-br/assuntos/educacaoepesquisa/anvisa-em-rede" class="state-published">
+                      Anvisa em Rede
+                    </a>
+                  </li>
+                  <li>
+                    <a href="https://www.gov.br/anvisa/pt-br/assuntos/educacaoepesquisa/prioridades-de-pesquisa" class="state-published">
+                      Prioridades de pesquisa
+                    </a>
+                  </li>
+                  <li>
+                    <a href="https://www.gov.br/anvisa/pt-br/assuntos/educacaoepesquisa/trilhas-de-aprendizagem" class="state-published">
+                      Trilhas de Aprendizagem
+                    </a>
+                  </li>
+                  <li>
+                    <a href="https://www.gov.br/anvisa/pt-br/centraisdeconteudo/publicacoes/educacao-e-pesquisa/publicacoes-sobre-educacao-e-pesquisa" class="state-published">
+                      Publicações
+                    </a>
+                  </li>
+                </ul>
+              </li>
+              <li class="dropdown-submenu">
+                <a href="https://www.gov.br/anvisa/pt-br/assuntos/farmacopeia" class="state-published hasDropDown">
+                  Farmacopeia
+                </a>
+                <ul class="submenu navTree navTreeLevel1" style="display: block;">
+                  <li>
+                    <a href="https://www.gov.br/anvisa/pt-br/assuntos/farmacopeia/farmacopeia-brasileira" class="state-published">
+                      Farmacopeia Brasileira
+                    </a>
+                  </li>
+                  <li>
+                    <a href="https://www.gov.br/anvisa/pt-br/assuntos/farmacopeia/farmacopeia-homeopatica" class="state-published">
+                      Farmacopeia Homeopática
+                    </a>
+                  </li>
+                  <li>
+                    <a href="https://www.gov.br/anvisa/pt-br/assuntos/farmacopeia/formulario-nacional" class="state-published">
+                      Formulário Nacional
+                    </a>
+                  </li>
+                  <li>
+                    <a href="https://www.gov.br/anvisa/pt-br/assuntos/farmacopeia/formulario-fitoterapico" class="state-published">
+                      Formulário Fitoterápico
+                    </a>
+                  </li>
+                  <li>
+                    <a href="https://www.gov.br/anvisa/pt-br/assuntos/farmacopeia/formulario-homeopatico" class="state-published">
+                      Formulário Homeopático
+                    </a>
+                  </li>
+                  <li>
+                    <a href="https://www.gov.br/anvisa/pt-br/assuntos/farmacopeia/memento-fitoterapico" class="state-published">
+                      Memento Fitoterápico
+                    </a>
+                  </li>
+                  <li>
+                    <a href="https://www.gov.br/anvisa/pt-br/assuntos/farmacopeia/comite-gestor" class="state-published">
+                      Comitê Gestor
+                    </a>
+                  </li>
+                  <li>
+                    <a href="https://www.gov.br/anvisa/pt-br/assuntos/farmacopeia/comites-tematicos" class="state-published">
+                      Comitês Temáticos
+                    </a>
+                  </li>
+                  <li>
+                    <a href="https://www.gov.br/anvisa/pt-br/assuntos/farmacopeia/coordenacao" class="state-published">
+                      Coordenação da Farmacopeia Brasileira
+                    </a>
+                  </li>
+                  <li>
+                    <a href="https://www.gov.br/anvisa/pt-br/assuntos/farmacopeia/dcb" class="state-published">
+                      Denominações Comuns Brasileiras
+                    </a>
+                  </li>
+                  <li>
+                    <a href="https://www.gov.br/anvisa/pt-br/assuntos/farmacopeia/substancias-quimicas-de-referencia" class="state-published">
+                      Substâncias Químicas de Referência
+                    </a>
+                  </li>
+                  <li>
+                    <a href="https://www.gov.br/anvisa/pt-br/assuntos/regulamentacao/legislacao/bibliotecas-tematicas/arquivos/farmacopeia" class="state-published">
+                      Legislação vigente
+                    </a>
+                  </li>
+                </ul>
+              </li>
+              <li class="dropdown-submenu">
+                <a href="https://www.gov.br/anvisa/pt-br/assuntos/fiscalizacao-e-monitoramento" class="state-published hasDropDown">
+                  Fiscalização e monitoramento
+                </a>
+                <ul class="submenu navTree navTreeLevel1" style="display: block;">
+                  <li>
+                    <a href="http://antigo.anvisa.gov.br/alertas" class="state-published">
+                      Alertas
+                    </a>
+                  </li>
+                  <li>
+                    <a href="https://www.gov.br/anvisa/pt-br/assuntos/fiscalizacao-e-monitoramento/notificacoes" class="state-published">
+                      Notificações
+                    </a>
+                  </li>
+                  <li>
+                    <a href="https://www.gov.br/anvisa/pt-br/assuntos/fiscalizacao-e-monitoramento/roubos-furtos-e-extravios" class="state-published">
+                      Roubos, furtos e extravios
+                    </a>
+                  </li>
+                  <li>
+                    <a href="https://www.gov.br/anvisa/pt-br/assuntos/fiscalizacao-e-monitoramento/consulta-de-produtos-irregulares" class="state-published">
+                      Consulta de produtos irregulares
+                    </a>
+                  </li>
+                  <li>
+                    <a href="https://www.gov.br/anvisa/pt-br/assuntos/fiscalizacao-e-monitoramento/cartas-aos-profissionais-de-saude" class="state-published">
+                      Cartas aos profissionais de saúde
+                    </a>
+                  </li>
+                  <li>
+                    <a href="https://www.gov.br/anvisa/pt-br/assuntos/fiscalizacao-e-monitoramento/sngpc" class="state-published">
+                      SNGPC
+                    </a>
+                  </li>
+                  <li>
+                    <a href="https://www.gov.br/anvisa/pt-br/assuntos/fiscalizacao-e-monitoramento/rastreabilidade" class="state-published">
+                      Rastreabilidade
+                    </a>
+                  </li>
+                  <li>
+                    <a href="https://www.gov.br/anvisa/pt-br/assuntos/fiscalizacao-e-monitoramento/rede-sentinela" class="state-published">
+                      Rede Sentinela
+                    </a>
+                  </li>
+                  <li>
+                    <a href="https://www.gov.br/anvisa/pt-br/assuntos/fiscalizacao-e-monitoramento/farmacovigilancia" class="state-published">
+                      Farmacovigilância
+                    </a>
+                  </li>
+                  <li>
+                    <a href="https://www.gov.br/anvisa/pt-br/assuntos/fiscalizacao-e-monitoramento/tecnovigilancia" class="state-published">
+                      Tecnovigilância
+                    </a>
+                  </li>
+                  <li>
+                    <a href="https://www.gov.br/anvisa/pt-br/assuntos/fiscalizacao-e-monitoramento/biovigilancia" class="state-published">
+                      Biovigilância
+                    </a>
+                  </li>
+                  <li>
+                    <a href="https://www.gov.br/anvisa/pt-br/assuntos/fiscalizacao-e-monitoramento/cosmetovigilancia" class="state-published">
+                      Cosmetovigilância
+                    </a>
+                  </li>
+                  <li>
+                    <a href="https://www.gov.br/anvisa/pt-br/assuntos/fiscalizacao-e-monitoramento/nutrivigilancia" class="state-published">
+                      Nutrivigilância
+                    </a>
+                  </li>
+                  <li>
+                    <a href="https://www.gov.br/anvisa/pt-br/assuntos/fiscalizacao-e-monitoramento/hemovigilancia" class="state-published">
+                      Hemovigilância
+                    </a>
+                  </li>
+                  <li>
+                    <a href="https://www.gov.br/anvisa/pt-br/assuntos/fiscalizacao-e-monitoramento/vigilancia-de-saneantes" class="state-published">
+                      Vigilância de saneantes
+                    </a>
+                  </li>
+                  <li>
+                    <a href="https://www.gov.br/anvisa/pt-br/assuntos/fiscalizacao-e-monitoramento/renaciat" class="state-published">
+                      Renaciat
+                    </a>
+                  </li>
+                  <li>
+                    <a href="https://www.gov.br/anvisa/pt-br/assuntos/fiscalizacao-e-monitoramento/biblioteca-notify" class="state-published">
+                      Biblioteca Notify
+                    </a>
+                  </li>
+                  <li>
+                    <a href="https://www.gov.br/anvisa/pt-br/assuntos/fiscalizacao-e-monitoramento/programas-nacionais-de-monitoramento-de-alimentos" class="state-published">
+                      Programas Nacionais de Monitoramento de Alimentos
+                    </a>
+                  </li>
+                  <li>
+                    <a href="https://www.gov.br/anvisa/pt-br/assuntos/fiscalizacao-e-monitoramento/mercado" class="state-published">
+                      Monitoramento de mercado
+                    </a>
+                  </li>
+                  <li>
+                    <a href="https://www.gov.br/anvisa/pt-br/assuntos/fiscalizacao-e-monitoramento/propaganda" class="state-published">
+                      Monitoramento da propaganda
+                    </a>
+                  </li>
+                  <li>
+                    <a href="https://www.gov.br/anvisa/pt-br/centraisdeconteudo/publicacoes/fiscalizacao-e-monitoramento" class="state-published">
+                      Publicações
+                    </a>
+                  </li>
+                </ul>
+              </li>
+              <li class="dropdown-submenu">
+                <a href="https://www.gov.br/anvisa/pt-br/assuntos/laboratorios" class="state-published hasDropDown">
+                  Laboratórios Analíticos
+                </a>
+                <ul class="submenu navTree navTreeLevel1" style="display: block;">
+                  <li>
+                    <a href="https://www.gov.br/anvisa/pt-br/assuntos/laboratorios/reblas" class="state-published">
+                      Rede Brasileira de Laboratórios Analíticos em Saúde - Reblas
+                    </a>
+                  </li>
+                  <li>
+                    <a href="https://www.gov.br/anvisa/pt-br/assuntos/laboratorios/rnlvisa" class="state-published">
+                      Rede Nacional de Laboratórios em Vigilância Sanitária - RNLVISA
+                    </a>
+                  </li>
+                  <li>
+                    <a href="https://www.gov.br/anvisa/pt-br/assuntos/laboratorios/laboratorios-credenciados" class="state-published">
+                      Laboratórios credenciados
+                    </a>
+                  </li>
+                  <li>
+                    <a href="https://www.gov.br/anvisa/pt-br/assuntos/laboratorios/programas-de-monitoramento-analitico-1" class="state-published">
+                      Programas de monitoramento analítico
+                    </a>
+                  </li>
+                  <li>
+                    <a href="https://www.gov.br/anvisa/pt-br/centraisdeconteudo/publicacoes/laboratorios" class="state-published">
+                      Publicações
+                    </a>
+                  </li>
+                  <li>
+                    <a href="https://www.gov.br/anvisa/pt-br/assuntos/regulamentacao/legislacao/bibliotecas-tematicas/arquivos/biblioteca-de-laboratorios-analiticos" class="state-published">
+                      Legislação vigente
+                    </a>
+                  </li>
+                </ul>
+              </li>
+              <li class="dropdown-submenu">
+                <a href="https://www.gov.br/anvisa/pt-br/assuntos/medicamentos" class="state-published hasDropDown">
+                  Medicamentos
+                </a>
+                <ul class="submenu navTree navTreeLevel1" style="display: block;">
+                  <li>
+                    <a href="https://www.gov.br/anvisa/pt-br/sistemas/consulta-a-registro-de-medicamentos" class="state-published">
+                      Consulta de medicamentos regularizados
+                    </a>
+                  </li>
+                  <li>
+                    <a href="http://antigo.anvisa.gov.br/alertas/-/buscar?p_p_id=anvisabuscaavancada_WAR_anvisabuscaavancadaportlet&amp;keywords=&amp;dataInicial=&amp;dataFinal=&amp;categoryIds=34506" class="state-published">
+                      Alertas
+                    </a>
+                  </li>
+                  <li>
+                    <a href="https://www.gov.br/anvisa/pt-br/assuntos/medicamentos/novos-medicamentos-e-indicacoes" class="state-published">
+                      Novos medicamentos e indicações
+                    </a>
+                  </li>
+                  <li>
+                    <a href="https://www.gov.br/anvisa/pt-br/assuntos/medicamentos/cmed" class="state-published">
+                      Câmara de Regulação do Mercado de Medicamentos - CMED
+                    </a>
+                  </li>
+                  <li>
+                    <a href="https://www.gov.br/anvisa/pt-br/assuntos/medicamentos/bulas-e-rotulos" class="state-published">
+                      Bulas e rótulos
+                    </a>
+                  </li>
+                  <li>
+                    <a href="https://www.gov.br/anvisa/pt-br/acessoainformacao/perguntasfrequentes/medicamentos/conceitos-e-definicoes/conceitos-e-definicoes" class="state-published">
+                      Conceitos e definições
+                    </a>
+                  </li>
+                  <li>
+                    <a href="https://www.gov.br/anvisa/pt-br/assuntos/medicamentos/genericos" class="state-published">
+                      Genéricos
+                    </a>
+                  </li>
+                  <li>
+                    <a href="https://www.gov.br/anvisa/pt-br/assuntos/medicamentos/similares" class="state-published">
+                      Similares
+                    </a>
+                  </li>
+                  <li>
+                    <a href="https://www.gov.br/anvisa/pt-br/assuntos/medicamentos/fitoterapicos" class="state-published">
+                      Fitoterápicos
+                    </a>
+                  </li>
+                  <li>
+                    <a href="https://www.gov.br/anvisa/pt-br/assuntos/medicamentos/fracionamento" class="state-published">
+                      Fracionamento de medicamentos
+                    </a>
+                  </li>
+                  <li>
+                    <a href="https://www.gov.br/anvisa/pt-br/assuntos/fiscalizacao-e-monitoramento/mercado/descontinuacao-de-medicamentos" class="state-published">
+                      Descontinuação de medicamentos
+                    </a>
+                  </li>
+                  <li>
+                    <a href="https://www.gov.br/anvisa/pt-br/assuntos/medicamentos/controlados" class="state-published">
+                      Controlados
+                    </a>
+                  </li>
+                  <li>
+                    <a href="https://www.gov.br/anvisa/pt-br/assuntos/medicamentos/pesquisaclinica" class="state-published">
+                      Pesquisa Clínica
+                    </a>
+                  </li>
+                  <li>
+                    <a href="https://www.gov.br/anvisa/pt-br/assuntos/regulamentacao/legislacao/bibliotecas-tematicas/arquivos/medicamentos" class="state-published">
+                      Legislação vigente
+                    </a>
+                  </li>
+                  <li>
+                    <a href="https://www.gov.br/anvisa/pt-br/centraisdeconteudo/publicacoes/medicamentos" class="state-published">
+                      Publicações
+                    </a>
+                  </li>
+                </ul>
+              </li>
+              <li class="dropdown-submenu">
+                <a href="https://www.gov.br/anvisa/pt-br/assuntos/paf" class="state-published hasDropDown">
+                  Portos, aeroportos e fronteiras
+                </a>
+                <ul class="submenu navTree navTreeLevel1" style="display: block;">
+                  <li>
+                    <a href="https://www.gov.br/anvisa/pt-br/assuntos/paf/coronavirus" class="state-published">
+                      Coronavírus
+                    </a>
+                  </li>
+                  <li>
+                    <a href="https://www.gov.br/anvisa/pt-br/assuntos/paf/certificado-internacional-de-vacinacao" class="state-published">
+                      Certificado Internacional de Vacinação
+                    </a>
+                  </li>
+                  <li>
+                    <a href="https://www.gov.br/anvisa/pt-br/assuntos/paf/cruzeiros" class="state-published">
+                      Navios de cruzeiro
+                    </a>
+                  </li>
+                  <li>
+                    <a href="https://www.gov.br/anvisa/pt-br/assuntos/paf/regras-de-bagagem" class="state-published">
+                      Regras de bagagem
+                    </a>
+                  </li>
+                  <li>
+                    <a href="https://www.gov.br/anvisa/pt-br/assuntos/paf/saude-do-viajante" class="state-published">
+                      Saúde do viajante
+                    </a>
+                  </li>
+                  <li>
+                    <a href="https://www.gov.br/anvisa/pt-br/assuntos/paf/fiscalizacao" class="state-published">
+                      Fiscalização
+                    </a>
+                  </li>
+                  <li>
+                    <a href="https://www.gov.br/anvisa/pt-br/assuntos/paf/importacao" class="state-published">
+                      Importação de produtos sujeitos à vigilância sanitária
+                    </a>
+                  </li>
+                  <li>
+                    <a href="https://www.gov.br/anvisa/pt-br/assuntos/paf/regulamento-sanitario-internacional" class="state-published">
+                      Regulamento Sanitário Internacional
+                    </a>
+                  </li>
+                  <li>
+                    <a href="https://www.gov.br/anvisa/pt-br/assuntos/regulamentacao/legislacao/bibliotecas-tematicas/arquivos/paf" class="state-published">
+                      Legislação vigente
+                    </a>
+                  </li>
+                  <li>
+                    <a href="https://www.gov.br/anvisa/pt-br/composicao/quinta-diretoria/gerencia-geral-de-portos-aeroportos-fronteiras-e-recintos-alfandegados/lista-dos-postos-de-vigilancia-sanitaria-em-portos-aeroportos-e-fronteiras/lista-de-enderecos-ggpaf-01-09-2020.pdf"
+                      class="state-published">
+                      Postos da Anvisa nos estados
+                    </a>
+                  </li>
+                  <li>
+                    <a href="https://www.gov.br/anvisa/pt-br/centraisdeconteudo/publicacoes/portos-aeroportos-e-fronteiras" class="state-published">
+                      Publicações
+                    </a>
+                  </li>
+                </ul>
+              </li>
+              <li class="dropdown-submenu">
+                <a href="https://www.gov.br/anvisa/pt-br/assuntos/produtosparasaude" class="state-published hasDropDown">
+                  Produtos para saúde
+                </a>
+                <ul class="submenu navTree navTreeLevel1" style="display: block;">
+                  <li>
+                    <a href="https://www.gov.br/anvisa/pt-br/acessoainformacao/perguntasfrequentes/produtosparasaude/conceitos-e-definicoes" class="state-published">
+                      Conceitos e definições
+                    </a>
+                  </li>
+                  <li>
+                    <a href="https://consultas.anvisa.gov.br/#/saude/" class="state-published">
+                      Consulta de produtos regularizados
+                    </a>
+                  </li>
+                  <li>
+                    <a href="https://www.gov.br/anvisa/pt-br/assuntos/produtosparasaude/coronavirus" class="state-published">
+                      Produtos para diagnóstico in vitro de COVID-19 regularizados
+                    </a>
+                  </li>
+                  <li>
+                    <a href="https://www.gov.br/anvisa/pt-br/assuntos/produtosparasaude/lista-de-dispositivos-medicos-regularizados" class="state-published">
+                      Lista de dispositivos médicos regularizados
+                    </a>
+                  </li>
+                  <li>
+                    <a href="https://www.gov.br/anvisa/pt-br/assuntos/fiscalizacao-e-monitoramento/mercado/produtos-para-a-saude" class="state-published">
+                      Monitoramento econômico de dispositivos médicos
+                    </a>
+                  </li>
+                  <li>
+                    <a href="https://www.gov.br/anvisa/pt-br/assuntos/produtosparasaude/temas-em-destaque" class="state-published">
+                      Temas em destaque
+                    </a>
+                  </li>
+                  <li>
+                    <a href="https://www.gov.br/anvisa/pt-br/assuntos/produtosparasaude/proteses-mamarias" class="state-published">
+                      Próteses mamárias
+                    </a>
+                  </li>
+                  <li>
+                    <a href="https://www.gov.br/anvisa/pt-br/assuntos/produtosparasaude/mdsap" class="state-published">
+                      MDSAP
+                    </a>
+                  </li>
+                  <li>
+                    <a href="https://www.gov.br/anvisa/pt-br/assuntos/regulamentacao/legislacao/bibliotecas-tematicas/arquivos/produtos" class="state-published">
+                      Legislação vigente
+                    </a>
+                  </li>
+                  <li>
+                    <a href="https://www.gov.br/anvisa/pt-br/centraisdeconteudo/publicacoes/produtos-para-a-saude" class="state-published">
+                      Publicações
+                    </a>
+                  </li>
+                </ul>
+              </li>
+              <li class="dropdown-submenu">
+                <a href="https://www.gov.br/anvisa/pt-br/assuntos/regulamentacao" class="state-published hasDropDown">
+                  Regulamentação
+                </a>
+                <ul class="submenu navTree navTreeLevel1" style="display: block;">
+                  <li>
+                    <a href="https://www.gov.br/anvisa/pt-br/assuntos/regulamentacao/agenda-regulatoria" class="state-published">
+                      Agenda regulatória
+                    </a>
+                  </li>
+                  <li>
+                    <a href="https://www.gov.br/anvisa/pt-br/assuntos/regulamentacao/air" class="state-published">
+                      Análise de Impacto Regulatório
+                    </a>
+                  </li>
+                  <li>
+                    <a href="https://www.gov.br/anvisa/pt-br/assuntos/regulamentacao/carga-administrativa" class="state-published">
+                      Carga administrativa
+                    </a>
+                  </li>
+                  <li>
+                    <a href="https://www.gov.br/anvisa/pt-br/assuntos/regulamentacao/gestao-do-estoque" class="state-published">
+                      Gestão do estoque regulatório
+                    </a>
+                  </li>
+                  <li>
+                    <a href="https://www.gov.br/anvisa/pt-br/assuntos/regulamentacao/legislacao" class="state-published">
+                      Legislação
+                    </a>
+                  </li>
+                  <li>
+                    <a href="https://www.gov.br/anvisa/pt-br/assuntos/regulamentacao/qualidade-regulatoria" class="state-published">
+                      Melhoria da qualidade regulatória
+                    </a>
+                  </li>
+                  <li>
+                    <a href="https://www.gov.br/anvisa/pt-br/assuntos/regulamentacao/monitoramento-e-avaliacao-de-resultado-regulatorio" class="state-published">
+                      Monitoramento e Avaliação de Resultado Regulatório
+                    </a>
+                  </li>
+                  <li>
+                    <a href="https://www.gov.br/anvisa/pt-br/assuntos/regulamentacao/observatorio" class="state-published">
+                      Observatório da regulação
+                    </a>
+                  </li>
+                  <li>
+                    <a href="https://www.gov.br/anvisa/pt-br/assuntos/regulamentacao/participacao-social" class="state-published">
+                      Participaçao social na regulação
+                    </a>
+                  </li>
+                  <li>
+                    <a href="http://antigo.anvisa.gov.br/propostas-regulatorias" class="state-published">
+                      Propostas regulatórias
+                    </a>
+                  </li>
+                  <li>
+                    <a href="https://www.gov.br/anvisa/pt-br/assuntos/regulamentacao/produtos-fronteira-2" class="state-published">
+                      Produtos Fronteira
+                    </a>
+                  </li>
+                </ul>
+              </li>
+              <li class="dropdown-submenu">
+                <a href="https://www.gov.br/anvisa/pt-br/assuntos/saneantes" class="state-published hasDropDown">
+                  Saneantes
+                </a>
+                <ul class="submenu navTree navTreeLevel1" style="display: block;">
+                  <li>
+                    <a href="https://www.gov.br/anvisa/pt-br/acessoainformacao/perguntasfrequentes/saneantes/conceitos-e-definicoes" class="state-published">
+                      Conceitos e definições
+                    </a>
+                  </li>
+                  <li>
+                    <a href="https://www.gov.br/anvisa/pt-br/centraisdeconteudo/publicacoes/saneantes/cartilha-de-orientacao-para-os-consumidores-de-saneantes" class="state-published">
+                      Orientações para os consumidores
+                    </a>
+                  </li>
+                  <li>
+                    <a href="https://www.gov.br/anvisa/pt-br/assuntos/saneantes/aedes-aegypti" class="state-published">
+                      Produtos para o combate ao Aedes aegypti
+                    </a>
+                  </li>
+                  <li>
+                    <a href="https://www.gov.br/anvisa/pt-br/centraisdeconteudo/publicacoes/saneantes" class="state-published">
+                      Publicações
+                    </a>
+                  </li>
+                  <li>
+                    <a href="https://www.gov.br/anvisa/pt-br/assuntos/regulamentacao/legislacao/bibliotecas-tematicas/arquivos/biblioteca-de-saneantes_portal.pdf" class="state-published">
+                      Legislação vigente
+                    </a>
+                  </li>
+                </ul>
+              </li>
+              <li class="dropdown-submenu">
+                <a href="https://www.gov.br/anvisa/pt-br/assuntos/sangue" class="state-published hasDropDown">
+                  Sangue, tecidos, células, órgãos e terapias avançadas
+                </a>
+                <ul class="submenu navTree navTreeLevel1" style="display: block;">
+                  <li>
+                    <a href="https://www.gov.br/anvisa/pt-br/acessoainformacao/perguntasfrequentes/sangue/conceitos-e-definicoes" class="state-published">
+                      Conceitos e definições
+                    </a>
+                  </li>
+                  <li>
+                    <a href="https://www.gov.br/anvisa/pt-br/assuntos/sangue/cordao-umbilical" class="state-published">
+                      Sangue de cordão umbilical
+                    </a>
+                  </li>
+                  <li>
+                    <a href="https://www.gov.br/anvisa/pt-br/assuntos/sangue/terapias-avancadas" class="state-published">
+                      Terapias avançadas
+                    </a>
+                  </li>
+                  <li>
+                    <a href="https://www.gov.br/anvisa/pt-br/assuntos/sangue/importacao-de-celulas-e-tecidos-1" class="state-published">
+                      Importação de células e tecidos
+                    </a>
+                  </li>
+                  <li>
+                    <a href="https://www.gov.br/anvisa/pt-br/assuntos/sangue/transporte-de-material-biologico" class="state-published">
+                      Transporte
+                    </a>
+                  </li>
+                  <li>
+                    <a href="https://www.gov.br/anvisa/pt-br/assuntos/sangue/inspecao" class="state-published">
+                      Inspeção
+                    </a>
+                  </li>
+                  <li>
+                    <a href="https://www.gov.br/anvisa/pt-br/assuntos/sangue/capacitacoes" class="state-published">
+                      Capacitações
+                    </a>
+                  </li>
+                  <li>
+                    <a href="https://www.gov.br/anvisa/pt-br/assuntos/sangue/servicos-hemoterapia-cadastrados" class="state-published">
+                      Estabelecimentos de sangue, tecidos e células
+                    </a>
+                  </li>
+                  <li>
+                    <a href="https://www.gov.br/anvisa/pt-br/assuntos/sangue/dados-de-producao" class="state-published">
+                      Dados de produção
+                    </a>
+                  </li>
+                  <li>
+                    <a href="https://www.gov.br/anvisa/pt-br/centraisdeconteudo/publicacoes/sangue-tecidos-celulas-e-orgaos" class="state-published">
+                      Publicações
+                    </a>
+                  </li>
+                  <li>
+                    <a href="https://www.gov.br/anvisa/pt-br/assuntos/regulamentacao/legislacao/bibliotecas-tematicas/arquivos/sangue" class="state-published">
+                      Legislação vigente
+                    </a>
+                  </li>
+                </ul>
+              </li>
+              <li class="dropdown-submenu">
+                <a href="https://www.gov.br/anvisa/pt-br/assuntos/servicosdesaude" class="state-published hasDropDown">
+                  Serviços de saúde
+                </a>
+                <ul class="submenu navTree navTreeLevel1" style="display: block;">
+                  <li>
+                    <a href="https://www.gov.br/anvisa/pt-br/assuntos/servicosdesaude/seguranca-do-paciente" class="state-published">
+                      Segurança do paciente
+                    </a>
+                  </li>
+                  <li>
+                    <a href="https://www.gov.br/anvisa/pt-br/assuntos/servicosdesaude/prevencao-e-controle-de-infeccao-e-resistencia-microbiana" class="state-published">
+                      Prevenção e Controle de Infecção e Resistência Microbiana
+                    </a>
+                  </li>
+                  <li>
+                    <a href="https://www.gov.br/anvisa/pt-br/assuntos/servicosdesaude/notificacoes" class="state-published">
+                      Notificações
+                    </a>
+                  </li>
+                  <li>
+                    <a href="https://www.gov.br/anvisa/pt-br/assuntos/servicosdesaude/saloes-tatuagens-creches" class="state-published">
+                      Salões, tatuagens, creches e outros serviços
+                    </a>
+                  </li>
+                  <li>
+                    <a href="https://www.gov.br/anvisa/pt-br/assuntos/servicosdesaude/gerenciamento-de-residuos" class="state-published">
+                      Gerenciamento de resíduos
+                    </a>
+                  </li>
+                  <li>
+                    <a href="https://www.gov.br/anvisa/pt-br/assuntos/servicosdesaude/instituicoes-de-longa-permanencia-para-idosos" class="state-published">
+                      Instituições de Longa Permanência para Idosos
+                    </a>
+                  </li>
+                  <li>
+                    <a href="https://www.gov.br/anvisa/pt-br/assuntos/servicosdesaude/comunidades-terapeuticas-acolhedoras" class="state-published">
+                      Comunidades Terapêuticas Acolhedoras
+                    </a>
+                  </li>
+                  <li>
+                    <a href="https://www.gov.br/anvisa/pt-br/assuntos/servicosdesaude/projeto-de-harmonizacao-nacional-das-acoes-de-inspecao-sanitaria" class="state-published">
+                      Projeto de Harmonização Nacional das Ações de Inspeção Sanitária em Serviços de Saúde e de Interesse para saúde
+                    </a>
+                  </li>
+                  <li>
+                    <a href="https://www.gov.br/anvisa/pt-br/assuntos/servicosdesaude/seguranca-do-paciente/covid-19" class="state-published">
+                      Covid-19
+                    </a>
+                  </li>
+                  <li>
+                    <a href="https://www.gov.br/anvisa/pt-br/assuntos/servicosdesaude/temas-em-destaque" class="state-published">
+                      Temas em destaque
+                    </a>
+                  </li>
+                  <li>
+                    <a href="https://www.gov.br/anvisa/pt-br/assuntos/servicosdesaude/cursos-e-capacitacoes" class="state-published">
+                      Cursos e capacitações
+                    </a>
+                  </li>
+                  <li>
+                    <a href="https://www.gov.br/anvisa/pt-br/assuntos/servicosdesaude/regulamentacao-servicos-de-saude-servicos-de-interesse-a-saude" class="state-published">
+                      Regulamentação serviços de saúde / serviços de interesse à saúde
+                    </a>
+                  </li>
+                  <li>
+                    <a href="https://www.gov.br/anvisa/pt-br/centraisdeconteudo/publicacoes/servicosdesaude/notas-tecnicas" class="state-published">
+                      Notas técnicas
+                    </a>
+                  </li>
+                  <li>
+                    <a href="https://www.gov.br/anvisa/pt-br/centraisdeconteudo/publicacoes/servicosdesaude" class="state-published">
+                      Publicações
+                    </a>
+                  </li>
+                  <li>
+                    <a href="https://www.gov.br/anvisa/pt-br/acessoainformacao/perguntasfrequentes/servicos-de-saude" class="state-published">
+                      Perguntas frequentes
+                    </a>
+                  </li>
+                </ul>
+              </li>
+              <li class="dropdown-submenu">
+                <a href="https://www.gov.br/anvisa/pt-br/assuntos/snvs" class="state-published hasDropDown">
+                  Sistema Nacional de Vigilância Sanitária
+                </a>
+                <ul class="submenu navTree navTreeLevel1" style="display: block;">
+                  <li>
+                    <a href="https://www.gov.br/anvisa/pt-br/assuntos/snvs/gtvisa" class="state-published">
+                      GT-Visa
+                    </a>
+                  </li>
+                  <li>
+                    <a href="https://www.gov.br/anvisa/pt-br/assuntos/snvs/financiamento" class="state-published">
+                      Financiamento
+                    </a>
+                  </li>
+                  <li>
+                    <a href="https://www.gov.br/anvisa/pt-br/assuntos/snvs/projetos" class="state-published">
+                      Projetos para o SNVS
+                    </a>
+                  </li>
+                  <li>
+                    <a href="https://www.gov.br/anvisa/pt-br/assuntos/snvs/contatos-vigilancias-sanitarias" class="state-published">
+                      Contatos das vigilâncias sanitárias
+                    </a>
+                  </li>
+                  <li>
+                    <a href="https://www.gov.br/anvisa/pt-br/assuntos/snvs/inclusao-produtiva" class="state-published">
+                      Inclusão produtiva com segurança sanitária
+                    </a>
+                  </li>
+                  <li>
+                    <a href="https://www.gov.br/anvisa/pt-br/assuntos/snvs/rede-consumo-seguro-e-saude" class="state-published">
+                      Rede Consumo Seguro e Saúde
+                    </a>
+                  </li>
+                  <li>
+                    <a href="https://www.gov.br/anvisa/pt-br/assuntos/regulamentacao/legislacao/bibliotecas-tematicas/arquivos/snvs/" class="state-published">
+                      Legislação vigente
+                    </a>
+                  </li>
+                  <li>
+                    <a href="https://www.gov.br/anvisa/pt-br/centraisdeconteudo/publicacoes/sistema-nacional-de-vigilancia-sanitaria" class="state-published">
+                      Publicações
+                    </a>
+                  </li>
+                </ul>
+              </li>
+              <li class="dropdown-submenu">
+                <a href="https://www.gov.br/anvisa/pt-br/assuntos/tabaco" class="state-published hasDropDown">
+                  Tabaco
+                </a>
+                <ul class="submenu navTree navTreeLevel1" style="display: block;">
+                  <li>
+                    <a href="https://www.gov.br/anvisa/pt-br/assuntos/tabaco/consulta-a-registro" class="state-published">
+                      Consulta a registro
+                    </a>
+                  </li>
+                  <li>
+                    <a href="https://www.gov.br/anvisa/pt-br/assuntos/tabaco/danos-a-saude" class="state-published">
+                      Danos à saúde
+                    </a>
+                  </li>
+                  <li>
+                    <a href="https://www.gov.br/anvisa/pt-br/assuntos/tabaco/cigarro-eletronico" class="state-published">
+                      Cigarro eletrônico
+                    </a>
+                  </li>
+                  <li>
+                    <a href="https://www.gov.br/anvisa/pt-br/assuntos/tabaco/ambientes-livres" class="state-published">
+                      Ambientes livres de tabaco
+                    </a>
+                  </li>
+                  <li>
+                    <a href="https://www.gov.br/anvisa/pt-br/assuntos/tabaco/advertencias-sanitarias" class="state-published">
+                      Embalagens e advertências sanitárias
+                    </a>
+                  </li>
+                  <li>
+                    <a href="https://www.gov.br/anvisa/pt-br/setorregulado/regularizacao/tabaco/propaganda-e-exposicao" class="state-published">
+                      Propaganda e exposicao
+                    </a>
+                  </li>
+                  <li>
+                    <a href="https://www.gov.br/anvisa/pt-br/assuntos/tabaco/aditivos" class="state-published">
+                      Aditivos
+                    </a>
+                  </li>
+                  <li>
+                    <a href="https://www.gov.br/anvisa/pt-br/assuntos/tabaco/disque-saude" class="state-published">
+                      Disque Saúde
+                    </a>
+                  </li>
+                  <li>
+                    <a href="https://www.gov.br/anvisa/pt-br/assuntos/tabaco/fiscalizacao" class="state-published">
+                      Fiscalização
+                    </a>
+                  </li>
+                  <li>
+                    <a href="https://www.gov.br/anvisa/pt-br/assuntos/tabaco/capacitacoes" class="state-published">
+                      Capacitações
+                    </a>
+                  </li>
+                  <li>
+                    <a href="https://www.gov.br/anvisa/pt-br/assuntos/tabaco/convencao-quadro" class="state-published">
+                      Convenção-Quadro
+                    </a>
+                  </li>
+                  <li>
+                    <a href="https://www.gov.br/anvisa/pt-br/assuntos/tabaco/temas-em-regulamentacao" class="state-published">
+                      Temas em regulamentação
+                    </a>
+                  </li>
+                  <li>
+                    <a href="https://www.gov.br/anvisa/pt-br/centraisdeconteudo/publicacoes/tabaco" class="state-published">
+                      Publicações
+                    </a>
+                  </li>
+                  <li>
+                    <a href="https://www.gov.br/anvisa/pt-br/assuntos/regulamentacao/legislacao/bibliotecas-tematicas/arquivos/tabaco" class="state-published">
+                      Legislação vigente
+                    </a>
+                  </li>
+                </ul>
+              </li>
+            </ul>
+          </li>
+          <li class="plain dropdown-submenu"><a href="https://www.gov.br/anvisa/pt-br/setorregulado" class="plain">Setor Regulado</a>
+            <ul class="submenu">
+              <li class="dropdown-submenu">
+                <a href="https://www.gov.br/anvisa/pt-br/setorregulado/administrativo" class="state-published hasDropDown">
+                  Administrativo
+                </a>
+                <ul class="submenu navTree navTreeLevel1" style="display: block;">
+                  <li>
+                    <a href="https://www.gov.br/anvisa/pt-br/sistemas/cadastros" class="state-published">
+                      Cadastros
+                    </a>
+                  </li>
+                  <li>
+                    <a href="https://www.gov.br/anvisa/pt-br/setorregulado/administrativo/porte-de-empresa-1" class="state-published">
+                      Porte de empresa
+                    </a>
+                  </li>
+                  <li>
+                    <a href="http://www.gov.br/anvisa/pt-br/acessoainformacao/perguntasfrequentes/administrativo/taxas" class="state-published">
+                      Taxas
+                    </a>
+                  </li>
+                  <li>
+                    <a href="https://www.gov.br/anvisa/pt-br/acessoainformacao/perguntasfrequentes/administrativo/protocolo" class="state-published">
+                      Protocolo
+                    </a>
+                  </li>
+                  <li>
+                    <a href="https://www.gov.br/anvisa/pt-br/setorregulado/administrativo/acompanhamento" class="state-published">
+                      Acompanhamento de processos
+                    </a>
+                  </li>
+                  <li>
+                    <a href="https://www.gov.br/anvisa/pt-br/acessoainformacao/perguntasfrequentes/administrativo/exigencia-tecnica" class="state-published">
+                      Exigência técnica
+                    </a>
+                  </li>
+                  <li>
+                    <a href="https://www.gov.br/anvisa/pt-br/setorregulado/administrativo/aditamento" class="state-published">
+                      Aditamento
+                    </a>
+                  </li>
+                  <li>
+                    <a href="https://www.gov.br/anvisa/pt-br/acessoainformacao/perguntasfrequentes/administrativo/retificacao-de-publicacao" class="state-published">
+                      Retificação de publicação
+                    </a>
+                  </li>
+                  <li>
+                    <a href="https://www.gov.br/anvisa/pt-br/acessoainformacao/perguntasfrequentes/administrativo/transferencia-de-titularidade" class="state-published">
+                      Transferência de Titularidade
+                    </a>
+                  </li>
+                  <li>
+                    <a href="https://www.gov.br/anvisa/pt-br/setorregulado/administrativo/acompanhamento" class="state-published">
+                      Acompanhamento de processo
+                    </a>
+                  </li>
+                </ul>
+              </li>
+              <li class="dropdown-submenu">
+                <a href="https://www.gov.br/anvisa/pt-br/setorregulado/autorizacao-de-funcionamento-afe-ou-ae" class="state-published hasDropDown">
+                  Autorização de Funcionamento (AFE ou AE)
+                </a>
+                <ul class="submenu navTree navTreeLevel1" style="display: block;">
+                  <li>
+                    <a href="https://www.gov.br/anvisa/pt-br/acessoainformacao/perguntasfrequentes/administrativo/autorizacao-de-funcionamento-afe-ou-ae" class="state-published">
+                      Perguntas frequentes
+                    </a>
+                  </li>
+                  <li>
+                    <a href="https://www.gov.br/anvisa/pt-br/setorregulado/autorizacao-de-funcionamento-afe-ou-ae/solicitar-autorizacao-de-funcionamento-afe-ou-ae" class="state-published">
+                      Solicitar
+                    </a>
+                  </li>
+                  <li>
+                    <a href="https://www.gov.br/anvisa/pt-br/setorregulado/autorizacao-de-funcionamento-afe-ou-ae/alterar-ou-cancelar-afe-ou-ae" class="state-published">
+                      Alterar ou Cancelar
+                    </a>
+                  </li>
+                  <li>
+                    <a href="https://www.gov.br/pt-br/servicos/solicitar-certificado-de-autorizacao-de-funcionamento-ou-autorizacao-especial" class="state-published">
+                      Certificado de AFE
+                    </a>
+                  </li>
+                  <li>
+                    <a href="https://www.gov.br/anvisa/pt-br/setorregulado/farmacias-e-drogarias/autorizacao-de-funcionamento-afe-ou-autorizacao-especial-ae" class="state-published">
+                      Farmácias e drogarias
+                    </a>
+                  </li>
+                  <li>
+                    <a href="https://www.gov.br/anvisa/pt-br/setorregulado/autorizacao-de-funcionamento-afe-ou-ae/portos-aeroportos-e-fronteiras-1" class="state-published">
+                      Portos, aeroportos e fronteiras
+                    </a>
+                  </li>
+                </ul>
+              </li>
+              <li class="dropdown-submenu">
+                <a href="https://www.gov.br/anvisa/pt-br/setorregulado/certificados-de-boas-praticas" class="state-published hasDropDown">
+                  Certificados de Boas Práticas
+                </a>
+                <ul class="submenu navTree navTreeLevel1" style="display: block;">
+                  <li>
+                    <a href="https://www.gov.br/pt-br/temas/solicitacao-de-certificados-de-boas-praticas-da-vigilancia-sanitaria" class="state-published">
+                      Solicitar
+                    </a>
+                  </li>
+                  <li>
+                    <a href="https://www.gov.br/pt-br/temas/alteracao-de-certificados-de-boas-praticas-da-vigilancia-sanitaria" class="state-published">
+                      Alterar
+                    </a>
+                  </li>
+                  <li>
+                    <a href="https://www.gov.br/pt-br/temas/renovacao-de-certificados-de-boas-praticas-da-vigilancia-sanitaria" class="state-published">
+                      Renovar
+                    </a>
+                  </li>
+                  <li>
+                    <a href="https://www.gov.br/pt-br/temas/cancelamento-de-certificados-de-boas-praticas-da-vigilancia-sanitaria" class="state-published">
+                      Cancelar
+                    </a>
+                  </li>
+                  <li>
+                    <a href="https://www.gov.br/pt-br/temas/emissao-de-segunda-via-do-certificado-de-boas-praticas" class="state-published">
+                      Emitir segunda via
+                    </a>
+                  </li>
+                  <li>
+                    <a href="https://www.gov.br/anvisa/pt-br/setorregulado/certificados-de-boas-praticas/consultar-empresas-certificadas" class="state-published">
+                      Consultar empresas certificadas
+                    </a>
+                  </li>
+                  <li>
+                    <a href="https://www.gov.br/anvisa/pt-br/acessoainformacao/perguntasfrequentes/administrativo/certificados-de-boas-praticas" class="state-published">
+                      Perguntas frequentes
+                    </a>
+                  </li>
+                </ul>
+              </li>
+              <li>
+                <a href="https://www.gov.br/anvisa/pt-br/assuntos/paf/importacao/importacao-de-produtos" class="state-published">
+                  Importação
+                </a>
+              </li>
+              <li class="dropdown-submenu">
+                <a href="https://www.gov.br/anvisa/pt-br/setorregulado/recursos-administrativos" class="state-published hasDropDown">
+                  Recursos
+                </a>
+                <ul class="submenu navTree navTreeLevel1" style="display: block;">
+                  <li>
+                    <a href="https://www.gov.br/anvisa/pt-br/setorregulado/recursos-administrativos/1a-instancia" class="state-published">
+                      1ª instância
+                    </a>
+                  </li>
+                  <li>
+                    <a href="https://www.gov.br/anvisa/pt-br/setorregulado/recursos-administrativos/2a-instancia" class="state-published">
+                      2ª instância
+                    </a>
+                  </li>
+                  <li>
+                    <a href="https://www.gov.br/anvisa/pt-br/setorregulado/recursos-administrativos/peticao-cadis-v1-28202013.docx" class="state-published">
+                      Folha de rosto
+                    </a>
+                  </li>
+                </ul>
+              </li>
+              <li class="dropdown-submenu">
+                <a href="https://www.gov.br/anvisa/pt-br/setorregulado/regularizacao" class="state-published hasDropDown">
+                  Regularização de produtos e serviços
+                </a>
+                <ul class="submenu navTree navTreeLevel1" style="display: block;">
+                  <li>
+                    <a href="https://www.gov.br/anvisa/pt-br/setorregulado/regularizacao/agrotoxicos" class="state-published">
+                      Agrotóxicos
+                    </a>
+                  </li>
+                  <li>
+                    <a href="https://www.gov.br/anvisa/pt-br/setorregulado/regularizacao/alimentos" class="state-published">
+                      Alimentos
+                    </a>
+                  </li>
+                  <li>
+                    <a href="https://www.gov.br/anvisa/pt-br/setorregulado/regularizacao/cosmeticos" class="state-published">
+                      Cosméticos
+                    </a>
+                  </li>
+                  <li>
+                    <a href="https://www.gov.br/anvisa/pt-br/setorregulado/regularizacao/embarcacoes" class="state-published">
+                      Embarcações
+                    </a>
+                  </li>
+                  <li>
+                    <a href="https://www.gov.br/anvisa/pt-br/setorregulado/regularizacao/farmacias-e-drogarias" class="state-published">
+                      Farmácias e drogarias
+                    </a>
+                  </li>
+                  <li>
+                    <a href="https://www.gov.br/anvisa/pt-br/setorregulado/regularizacao/insumos" class="state-published">
+                      Insumos farmacêuticos
+                    </a>
+                  </li>
+                  <li>
+                    <a href="https://www.gov.br/anvisa/pt-br/setorregulado/regularizacao/medicamentos" class="state-published">
+                      Medicamentos
+                    </a>
+                  </li>
+                  <li>
+                    <a href="https://www.gov.br/anvisa/pt-br/setorregulado/regularizacao/produtos-para-a-saude" class="state-published">
+                      Produtos para a saúde
+                    </a>
+                  </li>
+                  <li>
+                    <a href="https://www.gov.br/anvisa/pt-br/setorregulado/regularizacao/saneantes" class="state-published">
+                      Saneantes
+                    </a>
+                  </li>
+                  <li>
+                    <a href="https://www.gov.br/anvisa/pt-br/setorregulado/regularizacao/sangue-tecidos-celulas-e-orgaos" class="state-published">
+                      Sangue, tecidos, células, órgãos e terapias avançada
+                    </a>
+                  </li>
+                  <li>
+                    <a href="https://www.gov.br/anvisa/pt-br/setorregulado/regularizacao/tabaco" class="state-published">
+                      Tabaco
+                    </a>
+                  </li>
+                </ul>
+              </li>
+            </ul>
+          </li>
+          <li class="plain dropdown-submenu"><a href="https://www.gov.br/anvisa/pt-br/acessoainformacao" class="plain">Acesso à Informação</a>
+            <ul class="submenu">
+              <li>
+                <a href="https://www.gov.br/anvisa/pt-br/acessoainformacao/institucional" class="state-published">
+                  Institucional
+                </a>
+              </li>
+              <li>
+                <a href="https://www.gov.br/anvisa/pt-br/acessoainformacao/Agendas" class="state-published">
+                  Agenda de autoridades
+                </a>
+              </li>
+              <li class="dropdown-submenu">
+                <a href="https://www.gov.br/anvisa/pt-br/acessoainformacao/acoeseprogramas" class="state-published hasDropDown">
+                  Ações e Programas
+                </a>
+                <ul class="submenu navTree navTreeLevel1" style="display: block;">
+                  <li>
+                    <a href="https://www.gov.br/anvisa/pt-br/acessoainformacao/acoeseprogramas/planejamento-estrategico" class="state-published">
+                      Planejamento estratégico
+                    </a>
+                  </li>
+                  <li>
+                    <a href="https://www.gov.br/anvisa/pt-br/acessoainformacao/acoeseprogramas/contrato-de-gestao" class="state-published">
+                      Contrato de gestão
+                    </a>
+                  </li>
+                  <li>
+                    <a href="https://www.gov.br/anvisa/pt-br/acessoainformacao/acoeseprogramas/projetos-de-cooperacao" class="state-published">
+                      Projetos de cooperação
+                    </a>
+                  </li>
+                  <li>
+                    <a href="https://www.gov.br/anvisa/pt-br/acessoainformacao/acoeseprogramas/plano-plurianual" class="state-published">
+                      Plano plurianual
+                    </a>
+                  </li>
+                  <li>
+                    <a href="https://www.gov.br/anvisa/pt-br/acessoainformacao/acoeseprogramas/plano-nacional-de-saude" class="state-published">
+                      Plano Nacional de Saúde
+                    </a>
+                  </li>
+                  <li>
+                    <a href="https://www.gov.br/anvisa/pt-br/acessoainformacao/acoeseprogramas/gestao-de-riscos" class="state-published">
+                      Gestão de riscos
+                    </a>
+                  </li>
+                  <li>
+                    <a href="https://www.gov.br/pt-br/orgaos/agencia-nacional-de-vigilancia-sanitaria" class="state-published">
+                      Carta de Serviços
+                    </a>
+                  </li>
+                  <li>
+                    <a href="https://www.gov.br/anvisa/pt-br/acessoainformacao/acoeseprogramas/tecnologia-da-informacao" class="state-published">
+                      Tecnologia da Informação
+                    </a>
+                  </li>
+                </ul>
+              </li>
+              <li>
+                <a href="https://www.gov.br/anvisa/pt-br/acessoainformacao/participacaosocial" class="state-published">
+                  Participação Social
+                </a>
+              </li>
+              <li>
+                <a href="https://www.gov.br/anvisa/pt-br/acessoainformacao/auditorias" class="state-published">
+                  Auditorias
+                </a>
+              </li>
+              <li>
+                <a href="https://www.gov.br/anvisa/pt-br/acessoainformacao/convenios-e-transferencias" class="state-published">
+                  Convênios e Transferências
+                </a>
+              </li>
+              <li>
+                <a href="https://www.gov.br/anvisa/pt-br/acessoainformacao/receitas-e-despesas" class="state-published">
+                  Receitas e Despesas
+                </a>
+              </li>
+              <li>
+                <a href="https://www.gov.br/anvisa/pt-br/acessoainformacao/licitacoes-e-contratos" class="state-published">
+                  Licitações e Contratos
+                </a>
+              </li>
+              <li>
+                <a href="https://www.gov.br/anvisa/pt-br/acessoainformacao/servidores" class="state-published">
+                  Servidores
+                </a>
+              </li>
+              <li>
+                <a href="https://www.gov.br/anvisa/pt-br/acessoainformacao/informacoes-classificadas" class="state-published">
+                  Informações Classificadas
+                </a>
+              </li>
+              <li>
+                <a href="https://www.gov.br/anvisa/pt-br/acessoainformacao/sic" class="state-published">
+                  Serviço de Informação ao Cidadão - SIC
+                </a>
+              </li>
+              <li class="dropdown-submenu">
+                <a href="https://www.gov.br/anvisa/pt-br/acessoainformacao/perguntasfrequentes" class="state-published hasDropDown">
+                  Perguntas Frequentes
+                </a>
+                <ul class="submenu navTree navTreeLevel1" style="display: block;">
+                  <li>
+                    <a href="https://www.gov.br/anvisa/pt-br/acessoainformacao/perguntasfrequentes/administrativo" class="state-published">
+                      Administrativo
+                    </a>
+                  </li>
+                  <li>
+                    <a href="https://www.gov.br/anvisa/pt-br/acessoainformacao/perguntasfrequentes/agrotoxicos" class="state-published">
+                      Agrotóxicos
+                    </a>
+                  </li>
+                  <li>
+                    <a href="https://www.gov.br/anvisa/pt-br/acessoainformacao/perguntasfrequentes/alimentos" class="state-published">
+                      Alimentos
+                    </a>
+                  </li>
+                  <li>
+                    <a href="https://www.gov.br/anvisa/pt-br/acessoainformacao/perguntasfrequentes/fiscalizacaoemonitoramento" class="state-published">
+                      Controlados
+                    </a>
+                  </li>
+                  <li>
+                    <a href="https://www.gov.br/anvisa/pt-br/acessoainformacao/perguntasfrequentes/cosmeticos" class="state-published">
+                      Cosméticos
+                    </a>
+                  </li>
+                  <li>
+                    <a href="https://www.gov.br/anvisa/pt-br/acessoainformacao/perguntasfrequentes/farmacopeia" class="state-published">
+                      Farmacopeia
+                    </a>
+                  </li>
+                  <li>
+                    <a href="https://www.gov.br/anvisa/pt-br/acessoainformacao/perguntasfrequentes/medicamentos" class="state-published">
+                      Medicamentos
+                    </a>
+                  </li>
+                  <li>
+                    <a href="https://www.gov.br/anvisa/pt-br/acessoainformacao/perguntasfrequentes/monitoramento" class="state-published">
+                      Monitoramento
+                    </a>
+                  </li>
+                  <li>
+                    <a href="https://www.gov.br/anvisa/pt-br/acessoainformacao/perguntasfrequentes/paf" class="state-published">
+                      Portos, aeroportos e fronteiras
+                    </a>
+                  </li>
+                  <li>
+                    <a href="https://www.gov.br/anvisa/pt-br/acessoainformacao/perguntasfrequentes/produtosparasaude" class="state-published">
+                      Produtos para a saúde
+                    </a>
+                  </li>
+                  <li>
+                    <a href="https://www.gov.br/anvisa/pt-br/acessoainformacao/perguntasfrequentes/saneantes" class="state-published">
+                      Saneantes
+                    </a>
+                  </li>
+                  <li>
+                    <a href="https://www.gov.br/anvisa/pt-br/acessoainformacao/perguntasfrequentes/sangue" class="state-published">
+                      Sangue, tecidos, células e órgãos
+                    </a>
+                  </li>
+                  <li>
+                    <a href="https://www.gov.br/anvisa/pt-br/acessoainformacao/perguntasfrequentes/servicos-de-saude" class="state-published">
+                      Serviços de saúde
+                    </a>
+                  </li>
+                </ul>
+              </li>
+              <li>
+                <a href="https://www.gov.br/anvisa/pt-br/acessoainformacao/dadosabertos" class="state-published">
+                  Dados Abertos
+                </a>
+              </li>
+              <li>
+                <a href="https://www.gov.br/anvisa/pt-br/acessoainformacao/contabilidade" class="state-published">
+                  Demonstrações Contábeis
+                </a>
+              </li>
+              <li class="dropdown-submenu">
+                <a href="https://www.gov.br/anvisa/pt-br/acessoainformacao/transparencia-e-prestacao-de-contas" class="state-published hasDropDown">
+                  Transparência e prestação de contas
+                </a>
+                <ul class="submenu navTree navTreeLevel1" style="display: block;">
+                  <li>
+                    <a href="https://www.gov.br/anvisa/pt-br/acessoainformacao/transparencia-e-prestacao-de-contas/relatorios-e-informes-dos-orgaos-de-controle" class="state-published">
+                      Relatórios e informes dos órgãos de controle
+                    </a>
+                  </li>
+                </ul>
+              </li>
+              <li>
+                <a href="https://www.gov.br/anvisa/pt-br/acessoainformacao/tratamento-de-dados-pessoais" class="state-published">
+                  Tratamento de dados pessoais
+                </a>
+              </li>
+            </ul>
+          </li>
+          <li class="plain dropdown-submenu"><a href="https://www.gov.br/anvisa/pt-br/composicao" class="plain">Composição</a>
+            <ul class="submenu">
+              <li class="dropdown-submenu">
+                <a href="https://www.gov.br/anvisa/pt-br/composicao/diretoria-colegiada" class="state-published hasDropDown">
+                  Diretoria Colegiada
+                </a>
+                <ul class="submenu navTree navTreeLevel1" style="display: block;">
+                  <li>
+                    <a href="https://www.gov.br/anvisa/pt-br/composicao/diretoria-colegiada/diretoria-colegiada" class="state-published">
+                      Diretoria Colegiada
+                    </a>
+                  </li>
+                  <li>
+                    <a href="https://www.gov.br/anvisa/pt-br/composicao/diretoria-colegiada/secretaria-geral-da-diretoria-colegiada" class="state-published">
+                      Secretaria-Geral da Diretoria Colegiada
+                    </a>
+                  </li>
+                  <li>
+                    <a href="https://www.gov.br/anvisa/pt-br/composicao/diretoria-colegiada/reunioes-da-diretoria" class="state-published">
+                      Reuniões da Diretoria
+                    </a>
+                  </li>
+                </ul>
+              </li>
+              <li class="dropdown-submenu">
+                <a href="https://www.gov.br/anvisa/pt-br/composicao/gabinete-do-diretor-presidente" class="state-published hasDropDown">
+                  Gabinete do Diretor-Presidente
+                </a>
+                <ul class="submenu navTree navTreeLevel1" style="display: block;">
+                  <li>
+                    <a href="https://www.gov.br/anvisa/pt-br/composicao/gabinete-do-diretor-presidente/coordenacao-administrativa-da-comissao-de-etica" class="state-published">
+                      Coordenação Administrativa da Comissão de Ética (Coret)
+                    </a>
+                  </li>
+                  <li>
+                    <a href="https://www.gov.br/anvisa/pt-br/composicao/gabinete-do-diretor-presidente/coordenacao-de-apoio-administrativo" class="state-published">
+                      Coordenação de Apoio Administrativo (Coadi)
+                    </a>
+                  </li>
+                  <li>
+                    <a href="https://www.gov.br/anvisa/pt-br/composicao/gabinete-do-diretor-presidente/coordenacao-de-seguranca-institucional" class="state-published">
+                      Coordenação de Segurança Institucional (CSEGI)
+                    </a>
+                  </li>
+                  <li>
+                    <a href="https://www.gov.br/anvisa/pt-br/composicao/gabinete-do-diretor-presidente/secretaria-executiva-da-camara-de-regulacao-do-mercado-de-medicamentos" class="state-published">
+                      Secretaria Executiva da Câmara de Regulação do Mercado de Medicamentos (SCMED)
+                    </a>
+                  </li>
+                  <li>
+                    <a href="https://www.gov.br/anvisa/pt-br/composicao/gabinete-do-diretor-presidente/assessoria-de-comunicacao" class="state-published">
+                      Assessoria de Comunicação (Ascom)
+                    </a>
+                  </li>
+                  <li>
+                    <a href="https://www.gov.br/anvisa/pt-br/composicao/gabinete-do-diretor-presidente/assessoria-de-planejamento" class="state-published">
+                      Assessoria de Planejamento (Aplan)
+                    </a>
+                  </li>
+                  <li>
+                    <a href="https://www.gov.br/anvisa/pt-br/composicao/gabinete-do-diretor-presidente/assessoria-de-assuntos-internacionais" class="state-published">
+                      Assessoria de Assuntos Internacionais (Ainte)
+                    </a>
+                  </li>
+                  <li>
+                    <a href="https://www.gov.br/anvisa/pt-br/composicao/gabinete-do-diretor-presidente/assessoria-parlamentar" class="state-published">
+                      Assessoria Parlamentar (Aspar)
+                    </a>
+                  </li>
+                  <li>
+                    <a href="https://www.gov.br/anvisa/pt-br/composicao/gabinete-do-diretor-presidente/assessoria-do-sistema-nacional-de-vigilancia-sanitaria" class="state-published">
+                      Assessoria do Sistema Nacional de Vigilância Sanitária (ASNVS)
+                    </a>
+                  </li>
+                  <li>
+                    <a href="https://www.gov.br/anvisa/pt-br/composicao/gabinete-do-diretor-presidente/gerencia-geral-de-recursos" class="state-published">
+                      Gerência-Geral de Recursos (GGREC)
+                    </a>
+                  </li>
+                </ul>
+              </li>
+              <li class="dropdown-submenu">
+                <a href="https://www.gov.br/anvisa/pt-br/composicao/primeira-diretoria" class="state-published hasDropDown">
+                  Primeira Diretoria
+                </a>
+                <ul class="submenu navTree navTreeLevel1" style="display: block;">
+                  <li>
+                    <a href="https://www.gov.br/anvisa/pt-br/composicao/primeira-diretoria/gerencia-geral-de-gestao-administrativa-e-financeira" class="state-published">
+                      Gerência-Geral de Gestão Administrativa e Financeira (GGGAF)
+                    </a>
+                  </li>
+                  <li>
+                    <a href="https://www.gov.br/anvisa/pt-br/composicao/primeira-diretoria/gerencia-geral-de-gestao-de-pessoas" class="state-published">
+                      Gerência-Geral de Gestão de Pessoas (GGPES)
+                    </a>
+                  </li>
+                  <li>
+                    <a href="https://www.gov.br/anvisa/pt-br/composicao/primeira-diretoria/gerencia-geral-de-tecnologia-da-informacao" class="state-published">
+                      Gerência-Geral de Tecnologia da Informação (GGTIN)
+                    </a>
+                  </li>
+                  <li>
+                    <a href="https://www.gov.br/anvisa/pt-br/composicao/primeira-diretoria/gerencia-geral-de-conhecimento-inovacao-e-pesquisa" class="state-published">
+                      Gerência-Geral de Conhecimento, Inovação e Pesquisa (GGCIP)
+                    </a>
+                  </li>
+                  <li>
+                    <a href="https://www.gov.br/anvisa/pt-br/composicao/primeira-diretoria/gerencia-de-sangue-tecidos-celulas-e-orgaos" class="state-published">
+                      Gerência de Sangue, Tecidos, Células e Órgãos (GSTCO)
+                    </a>
+                  </li>
+                  <li>
+                    <a href="https://www.gov.br/anvisa/pt-br/composicao/primeira-diretoria/gerencia-geral-de-tecnologia-em-servicos-de-saude" class="state-published">
+                      Gerência-Geral de Tecnologia em Serviços de Saúde (GGTES)
+                    </a>
+                  </li>
+                </ul>
+              </li>
+              <li class="dropdown-submenu">
+                <a href="https://www.gov.br/anvisa/pt-br/composicao/segunda-diretoria" class="state-published hasDropDown">
+                  Segunda Diretoria
+                </a>
+                <ul class="submenu navTree navTreeLevel1" style="display: block;">
+                  <li>
+                    <a href="https://www.gov.br/anvisa/pt-br/composicao/segunda-diretoria/gerencia-geral-de-alimentos" class="state-published">
+                      Gerência-Geral de Alimentos (GGALI)
+                    </a>
+                  </li>
+                  <li>
+                    <a href="https://www.gov.br/anvisa/pt-br/composicao/segunda-diretoria/gerencia-geral-de-medicamentos-e-produtos-biologicos" class="state-published">
+                      Gerência Geral de Medicamentos e Produtos Biológicos (GGMED)
+                    </a>
+                  </li>
+                </ul>
+              </li>
+              <li class="dropdown-submenu">
+                <a href="https://www.gov.br/anvisa/pt-br/composicao/terceira-diretoria" class="state-published hasDropDown">
+                  Terceira Diretoria
+                </a>
+                <ul class="submenu navTree navTreeLevel1" style="display: block;">
+                  <li>
+                    <a href="https://www.gov.br/anvisa/pt-br/composicao/terceira-diretoria/composicao-da-terceira-diretoria" class="state-published">
+                      Composição da Terceira Diretoria
+                    </a>
+                  </li>
+                  <li>
+                    <a href="https://www.gov.br/anvisa/pt-br/composicao/terceira-diretoria/gerencia-geral-de-regulamentacao-e-boas-praticas-regulatorias" class="state-published">
+                      Gerência-Geral de Regulamentação e Boas Práticas Regulatórias (GGREG)
+                    </a>
+                  </li>
+                  <li>
+                    <a href="https://www.gov.br/anvisa/pt-br/composicao/terceira-diretoria/gerencia-geral-de-toxicologia" class="state-published">
+                      Gerência-Geral de Toxicologia (GGTOX)
+                    </a>
+                  </li>
+                  <li>
+                    <a href="https://www.gov.br/anvisa/pt-br/composicao/terceira-diretoria/gerencia-geral-de-tecnologia-de-produtos-para-saude" class="state-published">
+                      Gerência-Geral de Tecnologia de Produtos para Saúde (GGTPS)
+                    </a>
+                  </li>
+                  <li>
+                    <a href="https://www.gov.br/anvisa/pt-br/composicao/terceira-diretoria/gerencia-geral-de-registro-e-fiscalizacao-de-produtos-fumigenos-derivados-ou-nao-do-tabaco" class="state-published">
+                      Gerência-Geral de Registro e Fiscalização de Produtos Fumígenos, derivados ou não do Tabaco (GGTAB)
+                    </a>
+                  </li>
+                  <li>
+                    <a href="https://www.gov.br/anvisa/pt-br/composicao/terceira-diretoria/gerencia-de-produtos-de-higiene-perfumes-cosmeticos-e-saneantes" class="state-published">
+                      Gerência de Produtos de Higiene, Perfumes, Cosméticos e Saneantes (GHCOS)
+                    </a>
+                  </li>
+                </ul>
+              </li>
+              <li class="dropdown-submenu">
+                <a href="https://www.gov.br/anvisa/pt-br/composicao/quarta-diretoria" class="state-published hasDropDown">
+                  Quarta Diretoria
+                </a>
+                <ul class="submenu navTree navTreeLevel1" style="display: block;">
+                  <li>
+                    <a href="https://www.gov.br/anvisa/pt-br/composicao/quarta-diretoria/coordenacao-de-analise-e-julgamento-das-infracoes-sanitarias" class="state-published">
+                      Coordenação de Análise e Julgamento das Infrações Sanitárias (Cajis)
+                    </a>
+                  </li>
+                  <li>
+                    <a href="https://www.gov.br/anvisa/pt-br/composicao/quarta-diretoria/gerencia-de-laboratorios-de-saude-publica" class="state-published">
+                      Gerência de Laboratórios de Saúde Pública (Gelas)
+                    </a>
+                  </li>
+                  <li>
+                    <a href="https://www.gov.br/anvisa/pt-br/composicao/quarta-diretoria/gerencia-geral-de-inspecao-e-fiscalizacao-sanitaria" class="state-published">
+                      Gerência-Geral de Inspeção e Fiscalização Sanitária (GGFIS)
+                    </a>
+                  </li>
+                </ul>
+              </li>
+              <li class="dropdown-submenu">
+                <a href="https://www.gov.br/anvisa/pt-br/composicao/quinta-diretoria" class="state-published hasDropDown">
+                  Quinta Diretoria
+                </a>
+                <ul class="submenu navTree navTreeLevel1" style="display: block;">
+                  <li>
+                    <a href="https://www.gov.br/anvisa/pt-br/composicao/quinta-diretoria/gerencia-geral-de-monitoramento-de-produtos-sujeitos-a-vigilancia-sanitaria" class="state-published">
+                      Gerência-Geral de Monitoramento de Produtos Sujeitos à Vigilância Sanitária (GGMON)
+                    </a>
+                  </li>
+                  <li>
+                    <a href="https://www.gov.br/anvisa/pt-br/composicao/quinta-diretoria/gerencia-geral-de-portos-aeroportos-fronteiras-e-recintos-alfandegados" class="state-published">
+                      Gerência-Geral de Portos, Aeroportos, Fronteiras e Recintos Alfandegados (GGPAF)
+                    </a>
+                  </li>
+                </ul>
+              </li>
+              <li class="dropdown-submenu">
+                <a href="https://www.gov.br/anvisa/pt-br/composicao/unidades-organizacionais-especificas" class="state-published hasDropDown">
+                  Unidades Organizacionais Específicas
+                </a>
+                <ul class="submenu navTree navTreeLevel1" style="display: block;">
+                  <li>
+                    <a href="https://www.gov.br/anvisa/pt-br/composicao/unidades-organizacionais-especificas/procuradoria-federal-junto-a-anvisa" class="state-published">
+                      Procuradoria Federal junto à Anvisa
+                    </a>
+                  </li>
+                  <li>
+                    <a href="https://www.gov.br/anvisa/pt-br/composicao/unidades-organizacionais-especificas/ouvidoria" class="state-published">
+                      Ouvidoria
+                    </a>
+                  </li>
+                  <li>
+                    <a href="https://www.gov.br/anvisa/pt-br/composicao/unidades-organizacionais-especificas/corregedoria" class="state-published">
+                      Corregedoria
+                    </a>
+                  </li>
+                  <li>
+                    <a href="https://www.gov.br/anvisa/pt-br/composicao/unidades-organizacionais-especificas/auditoria-interna" class="state-published">
+                      Auditoria Interna
+                    </a>
+                  </li>
+                </ul>
+              </li>
+            </ul>
+          </li>
+          <li class="plain dropdown-submenu"><a href="https://www.gov.br/anvisa/pt-br/centraisdeconteudo" class="plain">Centrais de Conteúdo</a>
+            <ul class="submenu">
+              <li>
+                <a href="https://soundcloud.com/anvisaoficial" class="state-published">
+                  Áudios
+                </a>
+              </li>
+              <li>
+                <a href="https://www.instagram.com/anvisaoficial" class="state-published">
+                  Imagens
+                </a>
+              </li>
+              <li>
+                <a href="https://antigo.anvisa.gov.br/legislacao" class="state-published">
+                  Legislação
+                </a>
+              </li>
+              <li class="dropdown-submenu">
+                <a href="https://www.gov.br/anvisa/pt-br/centraisdeconteudo/publicacoes" class="state-published hasDropDown">
+                  Publicações
+                </a>
+                <ul class="submenu navTree navTreeLevel1" style="display: block;">
+                  <li>
+                    <a href="https://www.gov.br/anvisa/pt-br/centraisdeconteudo/publicacoes/alimentos" class="state-published">
+                      Alimentos
+                    </a>
+                  </li>
+                  <li>
+                    <a href="https://www.gov.br/anvisa/pt-br/centraisdeconteudo/publicacoes/agrotoxicos" class="state-published">
+                      Agrotóxicos
+                    </a>
+                  </li>
+                  <li>
+                    <a href="https://www.gov.br/anvisa/pt-br/centraisdeconteudo/publicacoes/cosmeticos" class="state-published">
+                      Cosméticos
+                    </a>
+                  </li>
+                  <li>
+                    <a href="https://www.gov.br/anvisa/pt-br/centraisdeconteudo/publicacoes/educacao-e-pesquisa" class="state-published">
+                      Educação e pesquisa
+                    </a>
+                  </li>
+                  <li>
+                    <a href="https://www.gov.br/anvisa/pt-br/centraisdeconteudo/publicacoes/fiscalizacao-e-monitoramento" class="state-published">
+                      Fiscalização e monitoramento
+                    </a>
+                  </li>
+                  <li>
+                    <a href="https://www.gov.br/anvisa/pt-br/centraisdeconteudo/publicacoes/gestao" class="state-published">
+                      Gestão
+                    </a>
+                  </li>
+                  <li>
+                    <a href="https://www.gov.br/anvisa/pt-br/centraisdeconteudo/publicacoes/laboratorios" class="state-published">
+                      Laboratórios
+                    </a>
+                  </li>
+                  <li>
+                    <a href="https://www.gov.br/anvisa/pt-br/centraisdeconteudo/publicacoes/medicamentos" class="state-published">
+                      Medicamentos
+                    </a>
+                  </li>
+                  <li>
+                    <a href="https://www.gov.br/anvisa/pt-br/centraisdeconteudo/publicacoes/portos-aeroportos-e-fronteiras" class="state-published">
+                      Portos, aeroportos e fronteiras
+                    </a>
+                  </li>
+                  <li>
+                    <a href="https://www.gov.br/anvisa/pt-br/centraisdeconteudo/publicacoes/produtos-para-a-saude" class="state-published">
+                      Produtos para a saúde
+                    </a>
+                  </li>
+                  <li>
+                    <a href="https://www.gov.br/anvisa/pt-br/centraisdeconteudo/publicacoes/regulamentacao" class="state-published">
+                      Regulamentação
+                    </a>
+                  </li>
+                  <li>
+                    <a href="https://www.gov.br/anvisa/pt-br/centraisdeconteudo/publicacoes/saneantes" class="state-published">
+                      Saneantes
+                    </a>
+                  </li>
+                  <li>
+                    <a href="https://www.gov.br/anvisa/pt-br/centraisdeconteudo/publicacoes/sangue-tecidos-celulas-e-orgaos" class="state-published">
+                      Sangue, tecidos, células, órgãos e terapias avançada
+                    </a>
+                  </li>
+                  <li>
+                    <a href="https://www.gov.br/anvisa/pt-br/centraisdeconteudo/publicacoes/servicosdesaude" class="state-published">
+                      Serviços de saúde
+                    </a>
+                  </li>
+                  <li>
+                    <a href="https://www.gov.br/anvisa/pt-br/centraisdeconteudo/publicacoes/sistema-nacional-de-vigilancia-sanitaria" class="state-published">
+                      Sistema Nacional de Vigilância Sanitária
+                    </a>
+                  </li>
+                  <li>
+                    <a href="https://www.gov.br/anvisa/pt-br/centraisdeconteudo/publicacoes/tabaco" class="state-published">
+                      Tabaco
+                    </a>
+                  </li>
+                </ul>
+              </li>
+              <li>
+                <a href="https://www.youtube.com/user/AudiovisualAnvisa" class="state-published">
+                  Vídeos
+                </a>
+              </li>
+            </ul>
+          </li>
+          <li class="plain dropdown-submenu"><a href="https://www.gov.br/anvisa/pt-br/canais_atendimento" class="plain">Canais de Atendimento</a>
+            <ul class="submenu">
+              <li>
+                <a href="https://www.gov.br/anvisa/pt-br/canais_atendimento/atendimento-por-telefone" class="state-published">
+                  Telefone
+                </a>
+              </li>
+              <li>
+                <a href="https://www.gov.br/anvisa/pt-br/canais_atendimento/webchat" class="state-published">
+                  Webchat
+                </a>
+              </li>
+              <li>
+                <a href="https://www.gov.br/anvisa/pt-br/canais_atendimento/formulario-eletronico" class="state-published">
+                  Formulário Eletrônico
+                </a>
+              </li>
+              <li>
+                <a href="https://www.gov.br/anvisa/pt-br/canais_atendimento/audiencias-presenciais" class="state-published">
+                  Audiências presenciais
+                </a>
+              </li>
+              <li class="dropdown-submenu">
+                <a href="https://www.gov.br/anvisa/pt-br/canais_atendimento/ouvidoria" class="state-published hasDropDown">
+                  Ouvidoria
+                </a>
+                <ul class="submenu navTree navTreeLevel1" style="display: block;">
+                  <li>
+                    <a href="https://www.gov.br/anvisa/pt-br/canais_atendimento/ouvidoria/fale-ouvidoria" class="state-published">
+                      Fale-ouvidoria
+                    </a>
+                  </li>
+                  <li>
+                    <a href="https://www.gov.br/anvisa/pt-br/canais_atendimento/ouvidoria/orientacoes" class="state-published">
+                      Orientações
+                    </a>
+                  </li>
+                  <li>
+                    <a href="https://www.gov.br/anvisa/pt-br/canais_atendimento/ouvidoria/sigilo" class="state-published">
+                      Sigilo
+                    </a>
+                  </li>
+                  <li>
+                    <a href="https://www10.anvisa.gov.br/ouvidoria/AcompanharProcedimentoACT.do?metodo=inicia" class="state-published">
+                      Consulte a sua demanda
+                    </a>
+                  </li>
+                  <li>
+                    <a href="https://conselhodeusuarios.cgu.gov.br/inicio" class="state-published">
+                      Conselho de usuários
+                    </a>
+                  </li>
+                  <li>
+                    <a href="https://www.gov.br/anvisa/pt-br/canais_atendimento/ouvidoria/conheca-a-ouvidora" class="state-published">
+                      Conheça a Ouvidora
+                    </a>
+                  </li>
+                </ul>
+              </li>
+              <li>
+                <a href="https://www.gov.br/anvisa/pt-br/canais_atendimento/imprensa" class="state-published">
+                  Atendimento à imprensa
+                </a>
+              </li>
+            </ul>
+          </li>
+          <li class="plain"><a href="https://www.gov.br/anvisa/pt-br/sistemas" class="plain">Sistemas</a></li>
+          <li class="plain"><a href="https://www.gov.br/anvisa/pt-br/english" class="plain">English</a></li>
+        </ul>
+
+        <div class="redes-e-logos">
+          <div class="redes-sociais">
+            <div class="titulo">Redes sociais</div>
+            <ul class="portal-redes">
+
+              <li class="portalredes-twitter portalredes-item">
+                <a href="https://www.twitter.com/anvisa_oficial">Twitter</a>
+              </li>
+
+              <li class="portalredes-youtube portalredes-item">
+                <a href="https://www.youtube.com/AudiovisualAnvisa">YouTube</a>
+              </li>
+
+              <li class="portalredes-facebook portalredes-item">
+                <a href="https://www.facebook.com/AnvisaOficial">Facebook</a>
+              </li>
+
+              <li class="portalredes-instagram portalredes-item">
+                <a href="https://www.instagram.com/anvisaoficial">Instagram</a>
+              </li>
+
+            </ul>
+          </div>
+          <div id="footer-brasil">
+            <div id="wrapper-footer-brasil"><a class="logo-acesso-footer" href="http://www.acessoainformacao.gov.br/" alt="Acesso à informação" title="Acesso à informação"></a><a class="logo-governo-federal" href="http://www.brasil.gov.br/" alt="Governo Federal" title="Governo Federal"></a></div>
+          </div>
+        </div>
+      </div>
+
+      <div class="texto-copyright">
+        <span omit-tag="">Todo o conteúdo deste site está publicado sob a licença</span> <a rel="license" href="https://creativecommons.org/licenses/by-nd/3.0/deed.pt_BR">Creative Commons Atribuição-SemDerivações 3.0 Não Adaptada</a>.
+      </div>
+    </footer>
+
+
+    <nav class="back-to-top active" aria-label="Voltar ao topo da página">
+        <a href="#top">
+          <span class="fa fa-chevron-up"></span>
+          <span class="sr-only">Voltar ao topo da página</span>
+        </a>
+      </nav>
+
+
+
+      	<script type="text/javascript" src="/jspui/static/js/dsgov.min.js"> </script>
+        <script type='text/javascript' src='/jspui/static/js/holder.js'></script>
+        <script type="text/javascript" src="/jspui/utils.js"></script>
+        <script type="text/javascript" src="/jspui/static/js/choice-support.js"> </script>
+        <script type="text/javascript" src="/jspui/static/js/abriFecha.js"> </script> 
+        
+    </head>
+    <script>(function(){function c(){var b=a.contentDocument||(a.contentWindow&&a.contentWindow.document);if(b){var d=b.createElement('script');d.innerHTML="window.__CF$cv$params={r:'a61a7a1e5f28f51c',t:'MTc5NTg4MDQ4OA=='};var l=window.parent.location,o;try{o=new URL(l.origin).origin}catch(e){try{o=new URL(new URL(l.href).origin).origin}catch(e){o=''}}var u='/cdn-cgi/challenge-platform/scripts/jsd/main.js?ray=a61a7a1e5f28f51c',a=document.createElement('script');a.src=o?new URL(u,o).href:u;document.getElementsByTagName('head')[0].appendChild(a);";b.getElementsByTagName('head')[0].appendChild(d)}}if(document.body){var a=document.createElement('iframe');a.height=1;a.width=1;a.style.position='absolute';a.style.top=0;a.style.left=0;a.style.border='none';a.style.visibility='hidden';document.body.appendChild(a);if('loading'!==document.readyState)c();else if(window.addEventListener)document.addEventListener('DOMContentLoaded',c);else{var e=document.onreadystatechange||function(){};document.onreadystatechange=function(b){e(b);'loading'!==document.readyState&&(document.onreadystatechange=e,c())}}}})();</script></body>
+</html>
+

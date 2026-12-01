@@ -1,0 +1,82 @@
+DECISÃO N° 4090451
+DECISÃO DE NÃO RETRATAÇÃO
+EM FACE DE RECURSO ADMINISTRATIVO
+Processo: 25351.368882/2022-72
+Autuada: B2W COMPANHIA DIGITAL
+AIS n.: 4680224220 - GGFIS-DF
+Expediente do Recurso n.: 1155974/23-9
+ 
+Vieram os presentes autos a esta Coordenação de Atuação Administrativa e Julgamento das Infrações Sanitárias para análise recursal, em
+atenção ao disposto no art. 56 da Lei nº 9.784, de 29 de janeiro de 1999, e ao art. 9º e parágrafos c/c o art. 11, §1º, da Resolução da Diretoria Colegiada -
+RDC nº 266, de 8 de fevereiro de 2019, que estabelecem que o recurso será dirigido à autoridade que proferiu a decisão, a qual, se não a reconsiderar, o
+encaminhará à avaliação da autoridade superior.
+Condenada ao pagamento de multa no valor de R$ 150.000,00 (cento e cinquenta mil reais), a autuada apresentou o recurso tempestivo de
+sob o expediente nº 1155974/23-9, via sistema solicita (conforme data de protocolo SEI nº 4090450), no qual, pelos motivos ali expostos, requereu o não
+prosseguimento da autuação.
+Inicialmente, cumpre-me ressaltar que não observo nos autos a ocorrência da prescrição em qualquer uma das modalidades previstas na Lei
+nº 9.873, de 23 de novembro de 1999. Ademais, quanto à autuação, entendo que foram observados os princípios administrativos, inclusive os da ampla
+defesa e do contraditório, bem como os requisitos de validade do art. 13 da Lei nº 6.437, de 20 de agosto de 1977.
+Ao exame dos autos, veriﬁco que foram atendidos os pressupostos de admissibilidade recursais previstos no art. 6º da Resolução - RDC nº
+266, de 2019. No entanto, em análise ao processo e às alegações apresentadas pela autuada, não veriﬁco elementos que ensejem a revisão da decisão
+proferida, tanto no que se refere à legalidade dos documentos processuais, quanto no que diz respeito ao mérito da infração que lhe é imputada.
+No que diz respeito ao cerceamento de defesa por não ter tido acesso aos autos, tem-se que o SAT 2023283165 foi devidamente respondido
+e solicitava que fosse aberto um novo protocolo com a regularização das procurações e substabelecimentos apresentados. Nota-se que não foi encontrado
+outro protocolo atendendo tais solicitações e, tampouco, a Recorrente juntou prova neste sentido.
+Dessa forma, não há que se falar em cerceamento de defesa ou mesmo de devolução do prazo recursal.
+Alega, em suma, inexistência da infração e atipicidade da conduta, outrossim constata-se que a atuada expôs a venda o produto CITROVERAS,
+repelente de insetos, em seu site sem o devido registro. Razão pela qual, lavrou-se o AIS nº 1155974/23-9, tendo a conduta da recorrente infringido os
+01/08/2026, 15:59 SEI/ANVISA - 4090451 - Decisão
+https://sei.anvisa.gov.br/sei/controlador.php?acao=procedimento_trabalhar&acao_origem=protocolo_pesquisa_rapida&id_protocolo=2971206&infra_sistema=100000100&infra_unidade_atual=110000160&infra_hash… 1/3
+dispositivos legais art. 12 da Lei 6.360/1976 e art. 7º do Decreto nº 8.077/2013. in verbis:
+LEI Nº 6.360, DE 23 DE SETEMBRO DE 1976.
+Art. 12 - Nenhum dos produtos de que trata esta Lei, inclusive os importados, poderá ser industrializado, exposto à venda ou entregue ao consumo antes de
+registrado no Ministério da Saúde.
+DECRETO Nº 8.077, DE 14 DE AGOSTO DE 2013
+Art. 7º Os produtos de que trata o art. 1º somente poderão ser objeto das atividades a eles relacionadas se registrados junto a Anvisa, observados seus
+regulamentos especíﬁcos.
+[...]
+Logo, ao expor a venda em seu marketplace o produto CITROVERAS, sem o devido registro, a autuada transgrediu a norma. Por conseguinte,
+sua conduta foi tipiﬁcada no art. 10, inciso IV, da Lei nº 6.437/1977, não havendo que se falar em atipicidade da conduta ou inexistência da infração. 
+Mister salientar, que o art. 3 da Lei nº 6.437/1977 deﬁne que a infração é imputável a quem lhe deu causa ou para ela concorreu,
+estabelecendo o nexo de causalidade entre a conduta do marketplace (de expor a venda o produto sem o devido registro) e o resultado.
+Nesta esteira, a autuada responde pela má escolha de seus contratantes (culpa in elegendo) e pela falta de vigilância (culpa in vigilando) sobre
+o que é anunciado em sua plataforma (art. 22, § 2º Lei nº 6.437/1977).
+No que tange a alegação da aplicação do Marco Civil da Internet, Lei nº 12.965/2014, frisa-se que o Marco Civil da Internet não isenta a
+recorrente, pois coexiste com a legislação de regência, e em casos de cometimento de infração sanitária no contexto da internet, a legislação que deve reger
+o caso é a Lei nº 6.437/1977 que é soberana para tratar de infrações contra a saúde pública.
+Sobre o tema a Procuradoria Federal junto à Anvisa já se manifestou formalmente sobre o tema, por meio do Parecer nº
+00085/2019/CCONS/PFANVISA/PGF/AGU (SEI nº 4090453) segundo o entendimento da área jurídica, não há qualquer incompatibilidade normativa entre o
+Marco Civil da Internet e a legislação sanitária. Trata-se de âmbitos de regulação distintos, com ﬁnalidades próprias. O Marco Civil disciplina os direitos e
+deveres no uso da internet; a Lei nº 6.437/1977, por sua vez, deﬁne e pune infrações administrativas sanitárias, inclusive quando praticadas por meio digital.
+Diante disso, na hipótese de veiculação de produtos irregulares no ambiente virtual, aplica-se plenamente a legislação sanitária, sendo a
+atuação da Anvisa legítima e fundada na competência legal atribuída pelo ordenamento jurídico. Mister salientar, que ao oferecer espaço publicitário e
+participar da cadeia de comercialização (inclusive recebendo comissões pelas vendas), a empresa assume os riscos e responde solidariamente pelas
+infrações cometidas.
+Por ﬁm, quanto a alegação da ausência de comprovação da reincidência. Vale destacar que a reincidência é um fato objetivo que decorre do
+histórico de infrações cometidas pelo próprio autuado, o que restou comprovado por meio da Certidão de Reincidência (SEI nº 2690906 pág. 73 do PDF).
+Destarte, uma vez conﬁgurada a prática de nova infração à legislação sanitária, cometida por uma mesma pessoa, dentro do prazo de 5 (cinco) anos do
+trânsito em julgado da decisão condenatória anterior, estará caracterizada a reincidência, independentemente de se tratar de infrações de mesma natureza,
+em se tratando de reincidência genérica.
+No que diz respeito ao valor cobrado ser desproporcional, esclareço que os critérios utilizados para a ﬁxação do valor da multa obedecem ao
+disposto na norma de regência das infrações sanitárias no Brasil - a Lei Federal nº 6.437/77, que estabelece os procedimentos para o processo
+administrativo sanitário e os critérios para a deﬁnição da penalidade pecuniária, quais sejam: a presença de circunstâncias atenuantes e agravantes - as
+01/08/2026, 15:59 SEI/ANVISA - 4090451 - Decisão
+https://sei.anvisa.gov.br/sei/controlador.php?acao=procedimento_trabalhar&acao_origem=protocolo_pesquisa_rapida&id_protocolo=2971206&infra_sistema=100000100&infra_unidade_atual=110000160&infra_hash… 2/3
+quais deﬁnem o intervalo do valor da multa; o risco sanitário da conduta; a capacidade econômica do infrator e seus antecedentes quanto à anteriores
+condenações por infrações sanitárias.
+Desse modo, conheço do recurso interposto e, por não acolher os argumentos oferecidos pela autuada, mantenho a decisão anteriormente
+proferida.
+Encaminhem-se os autos à Gerência-Geral de Recursos para julgamento em segunda instância administrativa, nos termos do art. 3º da
+Resolução - RDC nº 266, de 2019.
+ 
+PATRICIA CRISTINA ANTUNES SEBASTIAO
+Autoridade julgadora – Portaria nº 516, de 9 de julho de 2020
+Coordenação de Atuação Administrativa e Julgamento das Infrações Sanitárias
+CAJIS/DIRE4/ANVISA 
+Documento assinado eletronicamente por Patricia Cristina Antunes Sebastiao, Coordenador(a) de Atuação Administrativa e Julgamento das Infrações
+Sanitárias, em 16/03/2026, às 08:22, conforme horário oﬁcial de Brasília, com fundamento no § 3º do art. 4º do Decreto nº 10.543, de 13 de novembro de
+2020 http://www.planalto.gov.br/ccivil_03/_ato2019-2022/2020/decreto/D10543.htm.
+A autenticidade deste documento pode ser conferida no site https://sei.anvisa.gov.br/autenticidade, informando o código veriﬁcador 4090451 e o código
+CRC B1C6949F.
+01/08/2026, 15:59 SEI/ANVISA - 4090451 - Decisão
+https://sei.anvisa.gov.br/sei/controlador.php?acao=procedimento_trabalhar&acao_origem=protocolo_pesquisa_rapida&id_protocolo=2971206&infra_sistema=100000100&infra_unidade_atual=110000160&infra_hash… 3/3

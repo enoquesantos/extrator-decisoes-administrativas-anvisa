@@ -1,0 +1,155 @@
+​
+DECISÃO N° 4012738
+NÃO REVISÃO DE ATO EM FACE DE PEDIDO DE REVISÃO
+ 
+ 
+Processo: 25351.808420/2024-63
+Autuada: MERCADOLIVRE.COM ATIVIDADES DE INTERNET LTDA.
+AIS n.:  1131347201- GGFIS
+PAS n.: 25351.293531/2020-39
+Expediente do Pedido de Revisão n.: 0337463/21-7
+ 
+ 
+A empresa MERCADOLIVRE.COM ATIVIDADES DE INTERNET LTDA foi
+condenada, em 23/06/2022, ao pagamento de multa no valor total de R$ 300.000,00 (trezentos
+mil reais), fls. 173/175, SEI nº 
+2228986
+.
+Notiﬁcada da decisão em 17/08/2022 (ﬂ. 180,  SEI nº 
+2228986
+), a Autuada não
+interpôs recurso.
+Dessa forma, em 07/09/2022, SEI nº 
+3034195
+,  o trânsito em julgado foi certiﬁcado
+e os autos foram encaminhados para cobrança administrativa.
+Ocorre que durante o procedimento de cobrança, foi veriﬁcado uma petição
+protocolada como Recurso de Decisão de 1ª Instância
+ 
+datada de 15/12/2022 (SEI nº 
+3033260
+),
+flagrantemente intempestiva.
+Nestes casos, assim se manifestou a Procuradoria Federal junto à Anvisa:
+PARECER n. 00209/2023/CCONS/PFANVISA/PGF/AGU
+CONCLUSÃO 
+31. Pelo exposto, conclui-se que, nos casos como o dos presentes autos, em que o
+administrado apresenta um pedido de reconsideração após a certiﬁcação do trânsito em
+julgado administrativo e o início dos procedimentos de cobrança da penalidade aplicada,
+em regra não deve haver suspensão, interrupção ou cancelamento das medidas
+relacionadas à recuperação do crédito deﬁnitivamente constituído por meio do processo
+administrativo sancionatório já encerrado. 
+32. A petição de insurgência protocolada após o exaurimento da via administrativa,
+manifestamente intempestiva, não deve ser recebida como recurso, e sim como um
+pedido de revisão, a ser processada em autos apartados e decidida pela autoridade que
+proferiu a última decisão que se pretende revisar, com observância do disposto no art. 65
+da Lei nº 9.784/1999
+Assim, o documento intitulado Recurso de Decisão de 1ª Instância datado de
+15/12/2022 (SEI nº 
+3033260
+) será tratado como um pedido de revisão.
+Em seu pedido de revisão (SEI nº 
+3033260
+), a empresa requer a concessão de
+efeito suspensivo ao recurso, alegando ausência de fundamentação especíﬁca para seu
+afastamento.
+No mérito, sustenta a nulidade do Auto de Infração Sanitária por insuﬁciência de
+provas, aﬁrmando que a URL indicada pela ﬁscalização não identiﬁcava anúncio especíﬁco nem
+permitia localizar o suposto conteúdo irregular.
+Alega que atua apenas como plataforma intermediadora, sem responsabilidade
+direta pelos anúncios publicados por terceiros, inexistindo dever legal de monitoramento prévio,
+nos termos do Marco Civil da Internet e da jurisprudência do STJ.
+Aﬁrma ainda que adota políticas internas de proibição à venda de medicamentos,
+Decisão Pedido de revisão (4012738)         SEI 25351.808420/2024-63 / pg. 1
+mecanismos tecnológicos de remoção de anúncios irregulares e canais de cooperação com
+autoridades públicas, inclusive com ferramenta específica para denúncias da Anvisa.
+Sustenta inexistência de nexo causal entre sua atividade e a infração sanitária,
+bem como desproporcionalidade da multa aplicada, requerendo o cancelamento da autuação
+ou, subsidiariamente, a redução da penalidade com aplicação das atenuantes previstas na Lei
+nº 6.437/77 (art. 7º, incisos I - A ação do infrator não ter sido fundamental para a consecução do
+evento e III - O infrator, por espontânea vontade, imediatamente, procurar reparar ou minorar as
+consequências do ato lesivo à saúde pública que lhe for imputado). 
+Não obstante os argumentos apresentados, da análise dos autos e do pedido
+protocolado, não constato elementos que ensejem a revisão da decisão proferida, tanto no que
+se refere à apresentação de fatos novos, à legalidade dos documentos processuais ou ainda
+quanto ao mérito da infração que lhe é imputada.
+O pedido de efeito suspensivo não merece acolhimento uma vez que a
+manifestação apresentada possui natureza de pedido de revisão, e não de recurso
+administrativo, por ter sido protocolada após o prazo legal para interposição de recurso contra a
+decisão de primeira instância. Assim, não se aplica a previsão de efeito suspensivo automático,
+restrita aos recursos tempestivos, tampouco restou demonstrada situação excepcional de dano
+grave ou de difícil reparação, apta a justiﬁcar a suspensão da penalidade. Nesse sentido, a
+jurisprudência do STJ (
+AgInt no RMS 45.474/DF) 
+é pacíﬁca ao reconhecer que recurso
+administrativo intempestivo não possui efeito suspensivo nem impede a exigibilidade da sanção
+administrativa.
+Isto posto, passo à análise do pedido de revisão.
+Quanto à alegação de nulidade do auto de infração por insuﬁciência de provas,
+sob o fundamento de que a URL indicada não permitiria identiﬁcar anúncio especíﬁco ou
+localizar o conteúdo irregular, veriﬁca-se que tal argumento não se sustenta. Isso porque a
+própria empresa recorrente promoveu a remoção do conteúdo vinculado ao link apontado, o que
+evidencia a efetiva identiﬁcação da publicidade irregular e afasta a alegação de inexistência de
+prova.
+Nessa mesma linha, também afasta-se a alegação de inexistência de nexo causal,
+uma vez que a própria identiﬁcação do conteúdo nos autos e sua posterior remoção pela
+Autuada demonstram sua atuação no ambiente de veiculação da publicidade irregular. Assim, a
+plataforma não pode ser considerada alheia ao evento, integrando a cadeia de disponibilização
+do conteúdo, o que evidencia o nexo de causalidade no caso concreto.
+A alegação de que a empresa atua apenas como intermediadora e não possui
+dever de monitoramento prévio, nos termos do Marco Civil da Internet e da jurisprudência do
+STJ, não afasta sua responsabilidade no caso concreto. Isso porque, ainda que se considere o
+regime jurídico geral invocado, a responsabilidade deve ser analisada à luz da legislação
+sanitária especíﬁca, que impõe dever de prevenção e repressão à veiculação de produtos em
+desacordo com as normas vigentes, alcançando os agentes que integram a cadeia de
+disponibilização do conteúdo. Dessa forma, resta afastada a tese de ausência de
+responsabilidade.
+Por ﬁm, a adoção de políticas internas de proibição à venda de medicamentos,
+bem como a existência de mecanismos tecnológicos de detecção e remoção de anúncios
+irregulares e canais de cooperação com autoridades, inclusive ferramenta especíﬁca para a
+Anvisa, não afasta a conﬁguração da infração veriﬁcada no caso concreto. Tais medidas,
+embora relevantes sob a perspectiva de mitigação de riscos, não são suﬁcientes para elidir a
+responsabilidade administrativa quando constatada a efetiva disponibilização de publicidade
+irregular na plataforma.
+No que diz respeito à penalidade aplicada, esclareço que os critérios utilizados
+para a ﬁxação do valor da multa, obedecem ao disposto na norma de regência das infrações
+Decisão Pedido de revisão (4012738)         SEI 25351.808420/2024-63 / pg. 2
+sanitárias no Brasil – a Lei Federal 6.437/77, que estabelece os procedimentos para o processo
+administrativo sanitário e os critérios para a deﬁnição da penalidade pecuniária, quais sejam: a
+presença de circunstâncias atenuantes ou agravantes; o risco sanitário da conduta; a
+capacidade econômica da Autuada e seus antecedentes.
+Em relação ao pedido de aplicação das atenuantes previstas nos incisos I e III do
+art. 7º da Lei nº 6.437/1977, veriﬁca-se que não são cabíveis ao caso concreto. Isso porque a
+infração somente se consumou em razão da disponibilização, pela Autuada, do espaço que
+viabilizou a publicação do anúncio irregular, sendo sua atuação elemento relevante para a
+ocorrência do evento, o que afasta a incidência da atenuante prevista no inciso I. De igual
+modo, não se aplica a atenuante do inciso III, uma vez que as providências adotadas pela
+empresa ocorreram apenas após a atuação da Anvisa, não se caracterizando, portanto, como
+iniciativa espontânea apta a minorar ou reparar os efeitos da infração. Dessa forma, não há que
+se falar em reconhecimento das atenuantes pleiteadas.
+Diante do exposto, julgo improcedente o pedido de revisão da decisão. Encontra-
+se, portanto, exaurida a esfera administrativa.
+ 
+TIAGO ALVES DE CARVALHO
+Autoridade Julgadora - Portaria n° 516, de 9 de julho de 2020
+Coordenação de Atuação Administrativa e Julgamento das Infrações Sanitárias
+CAJIS/DIRE4/ANVISA
+ 
+Documento assinado eletronicamente por 
+Tiago Alves de Carvalho
+, 
+Especialista em
+Regulação e Vigilância Sanitária
+, em 28/05/2026, às 12:04, conforme horário oficial de
+Brasília, com fundamento no § 3º do art. 4º do Decreto nº 10.543, de 13 de novembro de 2020
+http://www.planalto.gov.br/ccivil_03/_ato2019-2022/2020/decreto/D10543.htm
+.
+A autenticidade deste documento pode ser conferida no site
+https://sei.anvisa.gov.br/autenticidade
+, informando o código verificador 
+4012738
+ e o código
+CRC 
+41EC4AE1
+.
+Decisão Pedido de revisão (4012738)         SEI 25351.808420/2024-63 / pg. 3

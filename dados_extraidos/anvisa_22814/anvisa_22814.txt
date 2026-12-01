@@ -1,0 +1,214 @@
+DECISÃO N° 4208037
+Processo nº 25351.126208/2023-01
+AIS nº 0205802/23-2 - GGFIS
+Autuada: VTEX BRASIL TECNOLOGIA PARA E-COMMERCE LTDA (atual Loja Integrada Tecnologia Para Softwares
+S/A)
+ 
+ 
+A empresa VTEX BRASIL TECNOLOGIA PARA E-COMMERCE LTDA foi autuada em
+01/03/2023 pela(s) irregularidade(s) descritas no  AIS nº 0205802/23-2 - GGFIS, em resumo: (1) permitir a
+comercialização irregular de medicamentos manipulados, sem registro na Anvisa, ofertados ao público
+como se fossem industrializados; e (2) permitir a comercialização remota (online) de medicamentos
+sujeitos a controle especial, em desacordo com a Portaria SVS/MS nº 344/1998, sem exigência e retenção
+de receita médica, infringindo o artigo 35 da Portaria 344/98; os artigos 52 e 53 da Resolução - RDC nº
+44/2009; os itens 5.13 e 5.14 da Resolução - RDC nº 67/2007; e o artigo 12 da Lei nº 6.360/7196. A(s)
+conduta(s) foi(ram) tipiﬁcada(s) no art. 10, incisos IV e XXIX, da Lei nº 6.437, de 1977.
+Notiﬁcada da autuação em 30/03/2023 (ﬂs. 65 do Volume I (2508861)), a Autuada
+apresentou sua defesa em 14/04/2023 (2595242), via sistema Solicita (expediente Datavisa nº
+0377284/23-8) conforme mostra o Relatório de Fluxo de Tramitação do processo no sistema de
+informação Datavisa (ﬂs. 64 do Volume I (2508861)).
+Na defesa apresentada pela empresa Loja Integrada Tecnologia Para Softwares S/A inscrita
+no CNPJ/MF sob o nº 37.571.048/0001-60, esta aﬁrma que houve equívoco na indicação da empresa
+autuada, pois a VTEX Brasil Tecnologia para E-commerce (citada inicialmente) não seria a responsável, em
+razão de cisão societária anterior, devendo o polo passivo ser corretamente atribuído apenas à Loja
+Integrada Tecnologia Para Softwares S/A. 
+Em sua defesa sustenta, em essência, sua ilegitimidade para ﬁgurar no polo passivo do
+processo administrativo instaurado pela ANVISA, bem como a inexistência de infração sanitária atribuível
+à notiﬁcada. 
+Argumenta que não é titular, nem administra ou gerencia o site
+www.farmamanipulados.com.br, atuando exclusivamente como empresa de tecnologia que fornece
+meios técnicos para a criação e hospedagem de sites por terceiros, sem qualquer ingerência sobre os
+conteúdos publicados, os produtos anunciados ou as atividades comerciais ali realizadas.
+Na qualidade de provedora de aplicação de internet, a empresa sustenta não possuir
+obrigação legal de ﬁscalizar previamente conteúdos inseridos por terceiros, limitando sua
+responsabilidade à retirada do material após ciência de eventual irregularidade, como ocorreu no caso
+concreto. Aﬁrma que, tão logo teve conhecimento da denúncia, promoveu a imediata indisponibilização
+do site indicado, cumprindo integralmente suas obrigações legais.
+Aduz que suas alegações se fundamentam no Parecer nº
+102/2018/CCONS/PFANVISA/PGU/AGU da Procuradoria-Geral Federal junto à Anvisa, assim como em
+decisão administrativa anterior da própria Agência e em precedentes judiciais que afastam a
+responsabilidade de provedores por atos ilícitos praticados por usuários.
+Ao ﬁnal, requer a nulidade do auto de infração, com o consequente arquivamento do
+processo administrativo em face da empresa VTEX Brasil Tecnologia para E-commerce ou da empresa Loja
+Integrada Tecnologia Para Softwares S.A. E, que as notiﬁcações sejam realizadas em nome da advogada
+indicada na defesa.
+A área autuante, seguindo o preceito do art. 22, §2º, da Lei nº 6.437, de 1977, manifestou-
+se em 18/07/2023 pela manutenção do Auto de Infração Sanitária - AIS (ﬂs. 65 do Volume I (2508861)). 
+28/10/2026, 14:34 SEI/ANVISA - 4208037 - Decisão
+https://sei.anvisa.gov.br/sei/controlador.php?acao=procedimento_trabalhar&acao_origem=protocolo_pesquisa_rapida&id_protocolo=2769645&inf… 1/5
+Argumenta que as alegações da autuada não afastam as infrações descritas no AIS. Relata
+que consta dos autos denúncia recebida pela Ouvidoria acerca da comercialização, por meio do site
+www.farmamanipulados.com, de medicamentos anorexígenos e anabolizantes sujeitos à Portaria SVS/MS
+nº 344/1998, Anfepramona , Dianabol (metandrostenolona); Estanozolol; Femproporex; Oxandrolona;
+Primobolan (acetato de metenolona); Propionato de testosterona, sem registro e em desacordo com a
+legislação sanitária.
+Informa que a investigação conﬁrmou a venda desses mesmos medicamentos sujeitos a
+controle especial, cuja dispensação exige retenção de receita médica, nos termos do art. 35 da Portaria nº
+344/1998, o que não foi observado. Que foi constatada, ainda, violação aos arts. 52 e 53 da Resolução -
+RDC nº 44/2009, que restringem a comercialização remota a farmácias e drogarias regularmente
+constituídas e vedam a venda à distância desses medicamentos.
+Aﬁrma que a loja eletrônica irregular foi criada por meio da plataforma VTEX, utilizando o
+mesmo CNPJ da empresa autuada. Que embora esta alegue atuar apenas como provedora de aplicação,
+sustenta que sua conduta concorreu para a infração, nos termos da Lei nº 6.437/1977, por culpa in
+eligendo e in vigilando, tendo auferido benefícios com a intermediação e divulgação dos produtos
+irregulares.
+Destaca o entendimento da Procuradoria Federal junto à ANVISA (Parecer nº
+00085/2019/CCONS/PFANVISA/PGF/AGU), no sentido de que não há conﬂito entre o Marco Civil da
+Internet e a legislação sanitária, sendo aplicável a Lei nº 6.437/1977 às infrações praticadas no ambiente
+virtual, inclusive com responsabilização do intermediador quando presente o nexo causal. Ressalta que a
+indisponibilização do site ocorreu apenas após notiﬁcação, de forma corretiva, não afastando a infração já
+consumada.
+Conclui pela violação à Portaria nº 344/1998, às RDCs nº 44/2009 e nº 67/2007 e à Lei nº
+6.360/1976, restando caracterizada a infração sanitária, e classiﬁcou o risco sanitário dax infrações como
+ALTO, tendo em vista suas consequências para a saúde pública (ﬂs. 78 do Volume I (2508861)).
+Inicialmente, analisando os autos, observo, salvo melhor juízo, que até o presente
+momento não ocorreu a prescrição em âmbito administrativo, conforme disciplina da Lei nº 9.873, de
+1999.
+Em princípio, registra-se que foi realizada a alteração do polo passivo, conforme requerido
+pela empresa defendente. Destaca-se que a informação acerca da cisão e da responsabilidade da
+empresa Loja Integrada Tecnologia para Softwares S/A já constava da Resposta à Notiﬁcação nº
+29/2022/SEI/COIME/GIMED/GGFIS (ﬂs. 25-29 Volume I (2508861), razão pela qual a medida se mostra
+necessária.
+Ademais, quanto à autuação entendo que foram observados os princípios administrativos,
+inclusive os da ampla defesa e do contraditório, bem como os requisitos de validade do art. 13 da Lei
+nº 6.437, de 1977.
+No mérito, corroboro o entendimento da área autuante no sentido da manutenção do
+Auto de Infração Sanitária. Compulsando os autos, constam as seguintes provas processuais juntadas no
+Volume I (2508861): cópias de páginas do site www.farmamanipulados.coms datadas de 17/01/2022 (ﬂs.
+04-12 e 14-18) e de 28/01/2022 (ﬂs. 32-41); Notiﬁcação nº
+29/2022/SEI/COIME/GIMED/GGFIS/DIRE4/ANVISA (ﬂs. 22); respectiva Resposta à Notiﬁcação (ﬂs. 25-29);
+Registro de domínio - WHOIS (ﬂs. 30); e o Despacho nº
+1386/2022/SEI/COIME/GIMED/GGFIS/DIRE4/ANVISA (ﬂs. 53-54), os quais comprovam a autoria e
+materialidade da(s) infração(ões) sanitária(s).
+Nesse contexto, o conjunto probatório constante dos autos evidencia que a atuação da
+autuada não se limitou à disponibilização de infraestrutura técnica neutra, mas consistiu na oferta de
+ambiente digital funcionalmente estruturado para a realização de atividades de comércio eletrônico,
+incluindo a criação, organização e operacionalização de lojas virtuais aptas à exposição e negociação de
+produtos.
+28/10/2026, 14:34 SEI/ANVISA - 4208037 - Decisão
+https://sei.anvisa.gov.br/sei/controlador.php?acao=procedimento_trabalhar&acao_origem=protocolo_pesquisa_rapida&id_protocolo=2769645&inf… 2/5
+No que se refere à responsabilidade de provedores de aplicação de internet, impõe-se
+destacar que a tese defensiva de ausência de dever de ﬁscalização prévia não se confunde com a hipótese
+dos autos, na qual não se discute dever genérico de monitoramento, mas sim a conﬁguração de infração
+sanitária decorrente da participação da plataforma na estruturação de ambiente de comercialização de
+produtos sujeitos a controle sanitário.
+No que se refere à responsabilidade de veículos de comunicação e provedores de conteúdo
+na internet por propagandas que contrariem objetivamente a legislação sanitária, a Procuradoria-Geral
+Federal, no Parecer MS/PGF nº 01/2010, ﬁrmou entendimento de que, quando a norma impõe restrições
+objetivas à publicidade de medicamentos — não apenas quanto ao conteúdo, mas também quanto à sua
+própria veiculação —, resta caracterizada a responsabilidade do veículo de comunicação pela infração,
+isoladamente ou em conjunto com o anunciante.
+No mesmo sentido, a Procuradoria Federal junto à Agência Nacional de Vigilância Sanitária,
+por meio do Parecer nº 00085/2019/CCONS/PFANVISA/PGF/AGU, consignou que não há conﬂito entre o
+Marco Civil da Internet (Lei nº 12.965/2014) e a Lei nº 6.437/1977, por tratarem de âmbitos distintos de
+incidência normativa. Assim, nas infrações sanitárias praticadas no ambiente digital, aplica-se a legislação
+sanitária. O referido parecer também assinala que a participação da empresa intermediadora nas
+operações realizadas em sua plataforma evidencia nexo causal suﬁciente, ensejando sua
+responsabilização quando comprovada a contribuição para o resultado infracional.
+À luz desses entendimentos, quando a legislação sanitária impede ou condiciona a
+publicidade de determinados produtos, bem como nos casos em que há participação da empresa
+intermediadora na oferta realizada em sua plataforma, admite-se a responsabilização de todos aqueles
+que concorrem para a prática da infração, nos termos do art. 3º da Lei nº 6.437/1977, inclusive das
+plataformas que intermedeiam a comercialização de produtos irregulares.
+Assim, a atuação da autuada na disponibilização, estruturação e intermediação do
+ambiente voltado à exposição e negociação de produtos irregulares caracteriza nexo causal suﬁciente
+para sua responsabilização administrativa, não se restringindo a infração à conduta do anunciante, que
+nem mesmo foi corretamente identiﬁcado pela autuada.
+No caso concreto, veriﬁca-se que a atuação da autuada ultrapassou a mera hospedagem
+de conteúdo ou disponibilização de estrutura virtual, uma vez que disponibilizou e estruturou ambiente
+digital apto à exposição e comercialização de medicamentos, sem a adoção de mecanismos eﬁcazes de
+veriﬁcação da regularidade sanitária dos produtos e dos fornecedores. Portanto, há responsabilidade
+quando há contribuição para o resultado infracional.
+Ressalte-se que a responsabilidade aqui imputada não decorre da imposição de um dever
+genérico de ﬁscalização prévia de todo e qualquer conteúdo inserido por terceiros, mas da violação de
+normas sanitárias objetivas e da atuação da autuada na intermediação de atividade econômica sujeita a
+controle sanitário estrito, especialmente no que se refere à comercialização de medicamentos, produtos
+de elevado risco à saúde pública.
+Nos termos do art. 3º da Lei nº 6.437/1977, o resultado da infração sanitária é imputável a
+quem lhe deu causa ou para ela concorreu, sendo suﬁciente a ação ou omissão sem a qual o resultado
+não teria ocorrido. Nesse contexto, tanto veículos de comunicação tradicionais quanto provedores de
+conteúdo na internet podem ser responsabilizados quando viabilizam a divulgação de produtos em
+afronta a normas sanitárias objetivas, como no caso da exposição de medicamentos sem registro
+sanitário.
+Consoante dispõe o art. 12 da Lei nº 6.360/1976, nenhum dos produtos por ela
+abrangidos, inclusive os importados, pode ser industrializado, exposto à venda ou entregue ao consumo
+antes de registrado no Ministério da Saúde, constituindo o registro sanitário requisito essencial para a
+proteção da saúde pública.
+A remoção dos anúncios ocorreu somente após a atuação desta Agência, não se
+caracterizando, portanto, como medida espontânea apta a afastar a infração constatada. De igual modo, a
+28/10/2026, 14:34 SEI/ANVISA - 4208037 - Decisão
+https://sei.anvisa.gov.br/sei/controlador.php?acao=procedimento_trabalhar&acao_origem=protocolo_pesquisa_rapida&id_protocolo=2769645&inf… 3/5
+exclusão posterior do conteúdo irregular não elide a lavratura do auto de infração, por se tratar apenas
+do cumprimento do dever de corrigir a irregularidade e observar a legislação sanitária.
+Ademais, a autuada atuava na intermediação da comercialização de produtos irregulares,
+sendo possível constatar a ausência de mecanismos eﬁcazes de controle e qualiﬁcação de fornecedores.
+Tal circunstância é evidenciada, inclusive, pela indicação de CNPJ inválido junto à Receita Federal do Brasil,
+o que compromete a rastreabilidade das operações realizadas pelo usuário indicado. Esses elementos
+revelam falha no dever de diligência e apontam para a responsabilidade solidária na cadeia de
+fornecimento, especialmente quanto à conformidade regulatória.
+Dessa forma, à luz do art. 3º da Lei nº 6.437/1977, resta caracterizada a concorrência da
+autuada para o resultado infracional, legitimando sua responsabilização administrativa no âmbito da
+cadeia de fornecimento, em razão de sua atuação direta e relevante na viabilização da infração sanitária.
+Por todo o exposto, quanto à aplicação da legislação sanitária e ao seu alcance, restou
+devidamente comprovada a participação da autuada na prática da infração ocorrida em sua plataforma
+de comércio na internet, à vista das provas colacionadas aos autos.
+Isso posto, passo à dosimetria da pena.
+Para tanto, determina a Lei nº 6.437, de 1977, que se considere o risco sanitário da
+conduta infracional, os antecedentes da autuada quanto a anteriores condenações por infrações
+sanitárias e a sua capacidade econômica, nos termos dos arts. 6º, II e III, e 2º, §3º, respectivamente.
+Ademais, o art. 6º, I, dispõe que igualmente se levem em conta eventuais circunstâncias atenuantes e
+agravantes, conforme previsto nos artigos 7º e 8º da mesma Lei.
+No caso em análise, quanto à capacidade econômica, a empresa é classiﬁcada como
+GRANDE PORTE – GRUPO I, considerando a Notiﬁcação nº 127/2023/SEI/COPAS/GGFIS/DIRE4/ANVISA e a
+informação constante do CNPJ (4055067), não tendo sido apresentados elementos aptos a afastar tal
+enquadramento. É PRIMÁRIA no que se refere a anteriores condenações por infrações sanitárias
+(Certidão Antecedentes (2603797)) e praticou conduta(s) cujo risco sanitário foi classiﬁcado como ALTO
+pela área autuante (ﬂs. 78 do Volume I (2508861)).
+Observados os pressupostos dos artigos 7º e 8º da Lei nº 6.437, de 1977, inexistem nos
+autos circunstâncias outras que possam ser consideradas como atenuantes ou agravantes, motivo pelo
+qual a(s) infração(ões) será(ão) classiﬁcada(s) como leve(s) no que se refere ao(s) valor(es) da(s) multa(s),
+de acordo com a regra do art. 4º, I, c/c art. 2º, § 1º, I, da Lei nº 6.437, de 1977.
+Assim, considerado o porte econômico da empresa e o(s) risco(s) sanitário(s) da(s)
+infração(ões) cometida(s), a aplicação do valor mínimo não se prestaria à ﬁnalidade de desestimular
+novas práticas irregulares, pois pouco reﬂetiria como penalidade ﬁnanceira. Em outros dizeres, é preciso
+que haja algum impacto ﬁnanceiro suﬁciente para desestimular novas condutas, mas o valor aplicado
+também não pode se exceder a ponto de impactar mais que o mínimo necessário para esse desestímulo.
+Diante do exposto, julgo procedente a autuação e, com fundamento nos pareceres que me
+antecedem, a teor do que permite o art. 50, § 1º, da Lei nº 9.784, de 1999, mantenho o Auto de
+Infração Sanitária em epígrafe e aplico à autuada a penalidade de multa no valor total de R$ 150.000,00
+(cento e cinquenta mil reais), assim estabelecida: 
+a) R$ 75.000,00 (setenta e cinco mil reais) por  permitir a comercialização irregular de
+medicamentos manipulados, Anfepramona , Dianabol (metandrostenolona);
+Estanozolol; Femproporex; Oxandrolona; Primobolan (acetato de metenolona);
+Propionato de testosterona, sem registro na Anvisa; e  
+b) R$ 75.000,00 (setenta e cinco mil reais)  por  permitir a comercialização remota
+(online) de medicamentos sujeitos a controle especial, Anfepramona , Dianabol
+(metandrostenolona); Estanozolol; Femproporex; Oxandrolona; Primobolan (acetato de
+metenolona); Propionato de testosterona, em desacordo com a Portaria SVS/MS nº
+344/1998.
+Publique-se no Diário Oﬁcial da União e dê-se ciência à Autuada.   
+28/10/2026, 14:34 SEI/ANVISA - 4208037 - Decisão
+https://sei.anvisa.gov.br/sei/controlador.php?acao=procedimento_trabalhar&acao_origem=protocolo_pesquisa_rapida&id_protocolo=2769645&inf… 4/5
+ 
+MARY LUCE BARBOSA DA SILVA
+Autoridade Julgadora - Portaria n° 516, de 9 de julho de 2020
+Coordenação de Atuação Administrativa e Julgamento das Infrações Sanitárias
+CAJIS/DIRE4/ANVISA
+Documento assinado eletronicamente por Mary Luce Barbosa da Silva, Especialista em Regulação e
+Vigilância Sanitária, em 17/04/2026, às 11:16, conforme horário oﬁcial de Brasília, com fundamento
+no § 3º do art. 4º do Decreto nº 10.543, de 13 de novembro de 2020
+http://www.planalto.gov.br/ccivil_03/_ato2019-2022/2020/decreto/D10543.htm.
+A autenticidade deste documento pode ser conferida no site https://sei.anvisa.gov.br/autenticidade,
+informando o código veriﬁcador 4208037 e o código CRC 26B05B1F.
+28/10/2026, 14:34 SEI/ANVISA - 4208037 - Decisão
+https://sei.anvisa.gov.br/sei/controlador.php?acao=procedimento_trabalhar&acao_origem=protocolo_pesquisa_rapida&id_protocolo=2769645&inf… 5/5

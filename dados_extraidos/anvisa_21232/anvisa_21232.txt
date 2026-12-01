@@ -1,0 +1,84 @@
+DECISÃO N° 4163357
+Processo nº 25353.158275/2025-29
+AIS nº 0287698254 - PAFME
+Autuada: UNIAO QUIMICA FARMACEUTICA NACIONAL S/A
+ 
+A empresa UNIAO QUIMICA FARMACEUTICA NACIONAL S/A foi autuada em 28/02/2025 pela(s) irregularidade(s) transcrita(s) abaixo,
+infringindo o art. 3º, parágrafo único, e item 1.3 do Capítulo II da Resolução RDC nº 81/2008. A(s) conduta(s) foi(ram) tipiﬁcada(s) no art. 10, X, da Lei nº
+6.437, de 1977.
+[...]
+Em 28/02/2025: O importador peticionou LPCO I2500060460/ LI 25/0278089-8 com código de assunto incorreto: " 90331 - Anuência Anvisa de importação de até 10 itens de
+medicamentos e matérias primas que os compõem, do procedimento 5.3, por pessoa jurídica para ﬁns industriais ou comerciais, em LI/LPCO". E o LPCO/LI foi deferido por canal
+verde. O código de assunto correto para o produto do LPCO/LI seria: "90374 - Anuência de Importação de até 10 itens de produtos biológicos ou de matérias-primas que os
+compõem, integrantes do procedimento 2, importados por pessoa jurídica para ﬁns industriais ou comerciais"; pois no registro do produto (nº 1397100120013), consta como
+classiﬁcação: categoria (BIOLÓGICO- SANGUE, DERIVADOS E SUBSTITUTOS EXCETO IMUNOPROTECAO). Portanto o importador deveria ter tido seu LPCO/LI indeferido com base no
+Parágrafo Único do Art. 3° e no item 1.3 do Capítulo II da RDC nº 81/2008, por emprego de código de assunto (ou modelo de LPCO) que não corresponde ao produto ou ﬁnalidade
+da importação, no entanto, a empresa por possuir o benefício do deferimento por canal verde teve sua carga deferida, mesmo não cumprindo os critérios da legislação. O que
+demonstra que o importador tentou obstar ou diﬁcultar a ação ﬁscalizadora das autoridades sanitárias competentes no exercício de suas funções.
+[...]
+Notiﬁcada da autuação em 18/03/2025 (3531619), a Autuada apresentou sua defesa em 01/04/2025 (Recibo Eletrônico de Protocolo
+3515664; 3515663), alegando, em suma, que em 28/02/2025, registrou uma LPCO/LI com código de assunto incorreto (90331 em vez de 90374),
+caracterizando um erro operacional no preenchimento. Apesar disso, todas as obrigações regulatórias, incluindo o Termo de Guarda e sua baixa, foram
+devidamente cumpridas. Em outras operações similares, o código correto (90374) foi utilizado sem impactar o deferimento por canal verde. Assim,
+argumenta que não houve intenção de obter vantagem ou diﬁcultar a ﬁscalização, solicitando a conversão do Auto de Infração Sanitária em Notiﬁcação
+Sanitária.
+A área autuante, seguindo o preceito do art. 22, §2º, da Lei nº 6.437, de 1977, manifestou-se em 08/04/2025 pela manutenção do AIS,
+argumentando que a defesa foi rejeitada, pois o importador já havia utilizado corretamente o código 90374 em operações anteriores, demonstrando
+experiência no processo. Entende que o uso do código incorreto não foi considerado um erro. Aﬁrma que a LPCO/LI deveria ter sido indeferida conforme a
+RDC nº 81/2008, mas o deferimento ocorreu devido ao benefício do canal verde, mesmo em desacordo com a legislação. 
+Conclui que o importador tentou diﬁcultar a ﬁscalização sanitária, conﬁgurando infração à RDC nº 81/2008 e à Lei nº 6.437/77, art. 10, inciso
+X. Por ﬁm, classiﬁcou o risco sanitário da infração como alto, pois o importador tentou diﬁcultar a ação ﬁscalizadora das autoridades sanitárias competentes
+no exercício de suas funções (Parecer de Manifestação da Área Autuante 3528610).
+20/07/2026, 21:12 SEI/ANVISA - 4163357 - Decisão
+https://sei.anvisa.gov.br/sei/controlador.php?acao=procedimento_trabalhar&acao_origem=protocolo_pesquisa_rapida&id_protocolo=3803837&infra_sistema=100000100&infra_unidade_atual=110000160&infra_hash… 1/3
+Inicialmente, analisando os autos, observo, salvo melhor juízo, que até o presente momento não ocorreu a prescrição em âmbito
+administrativo, conforme disciplina da Lei nº 9.873, de 1999.
+Ademais, quanto à autuação, entendo que foram observados os princípios administrativos, inclusive os da ampla defesa e
+do contraditório, bem como os requisitos de validade do art. 13 da Lei nº 6.437, de 1977.
+No mérito, corroboro o entendimento da área autuante no sentido da manutenção do AIS, considerando o Extrato do LPCO - I2500060460
+(3462595) e a própria defesa da autuada, que admite o erro operacional no preenchimento do LPCO (código 90331 em vez de 90374), comprovando a
+autoria e materialidade da infração sanitária. 
+A alegação de erro operacional não é suﬁciente para descaracterizar a infração, especialmente diante do histórico do importador, conforme
+mencionado pela área autuante. O uso de código de assunto incompatível com a natureza do produto: compromete o correto enquadramento regulatório,
+pode levar a análise inadequada ou simpliﬁcada, e, no caso concreto, resultou em deferimento indevido por canal verde. Isso caracteriza prejuízo à
+ﬁscalização ("diﬁcultar a ação ﬁscalizadora das autoridades sanitárias"), de acordo com o inciso X do art. 10 da Lei nº 6437, de 1977.
+A adoção de medidas corretivas após a prática da infração (Termo de Guarda e sua baixa), ainda que demonstre boa-fé ou colaboração da
+autuada, não afasta nem descaracteriza a responsabilidade administrativa, pois o fato gerador já ocorreu e deve ser apurado e penalizado conforme a
+legislação sanitária.
+Nas infrações sanitárias não é necessário dolo ou culpa para que a conduta seja tipiﬁcada, pois a intenção do agente não descaracteriza a
+infração. Contudo, se houver comprovação de má-fé, a penalidade poderá ser agravada, conforme prevê o art. 8º, VI, da Lei nº 6.437/1977.
+Isso posto, passo à dosimetria da pena.
+Para tanto, determina a Lei nº 6.437, de 1977, que se considere o risco sanitário da conduta infracional, os antecedentes da autuada quanto a
+anteriores condenações por infrações sanitárias e a sua capacidade econômica, nos termos dos arts. 6º, II e III, e 2º, §3º, respectivamente. Ademais, o art.
+6º, I, dispõe que igualmente se levem em conta eventuais circunstâncias atenuantes e agravantes, conforme previsto nos arts. 7º e 8º da mesma Lei.  
+No caso em análise, a empresa está classiﬁcada como Grande Porte Grupo I (4163330), é reincidente no que se refere a anteriores
+condenações por infrações sanitárias (3541511) e praticou conduta cujo risco sanitário foi classiﬁcado como alto pela área autuante (Parecer de
+Manifestação da Área Autuante 3528610).
+Importante frisar que a certidão de reincidência (3541511) é dotada de presunção de legitimidade e veracidade e possui os elementos
+necessários à identiﬁcação do processo transcorrido (25351.015085/2021-12) que deu ensejo à aplicação da pena, bem como aponta a data em que ocorreu
+o trânsito em julgado (26/02/2025). Portanto, à época do cometimento da infração em tela, em 28/02/2025, a empresa já estava sob os efeitos da
+reincidência. 
+Observados os pressupostos dos arts. 7º e 8º da Lei nº 6.437, de 1977, inexistem nos autos circunstâncias outras que possam ser
+consideradas como atenuantes ou agravantes, motivo pelo qual a infração será classiﬁcada como leve no que se refere ao valor da multa, de acordo com a
+regra do art. 4º, I, c/c art. 2º, § 1º, I, da Lei nº 6.437, de 1977. 
+Assim, considerado o porte econômico da empresa e o risco sanitário da infração cometida, a aplicação do valor mínimo não se prestaria à
+ﬁnalidade de desestimular novas práticas irregulares, pois pouco reﬂetiria como penalidade ﬁnanceira. Em outros dizeres, é preciso que haja algum impacto
+20/07/2026, 21:12 SEI/ANVISA - 4163357 - Decisão
+https://sei.anvisa.gov.br/sei/controlador.php?acao=procedimento_trabalhar&acao_origem=protocolo_pesquisa_rapida&id_protocolo=3803837&infra_sistema=100000100&infra_unidade_atual=110000160&infra_hash… 2/3
+ﬁnanceiro suﬁciente para desestimular novas condutas, mas o valor aplicado também não pode se exceder a ponto de impactar mais que o mínimo
+necessário para esse desestímulo.
+Diante do exposto, julgo procedente a autuação e, com fundamento nos pareceres que me antecedem, a teor do que permite o art. 50, § 1º,
+da Lei nº 9.784, de 1999, mantenho o Auto de Infração Sanitária em epígrafe e aplico à Autuada a penalidade de multa no valor de R$ 75.000,00 (setenta
+e cinco mil reais), todavia, dobrada para R$ 150.000,00 (cento e cinquenta mil reais) em face da reincidência.
+Publique-se no Diário Oﬁcial da União e dê-se ciência à Autuada.   
+KASSANDRA DE FREITAS RODRIGUES
+Autoridade Julgadora - Portaria n° 516, de 9 de julho de 2020
+Coordenação de Atuação Administrativa e Julgamento das Infrações Sanitárias
+CAJIS/DIRE4/ANVISA
+Documento assinado eletronicamente por Kassandra de Freitas Rodrigues, Especialista em Regulação e Vigilância Sanitária, em 26/03/2026, às 14:46,
+conforme horário oﬁcial de Brasília, com fundamento no § 3º do art. 4º do Decreto nº 10.543, de 13 de novembro de 2020
+http://www.planalto.gov.br/ccivil_03/_ato2019-2022/2020/decreto/D10543.htm.
+A autenticidade deste documento pode ser conferida no site https://sei.anvisa.gov.br/autenticidade, informando o código veriﬁcador 4163357 e o código
+CRC FEBFBB76.
+20/07/2026, 21:12 SEI/ANVISA - 4163357 - Decisão
+https://sei.anvisa.gov.br/sei/controlador.php?acao=procedimento_trabalhar&acao_origem=protocolo_pesquisa_rapida&id_protocolo=3803837&infra_sistema=100000100&infra_unidade_atual=110000160&infra_hash… 3/3

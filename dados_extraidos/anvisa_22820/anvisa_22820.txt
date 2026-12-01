@@ -1,0 +1,297 @@
+DECISÃO N° 4188379
+Processo nº 25351.133409/2023-57
+AIS nº 0217482/23-1 - GGFIS 
+Autuada: EBAZAR.COM.BR. LTDA
+ 
+A empresa EBAZAR.COM.BR. LTDA foi autuada em 03/03/2023 por expor a venda no site
+www.mercadolivre.com.br, acessado nos dias 29/11/2021 e 01/12/2021, os seguintes produtos
+cosméticos notiﬁcados como grau 1, mas com características típicas de alisantes e, portanto, cosméticos,
+grau 2 que requerem registro sanitário prévio a comercialização: YPER BLEND – MEGA ALISAMENTO;
+JAPANESE STYLE – MASK DIVINE; JAPANESE STYLEBOTOX; RESTAURADOR ARGAN RESTOREAGLE
+PROFESSIONAL; TRATAMENTO TÉRMICO – FIOPERFEITTO, MÁSCARA QUIABO – MUNDO ORGÂNICO;
+REALINHAMENTO TÉRMICO BOTOX QUIABO LISO, infringindo os artigos 12, 59 da Lei nº 6.360/1976; e o
+Anexo VIII da Resolução da Diretoria Colegiada - RDC nº 07/2015. A(s) conduta(s) foi(ram) tipiﬁcada(s) no
+artigo 10, incisos IV e V, da Lei nº 6.437, de 1977.
+Notiﬁcada da autuação em 03/04/2023 (ﬂs. 74 do Volume I (2480995)), a autuada
+apresentou sua defesa em 23/03/2023 (2525668), via sistema Solicita (expediente Datavisa nº
+0379168/23-5), conforme Relatório de Fluxo de Tramitação do Datavisa (ﬂs. 77 do Volume I (2480995)).
+Consta, ainda que em 16/04/2025, a autuada protocolou petição complementar à defesa (Petição de
+Juntada e Requerimento de Acesso (3548246). 
+Cumpre registrar que a petição de defesa foi apresentada sem a assinatura dos
+procuradores constituídos. Todavia, o referido vício formal foi devidamente sanado por meio de petição
+complementar, devidamente assinada pela advogada Jaqueline Galbati V. da Silva, a qual convalidou a
+peça de defesa anteriormente apresentada.
+Em sua defesa a autuada argumenta que há nulidade do auto de infração, bem como que
+não há tipicidade nem responsabilidade administrativa de sua parte. Sustenta que não é responsável pelo
+conteúdo publicado pelos usuários e que a eventual infração deve ser atribuída ao vendedor do anúncio,
+não à plataforma, que apenas oferece o espaço virtual.
+Relata sobre sua postura proativa, que adota todas as medidas ao seu alcance para
+remover anúncios irregulares, promove a educação de seus usuários e ações em colaboração com órgãos
+e entidades públicas, destacando, inclusive, a existência de canal direto de comunicação com a Anvisa e o
+envio periódico de relatórios com anúncios removidos. Refere-se aos seus Termos e Condições Gerais de
+Uso, não permitindo a venda de produtos sem a devida regulamentação na Anvisa. Destaca ainda que
+utiliza tecnologia de machine learning, responsável pela detecção automática da maior parte dos
+anúncios irregulares, com elevados índices de eﬁciência.
+Aﬁrma que a plataforma informa claramente aos vendedores as regras de comercialização,
+aplicando sanções como remoção de anúncios e suspensão de contas em caso de descumprimento.
+Ademais, atua de forma proativa na retirada de conteúdos irregulares, tendo removido espontaneamente
+os anúncios dos produtos YPER BLEND – MEGA ALISAMENTO, JAPANESE STYLE – MASK DIVINE, JAPANESE
+STYLEBOTOX, RESTAURADOR ARGAN RESTOREAGLE PROFESSIONAL, TRATAMENTO TÉRMICO –
+FIOPERFEITTO, MÁSCARA QUIABO – MUNDO ORGÂNICO, REALINHAMENTO TÉRMICO BOTOX QUIABO
+LISO, por estarem em desconformidade com a legislação.
+Argumenta que não tem responsabilidade nem mesmo subsidiária, porquanto esta
+somente poderia ser-lhe atribuída por força de lei, citando, inclusive, fundamentação doutrinária nesse
+sentido. Cita a jurisprudência do Tribunal Regional Federal da 3ª Região (TRF3), que consolidou o
+entendimento de que provedores de internet não podem ser responsabilizados por anúncios de terceiros
+em suas plataformas. Ressalta que, em casos envolvendo o próprio Mercado Livre, o referido tribunal
+28/10/2026, 14:41 SEI/ANVISA - 4188379 - Decisão
+https://sei.anvisa.gov.br/sei/controlador.php?acao=procedimento_trabalhar&acao_origem=protocolo_pesquisa_rapida&id_protocolo=2734896&inf… 1/6
+decidiu que a empresa apenas hospeda conteúdos e não atua como anunciante direto, sendo a
+irregularidade decorrente de ação de terceiro.
+Alega que não haveria responsabilidade objetiva da plataforma por publicidade de
+produtos sem registro na Anvisa, entendimento alinhado ao Marco Civil da Internet, que prevê a
+responsabilização dos agentes conforme a natureza de suas atividades. Destaca-se ainda que os julgados
+mencionados reconhecem a ausência de dolo do Mercado Livre e o fato de os anúncios terem sido
+removidos após determinação administrativa.
+A autuada aﬁrma que remove anúncios irregulares sempre que notiﬁcada e que não possui
+dever jurídico de impedir previamente tais condutas, inexistindo nexo causal entre sua atuação e a
+infração praticada pelo anunciante. Cita entendimento da Procuradoria da Anvisa no sentido de que a
+omissão só gera responsabilidade quando há dever legal de agir para evitar o resultado lesivo, inexistente
+no caso concreto, razão pela qual sustenta que a infração cometida pelo anunciante não pode ser
+atribuída ao Mercado Livre.
+Sustenta que a Anvisa não pode exigir ﬁscalização prévia de todos os produtos anunciados,
+pois isso não integra a atividade típica da plataforma e seria materialmente inviável diante da escala da
+operação, com elevado número de usuários e anúncios ativos. Aﬁrma que somente poderia ser
+responsabilizada se descumprisse ordem especíﬁca de remoção de conteúdo, com a devida indicação do
+respectivo URL, nos termos do art. 19 do Marco Civil da Internet e conforme entendimento ﬁrmado pelo
+Superior Tribunal de Justiça.
+Nesse contexto, sustenta ainda que o auto de infração padece de nulidade formal, uma vez
+que eventual imputação de irregularidade relacionada a anúncios veiculados na plataforma deve conter a
+indicação clara, especíﬁca e individualizada das URLs dos conteúdos supostamente infringentes, requisito
+indispensável para viabilizar o pleno exercício do contraditório e da ampla defesa. Ressalta que a ausência
+dessa individualização compromete a validade do auto de infração e inviabiliza a responsabilização do
+provedor de aplicação.
+Aduz que a jurisprudência reconhece que provedores de aplicação não respondem por
+conteúdos gerados por terceiros e que a plataforma proíbe expressamente a comercialização de produtos
+irregulares, oferecendo mecanismos acessíveis de denúncia e remoção de anúncios.
+Destaca que, no julgamento da Apelação Cível nº 0020226-54.2011.4.03.6100 pelo TRF da
+3ª Região, já transitado em julgado, foi reconhecida a inexistência de dever de ﬁscalização prévia de
+conteúdo pela plataforma, à luz do princípio da transcendência, ressaltando-se a inviabilidade de controle
+integral dos anúncios e a impossibilidade de responsabilizar o intermediador sem inviabilizar sua
+atividade econômica. Segundo a defesa, essa decisão serviu de base para a anulação de outro auto de
+infração lavrado em desfavor do Mercado Livre (PAS nº 25351.242023/2022-54), em situação semelhante
+de ausência de registro do produto.
+Registra ainda que, embora não se oponha à disponibilização dos dados dos anunciantes,
+informou não ter conseguido levantar a totalidade das informações dentro do prazo inicialmente
+concedido, razão pela qual requereu a dilação de prazo para apresentá-las integralmente, mantendo
+postura colaborativa com a Administração Pública.
+Requer, por ﬁm, o reconhecimento da insubsistência do auto de infração e o consequente
+arquivamento do processo administrativo, alegando que não praticou ato típico capaz de ensejar
+responsabilidade administrativa, que não permite a venda de produtos irregulares em sua plataforma,
+que possui mecanismos eﬁcazes de denúncia e remoção de anúncios irregulares e que não possui dever
+legal de realizar monitoramento prévio do conteúdo publicado por terceiros, em conformidade com o
+Marco Civil da Internet e a jurisprudência consolidada.
+A área autuante, seguindo o preceito do art. 22, §2º, da Lei nº 6.437, de 1977, manifestou-
+se em 02/06/2023 pela manutenção do Auto de Infração Sanitária - AIS (ﬂs. 80-98 do Volume I
+(2480995)), argumentando que as irregularidades estão comprovadas pelos propagandas irregulares dos
+produtos.
+28/10/2026, 14:41 SEI/ANVISA - 4188379 - Decisão
+https://sei.anvisa.gov.br/sei/controlador.php?acao=procedimento_trabalhar&acao_origem=protocolo_pesquisa_rapida&id_protocolo=2734896&inf… 2/6
+Aponta que, nos anúncios dos produtos relacionados no AIS, constavam expressões e
+alegações mercadológicas que remetem ao alisamento capilar, tais como “progressiva”, “mega
+alisamento”, “botox capilar”, “escova progressiva”, “alisamento 100%” e similares, o que caracteriza
+produtos de Grau de Risco 2, sujeitos a registro obrigatório, nos termos da legislação sanitária vigente.
+Que em razão dessas constatações, foi expedida a Notiﬁcação nº
+656/2021/SEI/COISC/GIALI/GGFIS/DIRE4/ANVISA, determinando a suspensão imediata da distribuição e
+veiculação das publicidades dos produtos, com indicação expressa dos endereços eletrônicos dos
+anúncios irregulares. Registra que conforme consignado no Parecer nº
+723/2022/SEI/COISC/GIALI/GGFIS/DIRE4/ANVISA, a empresa autuada informou ter providenciado a
+retirada dos anúncios.
+No tocante às alegações de defesa, a área técnica sustenta que, embora o Mercado Livre
+aﬁrme não ser responsável pelas exposições à venda, ao disponibilizar espaço publicitário e intermediar a
+divulgação de produtos, assume os riscos inerentes à atividade, contribuindo para a ocorrência da
+infração sanitária, razão pela qual responderia solidariamente pelos ilícitos praticados. Fundamenta tal
+entendimento nos artigos 3º, caput e §1º, da Lei nº 6.437/1977, bem como no artigo 9º, §3º, da Lei nº
+9.294/1996, que atribuem responsabilidade àqueles que deram causa ou concorreram para a infração,
+inclusive veículos de comunicação.
+Destaca o entendimento consolidado da Procuradoria Federal junto à Anvisa (Parecer nº
+01/2010 e Parecer nº 00085/2019/CCONS/PFANVISA/PGF/AGU), segundo o qual não há
+incompatibilidade entre o Marco Civil da Internet e a Lei nº 6.437/1977, sendo esta última a legislação
+aplicável aos casos de infração sanitária ocorridos no âmbito da internet. Defende-se que as regras do
+Marco Civil, voltadas à responsabilidade civil entre particulares, não afastam nem restringem o exercício
+do poder de polícia sanitária pela Administração Pública.
+Sustenta, ainda, que as empresas de intermediação de comércio eletrônico exercem
+atividade empresarial típica, participando diretamente da cadeia de circulação de produtos, inclusive
+mediante obtenção de lucro com comissões sobre anúncios ou vendas, o que evidenciaria o nexo causal
+entre a conduta do intermediador e o resultado da infração. Nessa linha, a área autuante diferencia os
+sites de intermediação dos meros provedores de hospedagem, aﬁrmando que aqueles interferem
+diretamente na negociação entre vendedor e comprador.
+Ressalta, ademais, que o Decreto nº 7.962/2013 impõe aos sítios eletrônicos deveres de
+informação relevantes na oferta de produtos, inclusive quanto a riscos à saúde e segurança do
+consumidor, o que reforçaria a responsabilidade das plataformas pelo cumprimento da legislação
+sanitária.
+Diante disso, a área técnica conclui pela caracterização da infração sanitária, com
+adequada subsunção dos fatos aos artigos 12 e 59 da Lei nº 6.360/1976 e ao artigo 25, item 14, do Anexo
+VIII da RDC nº 07/2015, defendendo a manutenção integral auto de infração.
+Por ﬁm, acompanha o Parecer nº 723/2022/SEI/COISC/GIALI/GGFIS/DIRE4/ANVISA, que
+classiﬁca como alto o risco sanitário decorrente da exposição à venda de produtos sem registro na
+ANVISA (ﬂs. 97 do Volume I (2480995)). Consta do parecer que os alisantes capilares, por integrarem o
+Grau de Risco 2, exigem registro prévio em razão dos potenciais riscos à saúde. Sua comercialização
+irregular compromete a avaliação de segurança, qualidade e eﬁcácia, podendo envolver substâncias
+tóxicas ou contaminações, com potencial de causar danos graves, o que justiﬁca a atuação preventiva e
+repressiva da vigilância sanitária.
+Inicialmente, analisando os autos, observo, salvo melhor juízo, que até o presente
+momento não ocorreu a prescrição em âmbito administrativo, conforme disciplina da Lei nº 9.873, de
+1999.
+Ademais, quanto à autuação, entendo que foram observados os princípios administrativos,
+inclusive os da ampla defesa e do contraditório, bem como os requisitos de validade do art. 13 da Lei
+nº 6.437, de 1977. 
+28/10/2026, 14:41 SEI/ANVISA - 4188379 - Decisão
+https://sei.anvisa.gov.br/sei/controlador.php?acao=procedimento_trabalhar&acao_origem=protocolo_pesquisa_rapida&id_protocolo=2734896&inf… 3/6
+No mérito, corroboro o entendimento da área autuante no sentido da manutenção do AIS,
+considerando as provas constantes do Volume I (2480995)): Notiﬁcação nº
+656/2021/SEI/COISC/GIALI/GGFIS/DIRE4/ANVISA (ﬂs. 03-04); Cópias de páginas do sítio eletrônico
+www.mercadolivre.com.br, acessado nos dias 29/11/2021 e 01/12/2021 (ﬂs. 05-60); Parecer nº
+723/2022/SEI/COISC/GIASC/GGFIS/DIRE4/ANVISA (ﬂs. 63-66), que comprovam a materialidade da
+infração e o nexo com a plataforma da autuada. 
+A autuada sustenta a ausência de tipicidade da conduta e de responsabilidade
+administrativa, sob o argumento de que apenas disponibiliza espaço virtual para anúncios de terceiros.
+Entretanto, nos termos do art. 12 da Lei nº 6.360/1976, nenhum dos produtos por ela abrangidos,
+inclusive os importados, pode ser industrializado, exposto à venda ou entregue ao consumo antes de
+registrado no Ministério da Saúde.
+Os produtos objeto da autuação não estão registrados neste órgão sanitário. O registro
+trata-se de medida essencial para a proteção da saúde pública, uma vez que produtos não submetidos ao
+processo de regularização podem apresentar composição, processo produtivo e condições de segurança
+desconhecidos. No caso concreto, restou comprovada a exposição à venda de produto sem registro
+sanitário, caracterizando infração à legislação aplicável.
+Em relação à ação proativa da autuada, suas alegações, contudo, não afastam a infração
+constatada. A adoção de regras internas, mecanismos de denúncia ou medidas posteriores de remoção
+de anúncios irregulares não descaracteriza a prática infracional veriﬁcada no momento da ﬁscalização,
+tampouco transfere integralmente a responsabilidade aos anunciantes, sobretudo quando a
+irregularidade ocorre por intermédio da própria plataforma utilizada para a exposição à venda dos
+produtos.
+Cumpre esclarecer que, eventual acordo ﬁrmado com a Anvisa para agilizar a retirada de
+anúncios irregulares não afasta a responsabilidade pelas infrações constatadas nem conﬁgura
+circunstância atenuante. Tal medida visa apenas reduzir riscos ao consumidor, sem implicar
+reconhecimento de ausência de responsabilidade da parte envolvida na prática de infração.
+Nesse ponto, é necessário esclarecer que não houve remoção espontânea dos anúncios
+dos produtos objeto da autuação. A empresa recebeu a Notiﬁcação nº
+656/2021/SEI/COIME/GIMED/GGFIS/DIRE4/ANVISA (ﬂs. 03-04 do Volume I (2480995)), que determinou a
+suspensão imediata de todas as publicidades dos produtos, tendo sido listados alguns anúncios.
+Desse modo, veriﬁca-se que a remoção dos anúncios ocorreu após a atuação desta Agência
+e a identiﬁcação especíﬁca das URLs irregulares, não se caracterizando como medida espontânea capaz
+de afastar a infração constatada. Da mesma forma, a remoção posterior do anúncio não afasta a lavratura
+do auto de infração, pois constitui apenas cumprimento do dever de corrigir a irregularidade e observar a
+legislação sanitária.
+Quanto à alegação de que a responsabilidade pela irregularidade seria exclusiva do
+anunciante, cumpre observar que a questão já foi enfrentada pela área autuante com fundamento em
+manifestações da Procuradoria-Geral Federal (Parecer MS/PGF nº 01/2010 e Parecer nº
+00085/2019/CCONS/PFANVISA/PGF/AGU). 
+Conforme tais entendimentos, quando a legislação sanitária impede ou condiciona a
+publicidade de determinados produtos, bem como nas hipóteses em que há participação da empresa
+intermediadora na oferta realizada em sua plataforma, admite-se a responsabilização de todos aqueles
+que concorrem para a prática da infração, nos termos do art. 3º da Lei nº 6.437/1977, inclusive das
+plataformas que intermedeiam a comercialização de produtos irregulares.
+Assim, a atuação da autuada na disponibilização, estruturação e intermediação do
+ambiente para exposição e negociação do produto irregular caracteriza nexo causal suﬁciente para sua
+responsabilização administrativa, não se restringindo a infração à conduta do anunciante.
+A autuada também sustenta que haveria entendimento consolidado no TRF3 no sentido de
+que provedores de internet não podem ser responsabilizados por anúncios de terceiros. Todavia, as
+decisões citadas referem-se a casos concretos e não possuem efeito vinculante. Ademais, conforme já
+28/10/2026, 14:41 SEI/ANVISA - 4188379 - Decisão
+https://sei.anvisa.gov.br/sei/controlador.php?acao=procedimento_trabalhar&acao_origem=protocolo_pesquisa_rapida&id_protocolo=2734896&inf… 4/6
+apontado, a legislação sanitária admite a responsabilização de todos aqueles que concorrem para a
+prática da infração, inclusive quando a irregularidade ocorre por intermédio de plataformas digitais.
+A autuada sustenta ainda que somente poderia ser responsabilizada mediante
+descumprimento de ordem especíﬁca de remoção de conteúdo com indicação de URL, com fundamento
+no art. 19 do Marco Civil da Internet. Contudo, conforme já esclarecido pela Procuradoria Federal junto à
+Anvisa, não há incompatibilidade entre o Marco Civil da Internet e a legislação sanitária, prevalecendo, no
+caso concreto, a aplicação da norma especial de proteção à saúde pública. Enquanto o primeiro
+estabelece regras gerais para a responsabilização de provedores de internet, a Lei nº 6.437/1977
+disciplina especiﬁcamente as infrações sanitárias e prevê a responsabilização de quem deu causa ou
+concorreu para a prática da infração.
+Ainda que a autuada alegue a inviabilidade de controle prévio em razão da quantidade de
+usuários e anúncios ativos em sua plataforma, tal circunstância não afasta o dever de observância da
+legislação sanitária, nem elide a responsabilidade pela veiculação de produtos irregulares.
+Também não prospera a alegação baseada no julgamento da Apelação Cível nº 0020226-
+54.2011.4.03.6100, pelo Tribunal Regional Federal da 3ª Região. A Procuradoria da Anvisa já se
+manifestou sobre o tema no Parecer nº 00009/2024/CODVA/PFANVISA/PGF/AGU, no qual delimitou os
+efeitos da referida decisão ao processo 25351.242023/2022 54 e concluiu que o entendimento vigente na
+Agência permanece no sentido de que sites de intermediação de comércio podem ser responsabilizados
+pela venda de produtos irregulares, sendo dispensável notiﬁcação prévia para retirada da URL.
+O Parecer nº 00009/2024 ressalta ainda que, em observância ao princípio da adstrição ao
+pedido, a decisão judicial produz efeitos apenas em relação ao que foi requerido no processo especíﬁco,
+não possuindo caráter vinculante. Destaca-se, inclusive, trecho do voto condutor da apelação no qual se
+consignou que, ao afastar a responsabilidade da plataforma naquele caso concreto, “o resultado poderá
+ser distinto em outras situações”. Assim, considerando que naquele processo o pedido da autora foi
+especíﬁco para a anulação da multa aplicada, a decisão não extrapola os limites do objeto da demanda
+nem impede a responsabilização da autuada em situações distintas.
+Por tudo exposto, quanto a aplicação da legislação sanitária e seu alcance, resta
+comprovada a participação da autuada na prática da infração ocorrida em sua plataforma de comércio na
+internet por meio das provas colacionadas aos autos.
+Acolho, ainda, a sugestão da área autuante quanto ao adequado enquadramento legal da
+conduta, reconhecendo a incidência dos artigos 12 e 59 da Lei nº 6.360/1976, bem como do artigo 25,
+item 14, do Anexo VIII da RDC nº 07/2015, este último como norma especíﬁca aplicável à infração descrita
+no auto de infração.
+Tal inclusão mostra-se cabível e não conﬁgura inovação prejudicial à defesa, uma vez que,
+conforme entendimento jurisprudencial, o acusado, tanto no processo judicial quanto no administrativo,
+defende-se dos fatos que lhe são imputados, e não da capitulação jurídica atribuída à conduta (TRF da 1ª
+Região, AMS 95.01.02973-5/RO).
+Ressalto que a notiﬁcação dessa decisão deve ser encaminhada à empresa autuada e, ao
+advogado indicado na petição complementar, Daniel Becker Paes Barreto Pinto.
+Isso posto, passo à dosimetria da pena.
+Para tanto, determina a Lei nº 6.437, de 1977, que se considere o risco sanitário da
+conduta infracional, os antecedentes da autuada quanto a anteriores condenações por infrações
+sanitárias e a sua capacidade econômica, nos termos dos arts. 6º, II e III, e 2º, §3º, respectivamente.
+Ademais, o art. 6º, I, dispõe que igualmente se levem em conta eventuais circunstâncias atenuantes e
+agravantes, conforme previsto nos arts. 7º e 8º da mesma Lei.  
+No caso em análise, a empresa está classiﬁcada como Grande Porte Grupo I
+(Certidão 2601934), é PRIMÁRIA no que se refere a anteriores condenações por infrações sanitárias
+(Certidão 2601932) e praticou conduta cujo risco sanitário foi classiﬁcado como ALTO pela área autuante
+(ﬂs. 97 do Volume I (2480995)).
+28/10/2026, 14:41 SEI/ANVISA - 4188379 - Decisão
+https://sei.anvisa.gov.br/sei/controlador.php?acao=procedimento_trabalhar&acao_origem=protocolo_pesquisa_rapida&id_protocolo=2734896&inf… 5/6
+Observados os pressupostos dos arts. 7º e 8º da Lei nº 6.437, de 1977, inexistem nos autos
+circunstâncias outras que possam ser consideradas como atenuantes ou agravantes, motivo pelo qual a
+infração será classiﬁcada como leve no que se refere ao valor da multa, de acordo com a regra do art. 4º,
+I, c/c art. 2º, § 1º, I, da Lei nº 6.437, de 1977. 
+Assim, considerado o porte econômico da empresa e o risco sanitário da infração
+cometida, a aplicação do valor mínimo não se prestaria à ﬁnalidade de desestimular novas práticas
+irregulares, pois pouco reﬂetiria como penalidade ﬁnanceira. Em outros dizeres, é preciso que haja algum
+impacto ﬁnanceiro suﬁciente para desestimular novas condutas, mas o valor aplicado também não pode
+se exceder a ponto de impactar mais que o mínimo necessário para esse desestímulo.
+Diante do exposto, julgo procedente a autuação e, com fundamento nos pareceres que me
+antecedem, a teor do que permite o art. 50, § 1º, da Lei nº 9.784, de 1999, mantenho o Auto de Infração
+Sanitária em epígrafe, promovo o reenquadramento  legal da(s) conduta(s) descrita(s) no AIS como
+sendo infração ao artigos 12 e 59 da Lei nº 6.360/1976 e o artigo 25, item 14, do Anexo VIII da
+Resolução - RDC nº 07/2015, tipiﬁcada no artigo 10, incisos IV e V, da Lei nº 6.437, de 1977, e aplico à
+Autuada a penalidade de multa no valor total de R$ 525.000,00 (quinhentos e vinte e cinco mil reais),
+assim estabelecida:
+a) R$75.000,00 (setenta e cinco mil reais) por expor à venda o produto YPER BLEND –
+MEGA ALISAMENTO, sem registro na ANVISA;
+b) R$75.000,00 (setenta e cinco mil reais) por expor à venda o produto JAPANESE STYLE
+– MASK DIVINE, sem registro na ANVISA;
+c) R$75.000,00 (setenta e cinco mil reais) por expor à venda o produto JAPANESE
+STYLEBOTOX, sem registro na ANVISA;
+d) R$75.000,00 (setenta e cinco mil reais) por expor à venda o produto RESTAURADOR
+ARGAN RESTOREAGLE PROFESSIONAL, sem registro na ANVISA;
+e) R$75.000,00 (setenta e cinco mil reais) por expor à venda o produto  TRATAMENTO
+TÉRMICO – FIOPERFEITTO, sem registro na ANVISA;
+f) R$75.000,00 (setenta e cinco mil reais) por expor à venda o produto MÁSCARA
+QUIABO – MUNDO ORGÂNICO, sem registro na ANVISA;
+g) R$75.000,00 (setenta e cinco mil reais) por expor à venda o produto
+REALINHAMENTO TÉRMICO BOTOX QUIABO LISO, sem registro na ANVISA.
+Publique-se no Diário Oﬁcial da União e dê-se ciência à Autuada.   
+ 
+MARY LUCE BARBOSA DA SILVA
+Autoridade Julgadora - Portaria n° 516, de 9 de julho de 2020
+Coordenação de Atuação Administrativa e Julgamento das Infrações Sanitárias
+CAJIS/DIRE4/ANVISA
+Documento assinado eletronicamente por Mary Luce Barbosa da Silva, Especialista em Regulação e
+Vigilância Sanitária, em 08/04/2026, às 14:12, conforme horário oﬁcial de Brasília, com fundamento
+no § 3º do art. 4º do Decreto nº 10.543, de 13 de novembro de 2020
+http://www.planalto.gov.br/ccivil_03/_ato2019-2022/2020/decreto/D10543.htm.
+A autenticidade deste documento pode ser conferida no site https://sei.anvisa.gov.br/autenticidade,
+informando o código veriﬁcador 4188379 e o código CRC F92E33C9.
+28/10/2026, 14:41 SEI/ANVISA - 4188379 - Decisão
+https://sei.anvisa.gov.br/sei/controlador.php?acao=procedimento_trabalhar&acao_origem=protocolo_pesquisa_rapida&id_protocolo=2734896&inf… 6/6
